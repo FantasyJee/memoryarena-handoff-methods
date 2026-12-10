@@ -1,0 +1,410 @@
+{
+  "at": 1794982508.3718934,
+  "status": "passed",
+  "checked_branches": 40,
+  "new_actor_calls": 0,
+  "new_judge_calls": 0,
+  "server_tokenization_only": true,
+  "checks": [
+    {
+      "task": "math",
+      "chain_id": 0,
+      "with_delta_tokens": 10447,
+      "summary_only_tokens": 10251,
+      "tokens_removed": 196,
+      "current_task_and_system_unchanged": true,
+      "original_first_suffix_messages_sha256": "6036e2851fcbbb367d5bf0695812ecaa8994ea385c2bcf79ba079a4e97adcf18",
+      "expected_summary_only_messages_sha256": "d6183cf762b1783e3083c7521f5f08ce18b176f23fa3ecd5dc326f2cf8d429e2"
+    },
+    {
+      "task": "math",
+      "chain_id": 1,
+      "with_delta_tokens": 9762,
+      "summary_only_tokens": 9367,
+      "tokens_removed": 395,
+      "current_task_and_system_unchanged": true,
+      "original_first_suffix_messages_sha256": "d91871a4098c4339c60f49254265ca59e56b8f72743c4f9fe54a1042c3733934",
+      "expected_summary_only_messages_sha256": "9a969c3762fb0d2dea387edd13c077b6fd22ef38842a4adf2f9669e433d91fd3"
+    },
+    {
+      "task": "math",
+      "chain_id": 2,
+      "with_delta_tokens": 9258,
+      "summary_only_tokens": 8948,
+      "tokens_removed": 310,
+      "current_task_and_system_unchanged": true,
+      "original_first_suffix_messages_sha256": "30f85329299350a8d4503fe81714e481073fb5ca6871d3e06f0f34d152b3e16f",
+      "expected_summary_only_messages_sha256": "818492dec447bad4234cbf755c15760fb657879344461af4e350262b66279e96"
+    },
+    {
+      "task": "math",
+      "chain_id": 4,
+      "with_delta_tokens": 8703,
+      "summary_only_tokens": 8170,
+      "tokens_removed": 533,
+      "current_task_and_system_unchanged": true,
+      "original_first_suffix_messages_sha256": "82c7ea0d9e554bf159b768cfc6704b84e1d7ecf3a205b9229ba26fbc84019aec",
+      "expected_summary_only_messages_sha256": "5855a4df2e577a74af45573a02f20213cb57c5270fed643ff942493e3b7c20ae"
+    },
+    {
+      "task": "math",
+      "chain_id": 5,
+      "with_delta_tokens": 5926,
+      "summary_only_tokens": 5593,
+      "tokens_removed": 333,
+      "current_task_and_system_unchanged": true,
+      "original_first_suffix_messages_sha256": "25bdaec08ca8f494b7d33a2e6327524947cf0ec0e84219f94383f0aabc5f8a56",
+      "expected_summary_only_messages_sha256": "8d173e210d0ef77df587f315fd2d8afc0f7cd48287d91aed0c90286c58ad3caa"
+    },
+    {
+      "task": "physics",
+      "chain_id": 1,
+      "with_delta_tokens": 5692,
+      "summary_only_tokens": 5410,
+      "tokens_removed": 282,
+      "current_task_and_system_unchanged": true,
+      "original_first_suffix_messages_sha256": "148faa3cc95395daa1c8b8319890a4d89224bf686f3ebc96d491961aab2ad4be",
+      "expected_summary_only_messages_sha256": "d868931f37e026b421355d5a51358fd0e7a9c8934fc3c17782794a230d7b83d5"
+    },
+    {
+      "task": "physics",
+      "chain_id": 2,
+      "with_delta_tokens": 3170,
+      "summary_only_tokens": 2750,
+      "tokens_removed": 420,
+      "current_task_and_system_unchanged": true,
+      "original_first_suffix_messages_sha256": "53b2fe43cf605799a2a6ec56885b03aec26fcd200040e4cb88b0d0c6b1d75525",
+      "expected_summary_only_messages_sha256": "303622635d3a89b83ddaddac61d11e68333f1e3a46c9e3d67284d043e2e5b138"
+    },
+    {
+      "task": "physics",
+      "chain_id": 3,
+      "with_delta_tokens": 2019,
+      "summary_only_tokens": 1747,
+      "tokens_removed": 272,
+      "current_task_and_system_unchanged": true,
+      "original_first_suffix_messages_sha256": "c1252b8fb2e6b5ec75ebf66c756e8e5afe5813018019a9e0ae52c45922dc806b",
+      "expected_summary_only_messages_sha256": "0d2a9b580c8a5bb8606428dfa2b9907cc39c374e1631ea171e31c8fbd2576198"
+    },
+    {
+      "task": "physics",
+      "chain_id": 4,
+      "with_delta_tokens": 2836,
+      "summary_only_tokens": 2399,
+      "tokens_removed": 437,
+      "current_task_and_system_unchanged": true,
+      "original_first_suffix_messages_sha256": "0bf65365fbf3d58c8aa3cb0682c9cb87997be2e3f643f4ea9785d9288c510546",
+      "expected_summary_only_messages_sha256": "21c588cd98303ec453a79f834007a0eb9ae4d1fca18ebd8b75b1e588bb954584"
+    },
+    {
+      "task": "physics",
+      "chain_id": 5,
+      "with_delta_tokens": 1529,
+      "summary_only_tokens": 1376,
+      "tokens_removed": 153,
+      "current_task_and_system_unchanged": true,
+      "original_first_suffix_messages_sha256": "22108a46182b4bcbcaaa058abf78e8254cd54be4dd05918b8f0dc68d45a3c518",
+      "expected_summary_only_messages_sha256": "c3ba9ba9735e51df2699e6ac20ac13f30dd2bf11745fc940d4f94cd14d9b42dc"
+    },
+    {
+      "task": "travel",
+      "chain_id": 1,
+      "with_delta_tokens": 4708,
+      "summary_only_tokens": 4413,
+      "tokens_removed": 295,
+      "current_task_and_system_unchanged": true,
+      "original_first_suffix_messages_sha256": "b3f7db6a816369846bdf70394f04c3dae05d6460c211a1806522366a455ece05",
+      "expected_summary_only_messages_sha256": "6d3b7182c8aac392547906080f60361eea2a667e7bfe21bfd69f111191d13006"
+    },
+    {
+      "task": "travel",
+      "chain_id": 2,
+      "with_delta_tokens": 4400,
+      "summary_only_tokens": 3914,
+      "tokens_removed": 486,
+      "current_task_and_system_unchanged": true,
+      "original_first_suffix_messages_sha256": "7d4f86f0f446c862955b6a5a7d6899018ab3a690f383c20506d6a29ca2feaa6e",
+      "expected_summary_only_messages_sha256": "4e12eff933efcfc18c6644520d2a6de471233c38654298ce016b23b95c24dcd5"
+    },
+    {
+      "task": "travel",
+      "chain_id": 3,
+      "with_delta_tokens": 4508,
+      "summary_only_tokens": 4196,
+      "tokens_removed": 312,
+      "current_task_and_system_unchanged": true,
+      "original_first_suffix_messages_sha256": "7d88a9a8ac3fd94f901748d78358c5b44ca5ae2659b70d425713553975839911",
+      "expected_summary_only_messages_sha256": "3625cb5e84992073b3e181288c30be5810ed62bf4a6e8a66e33975827ee15a8d"
+    },
+    {
+      "task": "travel",
+      "chain_id": 4,
+      "with_delta_tokens": 4313,
+      "summary_only_tokens": 4018,
+      "tokens_removed": 295,
+      "current_task_and_system_unchanged": true,
+      "original_first_suffix_messages_sha256": "07276108412f1bd5b62c68cdb2eaf857821982ff3505ce6422f4b39dce9f8a0e",
+      "expected_summary_only_messages_sha256": "1ca2dba4be4d486749f3dcde1017aa48bc2086c278056066a5698d468d97fb84"
+    },
+    {
+      "task": "travel",
+      "chain_id": 5,
+      "with_delta_tokens": 4370,
+      "summary_only_tokens": 4103,
+      "tokens_removed": 267,
+      "current_task_and_system_unchanged": true,
+      "original_first_suffix_messages_sha256": "49ea7b45f757234213af3d00f9624baebeb96da2b3210bd3c3f9a53f3e374e65",
+      "expected_summary_only_messages_sha256": "0c54d08111b119ddc58933fa006f31861a1277c97b65deb6b8850f1de71a0c53"
+    },
+    {
+      "task": "shopping",
+      "chain_id": 1,
+      "with_delta_tokens": 42661,
+      "summary_only_tokens": 42109,
+      "tokens_removed": 552,
+      "current_task_and_system_unchanged": true,
+      "original_first_suffix_messages_sha256": "d696cb4e664ba64d96b696e7fd7add69436fb0a0baa8f15f10e721c766943513",
+      "expected_summary_only_messages_sha256": "9b7e92d5e2decc057cd2392016a9f0f29233cc13adb4e71a9f18f6a8fd546443"
+    },
+    {
+      "task": "shopping",
+      "chain_id": 30,
+      "with_delta_tokens": 45709,
+      "summary_only_tokens": 45122,
+      "tokens_removed": 587,
+      "current_task_and_system_unchanged": true,
+      "original_first_suffix_messages_sha256": "d4f4fec36151e95942fc56f69adfc08048561e4dac66f9cc854c51032bfb4af1",
+      "expected_summary_only_messages_sha256": "75fff451db967bba6ec2b0122471f90992083e82440d41a20cdce2f16b0a4658"
+    },
+    {
+      "task": "shopping",
+      "chain_id": 60,
+      "with_delta_tokens": 27705,
+      "summary_only_tokens": 27413,
+      "tokens_removed": 292,
+      "current_task_and_system_unchanged": true,
+      "original_first_suffix_messages_sha256": "0097a681b0842997765d9bfe730da30b51cf19905c1e85eff3e6bd7562306b16",
+      "expected_summary_only_messages_sha256": "dac9a6bfa4e8a0070ec7cf8af266836923268d95183798c782e2564f5a912a9b"
+    },
+    {
+      "task": "shopping",
+      "chain_id": 90,
+      "with_delta_tokens": 51049,
+      "summary_only_tokens": 50542,
+      "tokens_removed": 507,
+      "current_task_and_system_unchanged": true,
+      "original_first_suffix_messages_sha256": "db669cb2067a6bf2e49ef074ca4cdfd2bba2c3978beda8ec1ec81872ed9ddd32",
+      "expected_summary_only_messages_sha256": "1e2b27e3e6b5d0f5c24ae248fcc49b9705c0983e18a34b266a8600ca8b0d39ca"
+    },
+    {
+      "task": "shopping",
+      "chain_id": 120,
+      "with_delta_tokens": 27067,
+      "summary_only_tokens": 26669,
+      "tokens_removed": 398,
+      "current_task_and_system_unchanged": true,
+      "original_first_suffix_messages_sha256": "35af66afa429e715392b6fba69097d4b527dfd8b4e8adc6af8ed8022cc37ab7e",
+      "expected_summary_only_messages_sha256": "bc4aa6d9de600212af6a186df7defa4a42f3ca9232f9e1153ccb256d7996440e"
+    },
+    {
+      "task": "math",
+      "chain_id": 6,
+      "with_delta_tokens": 8907,
+      "summary_only_tokens": 8311,
+      "tokens_removed": 596,
+      "current_task_and_system_unchanged": true,
+      "original_first_suffix_messages_sha256": "1a306f5f51370493243ad58717eb46b6f76865f547df2b116938c9c637f51dfb",
+      "expected_summary_only_messages_sha256": "035e8d47b0380667256182084980d0cad44fa2a7f31bc2716a48b5ce7dd149f8"
+    },
+    {
+      "task": "math",
+      "chain_id": 7,
+      "with_delta_tokens": 5575,
+      "summary_only_tokens": 5440,
+      "tokens_removed": 135,
+      "current_task_and_system_unchanged": true,
+      "original_first_suffix_messages_sha256": "eaf9892a048330dd9f56b8fa0836781a002c7b4cb6e83a72e5c9cf2625736151",
+      "expected_summary_only_messages_sha256": "62156823bc0f06ff41ab2392015da4efdd5be43d48716b3c2fc619d4862d8420"
+    },
+    {
+      "task": "math",
+      "chain_id": 8,
+      "with_delta_tokens": 11092,
+      "summary_only_tokens": 10866,
+      "tokens_removed": 226,
+      "current_task_and_system_unchanged": true,
+      "original_first_suffix_messages_sha256": "193d27febf03be40bcc1f7edc573935668bddc888dfdd0d2a72410e42678153d",
+      "expected_summary_only_messages_sha256": "c524532eac5ac316f920673c819190268b6943ace1bded937b54d296efb8d1b0"
+    },
+    {
+      "task": "math",
+      "chain_id": 9,
+      "with_delta_tokens": 7214,
+      "summary_only_tokens": 6616,
+      "tokens_removed": 598,
+      "current_task_and_system_unchanged": true,
+      "original_first_suffix_messages_sha256": "9d906e0c4976179984bba5444fae776fdeb8720434fe57d3ea481c2498af4a5f",
+      "expected_summary_only_messages_sha256": "b0a344830f89b3f46ea89c687efc50410af9b4c373090852bde8409694786c6a"
+    },
+    {
+      "task": "math",
+      "chain_id": 10,
+      "with_delta_tokens": 4316,
+      "summary_only_tokens": 4018,
+      "tokens_removed": 298,
+      "current_task_and_system_unchanged": true,
+      "original_first_suffix_messages_sha256": "9cab08a68302087f57cc9999299647a58ee5f21ea96d3423aeefd1ae9c249396",
+      "expected_summary_only_messages_sha256": "f40ee88c97d2d4cc816a884f5777080a4d54fca6384ed27d30f1204c368f423e"
+    },
+    {
+      "task": "physics",
+      "chain_id": 6,
+      "with_delta_tokens": 1879,
+      "summary_only_tokens": 1682,
+      "tokens_removed": 197,
+      "current_task_and_system_unchanged": true,
+      "original_first_suffix_messages_sha256": "f427ad3fa62248b8047c99f2e1072add9cea1d70eb5b94829855338856dc2758",
+      "expected_summary_only_messages_sha256": "9b110b5faa42f5a92b1b015486f7c63a42972626f7254fa05c7481c70dcffa3c"
+    },
+    {
+      "task": "physics",
+      "chain_id": 8,
+      "with_delta_tokens": 2095,
+      "summary_only_tokens": 1889,
+      "tokens_removed": 206,
+      "current_task_and_system_unchanged": true,
+      "original_first_suffix_messages_sha256": "aa32dda03d27acbdc74c45e793b43f01a5f3476beacef28cb8f1565ffcbc4212",
+      "expected_summary_only_messages_sha256": "cd0af16bae04291584dc33e57335d2067495e13d486b8a5ab181df64e0116e86"
+    },
+    {
+      "task": "physics",
+      "chain_id": 10,
+      "with_delta_tokens": 4509,
+      "summary_only_tokens": 4177,
+      "tokens_removed": 332,
+      "current_task_and_system_unchanged": true,
+      "original_first_suffix_messages_sha256": "27ec25c9344593b6444da077edd2632611cae8ad7b37373ab8f58b3c73971b2d",
+      "expected_summary_only_messages_sha256": "c8a4322ca24dbb3fa6e248da7c7df3ecada15562e9163cef0f148063240ad210"
+    },
+    {
+      "task": "physics",
+      "chain_id": 11,
+      "with_delta_tokens": 2473,
+      "summary_only_tokens": 2200,
+      "tokens_removed": 273,
+      "current_task_and_system_unchanged": true,
+      "original_first_suffix_messages_sha256": "f36c1c63b1cfa1f2cccacf544d4cf8725e46d231aafb320b45f87baf8c07ff6f",
+      "expected_summary_only_messages_sha256": "8c196017644f6459461f555162616afebdc08f0240c2eccf8f550537f9a452e2"
+    },
+    {
+      "task": "physics",
+      "chain_id": 15,
+      "with_delta_tokens": 1796,
+      "summary_only_tokens": 1539,
+      "tokens_removed": 257,
+      "current_task_and_system_unchanged": true,
+      "original_first_suffix_messages_sha256": "2af0777e57ddb3dc3dfc832d1b2f30774308e876ee0e55f93e58880e6074ca00",
+      "expected_summary_only_messages_sha256": "aee75ae42b63c73ef3f8d9541a3333d8895cf77844a726600aae2670593fa3cd"
+    },
+    {
+      "task": "travel",
+      "chain_id": 6,
+      "with_delta_tokens": 6052,
+      "summary_only_tokens": 5515,
+      "tokens_removed": 537,
+      "current_task_and_system_unchanged": true,
+      "original_first_suffix_messages_sha256": "d4764ad9fd43feab7b66055c99d5cedaec8ec678793077fa73fee66ded658406",
+      "expected_summary_only_messages_sha256": "4cf9003771b6790f4fc878e76821246d0d563645e7747c8d23bb4b8fcf0766fc"
+    },
+    {
+      "task": "travel",
+      "chain_id": 7,
+      "with_delta_tokens": 5558,
+      "summary_only_tokens": 5217,
+      "tokens_removed": 341,
+      "current_task_and_system_unchanged": true,
+      "original_first_suffix_messages_sha256": "1769470c2981c5fb9980a4f4ba60fbe263b11cf7fccaafbf00797b94abdde22a",
+      "expected_summary_only_messages_sha256": "cd87f15e2d0a8986a39c281d89f32efe38e0d9ba1939f7e306a030919f86016b"
+    },
+    {
+      "task": "travel",
+      "chain_id": 8,
+      "with_delta_tokens": 5132,
+      "summary_only_tokens": 4631,
+      "tokens_removed": 501,
+      "current_task_and_system_unchanged": true,
+      "original_first_suffix_messages_sha256": "90fbeb834cb9dc2b2350f2fdb17c1da619918f622aece735054086af05dd4ff4",
+      "expected_summary_only_messages_sha256": "43ba08a8c7897c6cf6a1cfd9c284f805bedcc00f9b61f98c29e487988c517eca"
+    },
+    {
+      "task": "travel",
+      "chain_id": 9,
+      "with_delta_tokens": 4713,
+      "summary_only_tokens": 4183,
+      "tokens_removed": 530,
+      "current_task_and_system_unchanged": true,
+      "original_first_suffix_messages_sha256": "7e69cd87566c839498ad0bdac901cecc4fce14ce001498347bc5f9b573c4ae2f",
+      "expected_summary_only_messages_sha256": "e83ad6c30a072e6cb3664c79d050067fc151a7c563be92adb24320a84728e6ef"
+    },
+    {
+      "task": "travel",
+      "chain_id": 10,
+      "with_delta_tokens": 5282,
+      "summary_only_tokens": 4710,
+      "tokens_removed": 572,
+      "current_task_and_system_unchanged": true,
+      "original_first_suffix_messages_sha256": "f8d5152bfca6ce6e5b31ac3544148554d980b5ccf88035896e285b08c709c711",
+      "expected_summary_only_messages_sha256": "d71071a93dc4ab090311ed1e4c9e85a25df1b0c3560a76e69b71ec553031a3dc"
+    },
+    {
+      "task": "shopping",
+      "chain_id": 5,
+      "with_delta_tokens": 21423,
+      "summary_only_tokens": 21005,
+      "tokens_removed": 418,
+      "current_task_and_system_unchanged": true,
+      "original_first_suffix_messages_sha256": "2d0971b2300dbc103c1b96bacd79d2b2515656f28f349b698a971616fa428874",
+      "expected_summary_only_messages_sha256": "34f8bebde3028aad78794b0a6530c2d5f5ae472bb9e89ec3ec0bf0af9b35cb83"
+    },
+    {
+      "task": "shopping",
+      "chain_id": 31,
+      "with_delta_tokens": 12718,
+      "summary_only_tokens": 12387,
+      "tokens_removed": 331,
+      "current_task_and_system_unchanged": true,
+      "original_first_suffix_messages_sha256": "1a0cdab72e6ac0f80a88fe0408d0f83d4ac86853e4518694e4fbf964f788d3fe",
+      "expected_summary_only_messages_sha256": "df043132bafc231bee4d5d2cab2dc85f8117115627621c10579ba85509357ac6"
+    },
+    {
+      "task": "shopping",
+      "chain_id": 61,
+      "with_delta_tokens": 24712,
+      "summary_only_tokens": 24438,
+      "tokens_removed": 274,
+      "current_task_and_system_unchanged": true,
+      "original_first_suffix_messages_sha256": "7e10c8d9d6cc1c24f87ef23b8438a046ff4f155da6ae8d3b1e4f4a6310498e12",
+      "expected_summary_only_messages_sha256": "f45d2bf2336c1c5cb073a913d818d9174d6daf39ec5997e04a4aa92e24e0f958"
+    },
+    {
+      "task": "shopping",
+      "chain_id": 91,
+      "with_delta_tokens": 31900,
+      "summary_only_tokens": 31432,
+      "tokens_removed": 468,
+      "current_task_and_system_unchanged": true,
+      "original_first_suffix_messages_sha256": "a7139129bd3aec9d1937e4c0fc7ad2ee4b6f8079f6ac17aca92dda6a7673e48e",
+      "expected_summary_only_messages_sha256": "d969b0841c44c490cc3c0c450a37be13837b63e1b6f06517bb7d53dc82a2f61a"
+    },
+    {
+      "task": "shopping",
+      "chain_id": 121,
+      "with_delta_tokens": 36164,
+      "summary_only_tokens": 35958,
+      "tokens_removed": 206,
+      "current_task_and_system_unchanged": true,
+      "original_first_suffix_messages_sha256": "e62758f303a4b55e2d3a62def5ba6ecfaaac2ef37dda2a0b9ee1a8236f4a53c3",
+      "expected_summary_only_messages_sha256": "eb170a4f43dee253d14fb8cee98504a644bc447ac6a0375cf142308ac511ccb1"
+    }
+  ]
+}

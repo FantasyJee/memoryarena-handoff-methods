@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "check": "clean_directory_unpack",
+  "source_files": 22185,
+  "archives_sha_verified": true,
+  "unpack_completed": true,
+  "metadata_matches": true,
+  "full_second_hash_scan_completed": false,
+  "source_hash_verification": "provenance/validation.json",
+  "model_calls": 0,
+  "judge_calls": 0
+}

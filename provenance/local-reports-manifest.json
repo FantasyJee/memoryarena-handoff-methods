@@ -1,0 +1,124 @@
+{
+  "entries": [
+    {
+      "path": "reports/ten-chain-comparison-20261118/comparison.json",
+      "source": "C:\\Users\\Hii_Jilir\\Documents\\ChatGPT\\A100-kty\\output\\ten-chain-comparison-20261118\\comparison.json",
+      "sha256": "0f674cc829f232f05b058febf74690d642c6f1f0a4e795fea9b0a43dce60162d",
+      "bytes": 557069
+    },
+    {
+      "path": "reports/ten-chain-comparison-20261118/verification.json",
+      "source": "C:\\Users\\Hii_Jilir\\Documents\\ChatGPT\\A100-kty\\output\\ten-chain-comparison-20261118\\verification.json",
+      "sha256": "22814d3739a0d4e5dffc6e2154eaee6bad03c66eefb5e610bffce4992ea7b398",
+      "bytes": 1446
+    },
+    {
+      "path": "reports/175-summary-only-cohort10-20261118/delta-ablation-comparison.json",
+      "source": "C:\\Users\\Hii_Jilir\\Documents\\ChatGPT\\A100-kty\\output\\175-summary-only-cohort10-20261118\\delta-ablation-comparison.json",
+      "sha256": "b0f7903d5abee9eba6ffcfeadf594b566948503421db08d1164a5f54e73b0fde",
+      "bytes": 17520
+    },
+    {
+      "path": "reports/175-summary-only-cohort10-20261118/final-verification.json",
+      "source": "C:\\Users\\Hii_Jilir\\Documents\\ChatGPT\\A100-kty\\output\\175-summary-only-cohort10-20261118\\final-verification.json",
+      "sha256": "44077d210f1b485df4894ed77058f1aca0ca7c1b06b3ee96722635f3f66ef3a1",
+      "bytes": 8751
+    },
+    {
+      "path": "reports/175-summary-only-cohort10-20261118/comparison-input-output-latency-20261119.json",
+      "source": "C:\\Users\\Hii_Jilir\\Documents\\ChatGPT\\A100-kty\\output\\175-summary-only-cohort10-20261118\\comparison-input-output-latency-20261119.json",
+      "sha256": "f573cb12dce8adee8e5ccf9b363a122588e621280e46683af48acaf7e980fff7",
+      "bytes": 41018
+    },
+    {
+      "path": "reports/175-summary-only-cohort10-20261118/summary-only-rendered-input-gate.json",
+      "source": "C:\\Users\\Hii_Jilir\\Documents\\ChatGPT\\A100-kty\\output\\175-summary-only-cohort10-20261118\\summary-only-rendered-input-gate.json",
+      "sha256": "20f2aa83b1b00c363dceaf2ac3f037ff3607f381ed61e94efb3ae21f3ad974d8",
+      "bytes": 17550
+    },
+    {
+      "path": "reports/175-v2b-resume-20261123/teachback-comparison.json",
+      "source": "C:\\Users\\Hii_Jilir\\Documents\\ChatGPT\\A100-kty\\output\\175-v2b-resume-20261123\\teachback-comparison.json",
+      "sha256": "e85c31f27d39d3bba2db7d054253cf821bc444b63b230a25746205e756cff417",
+      "bytes": 689418
+    },
+    {
+      "path": "reports/175-v2b-resume-20261123/final-status.json",
+      "source": "C:\\Users\\Hii_Jilir\\Documents\\ChatGPT\\A100-kty\\output\\175-v2b-resume-20261123\\final-status.json",
+      "sha256": "7bebcc91ae21f101ff9a2ba534ef52f2b8697b9a9a4409c096cffdf8d061b6f3",
+      "bytes": 29964
+    },
+    {
+      "path": "reports/175-v2b-resume-20261123/final-matched-raw-comparison.json",
+      "source": "C:\\Users\\Hii_Jilir\\Documents\\ChatGPT\\A100-kty\\output\\175-v2b-resume-20261123\\final-matched-raw-comparison.json",
+      "sha256": "9684d11f7de26c7a07542ca9a2794a0c9ce8a2ae992d17516423b5c1aaa4ce19",
+      "bytes": 8892
+    },
+    {
+      "path": "reports/175-v2b-resume-20261123/plain-meeting-38-cost-latency-20261124.json",
+      "source": "C:\\Users\\Hii_Jilir\\Documents\\ChatGPT\\A100-kty\\output\\175-v2b-resume-20261123\\plain-meeting-38-cost-latency-20261124.json",
+      "sha256": "bd17ec83b3fb3c09959e6594517d3e03f5bdf570b803488edcaef6f46f549d59",
+      "bytes": 868849
+    },
+    {
+      "path": "reports/175-teachback-v2b-20261122/实施说明.md",
+      "source": "C:\\Users\\Hii_Jilir\\Documents\\ChatGPT\\A100-kty\\output\\175-teachback-v2b-20261122\\实施说明.md",
+      "sha256": "3012c9bd0bd8c39628307537e8e910131247e78d1cf2e067b33aa97ba4a23a0c",
+      "bytes": 7616
+    },
+    {
+      "path": "reports/175-teachback-v2b-20261122/unused-validation-calls.json",
+      "source": "C:\\Users\\Hii_Jilir\\Documents\\ChatGPT\\A100-kty\\output\\175-teachback-v2b-20261122\\unused-validation-calls.json",
+      "sha256": "d2e21460749d036b9a1e2231356e8c5b6fcb060fea742d3966f594b2f95607d5",
+      "bytes": 9204
+    },
+    {
+      "path": "reports/175-teachback-v2b-20261122/final-status.json",
+      "source": "C:\\Users\\Hii_Jilir\\Documents\\ChatGPT\\A100-kty\\output\\175-teachback-v2b-20261122\\final-status.json",
+      "sha256": "2d9f18eb2633b8329a663309f6ff71f81acdc40c727f2cb2497573121a59131e",
+      "bytes": 462
+    },
+    {
+      "path": "reports/181-v2b-meeting-replay-20261125/paired-server-comparison.json",
+      "source": "C:\\Users\\Hii_Jilir\\Documents\\ChatGPT\\A100-kty\\output\\181-v2b-meeting-replay-20261125\\paired-server-comparison.json",
+      "sha256": "b0bdfe58170365e0fab0bb4d200b765baf0e531f7d36539b7ee5bbb1a085e5de",
+      "bytes": 240104
+    },
+    {
+      "path": "reports/181-v2b-meeting-replay-20261125/execution-deviations.json",
+      "source": "C:\\Users\\Hii_Jilir\\Documents\\ChatGPT\\A100-kty\\output\\181-v2b-meeting-replay-20261125\\execution-deviations.json",
+      "sha256": "9b62bee934d70865bdabcbfdc9f539437a60b0160a5cee879f8e67fa474ae583",
+      "bytes": 1388
+    },
+    {
+      "path": "reports/181-v2b-meeting-replay-20261125/final-status.json",
+      "source": "C:\\Users\\Hii_Jilir\\Documents\\ChatGPT\\A100-kty\\output\\181-v2b-meeting-replay-20261125\\final-status.json",
+      "sha256": "4303262c1c1a32e2c5b7f1d9d9d1c66aa033e65fb65c4afec84e89e56dd2de85",
+      "bytes": 2267
+    },
+    {
+      "path": "reports/175-raw-repeat-matched38-20261124/final-independent-verification.json",
+      "source": "C:\\Users\\Hii_Jilir\\Documents\\ChatGPT\\A100-kty\\output\\175-raw-repeat-matched38-20261124\\final-independent-verification.json",
+      "sha256": "c07ead8911482716efef7292c88f9bdd30fa375f6f18a3e7ad8be1f52415a585",
+      "bytes": 73893
+    },
+    {
+      "path": "reports/175-raw-repeat-matched38-20261124/raw175-vs181-divergence-audit.json",
+      "source": "C:\\Users\\Hii_Jilir\\Documents\\ChatGPT\\A100-kty\\output\\175-raw-repeat-matched38-20261124\\raw175-vs181-divergence-audit.json",
+      "sha256": "86f7dadf212c44e805b86e476af60e7361f8a15a2cca8ee21fbe359533aa3bcf",
+      "bytes": 1047525
+    },
+    {
+      "path": "reports/v51b-added-cohort-comparison-20261118/two-batch-matched-definitions.json",
+      "source": "C:\\Users\\Hii_Jilir\\Documents\\ChatGPT\\A100-kty\\output\\v51b-added-cohort-comparison-20261118\\two-batch-matched-definitions.json",
+      "sha256": "580cbf0f5713ba3e01d71f8cef869c404dd3bc3d45f661fe71afc06ffa044c31",
+      "bytes": 174856
+    },
+    {
+      "path": "reports/v51b-added-cohort-comparison-20261118/preparation-input-output-cost.json",
+      "source": "C:\\Users\\Hii_Jilir\\Documents\\ChatGPT\\A100-kty\\output\\v51b-added-cohort-comparison-20261118\\preparation-input-output-cost.json",
+      "sha256": "3189c5eec227c9e9477d0ce7a7fbc4937606848155c42ef55cdb6eabea4f672a",
+      "bytes": 207631
+    }
+  ]
+}

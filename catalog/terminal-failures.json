@@ -1,0 +1,37 @@
+[
+  {
+    "run_id": "175-raw-teachback-v2b-cohort10-extension",
+    "branch_path": "snapshot/project/runs/175-raw-teachback-v2b-cohort10-extension/branches/math/chain-0010/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_plain_meeting",
+    "files": [
+      "handoff-failure.json"
+    ]
+  },
+  {
+    "run_id": "175-raw-teachback-v2b-cohort10-extension",
+    "branch_path": "snapshot/project/runs/175-raw-teachback-v2b-cohort10-extension/branches/physics/chain-0010/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_plain_meeting",
+    "files": [
+      "handoff-failure.json"
+    ]
+  },
+  {
+    "run_id": "175-raw-teachback-v2b-cohort10-extension",
+    "branch_path": "snapshot/project/runs/175-raw-teachback-v2b-cohort10-extension/branches/shopping/chain-0030/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_card_meeting",
+    "files": [
+      "handoff-failure.json"
+    ]
+  },
+  {
+    "run_id": "181-forward-v51b-raw-tradeoff-20261125",
+    "branch_path": "snapshot/project/runs/181-forward-v51b-raw-tradeoff-20261125/cuts/last/branches/shopping/chain-0031/Qwen3.5-4B-to-Qwen3.5-27B-meeting_delta_v51",
+    "files": [
+      "handoff-failure.json"
+    ]
+  },
+  {
+    "run_id": "181-forward-v51b-raw-tradeoff-20261125",
+    "branch_path": "snapshot/project/runs/181-forward-v51b-raw-tradeoff-20261125/cuts/late/branches/shopping/chain-0061/Qwen3.5-4B-to-Qwen3.5-27B-meeting_delta_v51",
+    "files": [
+      "handoff-failure.json"
+    ]
+  }
+]

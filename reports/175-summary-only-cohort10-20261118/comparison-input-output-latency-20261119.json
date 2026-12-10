@@ -1,0 +1,1203 @@
+{
+  "captured_at_UTC": "2026-11-18T16:33:31.864988+00:00",
+  "final_status": {
+    "at": 1795017799.7100668,
+    "status": "passed",
+    "complete_branches": 40,
+    "expected_branches": 40,
+    "protocol_issue_count": 0,
+    "scientific_results_unchanged": true,
+    "owned_services_released": true,
+    "finalization_recovered": true,
+    "metadata_log_append_exceptions": 1,
+    "final_verification": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-handoff-v51b-summary-only-cohort10/final-verification-20261119/verification.json",
+    "previous_supervisor_failed_during_finalization": true,
+    "new_model_calls": 0,
+    "new_judge_calls": 0
+  },
+  "definitions": {
+    "cost": "Separate input and output; suffix includes Judge traces as in the earlier table; preparation is one generation of the exact shared Summary per branch; no source prefix, old failed attempts or probes.",
+    "latency": "progress ended_at minus started_at per completed branch, matching earlier tables; excludes preparation performed before formal dispatch."
+  },
+  "aggregate": {
+    "math": {
+      "chains": 10,
+      "PS_percent": 35.595238095238095,
+      "branch_minutes_mean": 47.132346405188244,
+      "branch_minutes_median": 43.90277227560679,
+      "suffix_logged_usage": {
+        "input_tokens": 1386859,
+        "output_tokens": 261353
+      },
+      "actor_usage": {
+        "input_tokens": 1342187,
+        "output_tokens": 260149
+      },
+      "judge_usage": {
+        "input_tokens": 44672,
+        "output_tokens": 1204
+      },
+      "summary_preparation_usage": {
+        "input_tokens": 254339,
+        "output_tokens": 14425
+      },
+      "complete_method_usage": {
+        "input_tokens": 1641198,
+        "output_tokens": 275778
+      }
+    },
+    "physics": {
+      "chains": 10,
+      "PS_percent": 72.5,
+      "branch_minutes_mean": 44.14072654008865,
+      "branch_minutes_median": 48.5840301434199,
+      "suffix_logged_usage": {
+        "input_tokens": 639538,
+        "output_tokens": 159218
+      },
+      "actor_usage": {
+        "input_tokens": 614136,
+        "output_tokens": 158061
+      },
+      "judge_usage": {
+        "input_tokens": 25402,
+        "output_tokens": 1157
+      },
+      "summary_preparation_usage": {
+        "input_tokens": 171461,
+        "output_tokens": 9905
+      },
+      "complete_method_usage": {
+        "input_tokens": 810999,
+        "output_tokens": 169123
+      }
+    },
+    "travel": {
+      "chains": 10,
+      "PS_percent": 20.833333333333332,
+      "branch_minutes_mean": 38.64783724268277,
+      "branch_minutes_median": 35.35167298316956,
+      "suffix_logged_usage": {
+        "input_tokens": 1027955,
+        "output_tokens": 244995
+      },
+      "actor_usage": {
+        "input_tokens": 1027955,
+        "output_tokens": 244995
+      },
+      "judge_usage": {},
+      "summary_preparation_usage": {
+        "input_tokens": 323402,
+        "output_tokens": 20251
+      },
+      "complete_method_usage": {
+        "input_tokens": 1351357,
+        "output_tokens": 265246
+      }
+    },
+    "shopping": {
+      "chains": 10,
+      "PS_percent": 39.99999999999999,
+      "branch_minutes_mean": 53.85928752541542,
+      "branch_minutes_median": 10.660009594758352,
+      "suffix_logged_usage": {
+        "input_tokens": 13517694,
+        "output_tokens": 66928
+      },
+      "actor_usage": {
+        "input_tokens": 13511977,
+        "output_tokens": 62964
+      },
+      "judge_usage": {
+        "input_tokens": 5717,
+        "output_tokens": 3964
+      },
+      "summary_preparation_usage": {
+        "input_tokens": 594472,
+        "output_tokens": 16207
+      },
+      "complete_method_usage": {
+        "input_tokens": 14112166,
+        "output_tokens": 83135
+      }
+    },
+    "all": {
+      "chains": 40,
+      "PS_percent": 42.232142857142854,
+      "branch_minutes_mean": 45.94504942834377,
+      "branch_minutes_median": 37.212282498677574,
+      "suffix_logged_usage": {
+        "input_tokens": 16572046,
+        "output_tokens": 732494
+      },
+      "actor_usage": {
+        "input_tokens": 16496255,
+        "output_tokens": 726169
+      },
+      "judge_usage": {
+        "input_tokens": 75791,
+        "output_tokens": 6325
+      },
+      "summary_preparation_usage": {
+        "input_tokens": 1343674,
+        "output_tokens": 60788
+      },
+      "complete_method_usage": {
+        "input_tokens": 17915720,
+        "output_tokens": 793282
+      }
+    }
+  },
+  "rows": [
+    {
+      "task": "math",
+      "chain_id": 0,
+      "PS_percent": 100.0,
+      "suffix_sessions": 3,
+      "branch_seconds": 1424.038746356964,
+      "suffix_logged_usage": {
+        "input_tokens": 59224,
+        "output_tokens": 10111
+      },
+      "actor_usage": {
+        "input_tokens": 57671,
+        "output_tokens": 10096
+      },
+      "judge_usage": {
+        "input_tokens": 1553,
+        "output_tokens": 15
+      },
+      "summary_preparation_usage": {
+        "input_tokens": 11514,
+        "output_tokens": 818
+      },
+      "summary_response_file": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-handoff-v5-summary-delta-cohort5/branches/math/chain-0000/Qwen3.5-4B-to-Qwen3.5-27B-meeting_delta_v5/receiver-edit/dialogue/summary/response.json",
+      "source_summary_exact": true,
+      "actor_calls": 5,
+      "trace_responses": 8
+    },
+    {
+      "task": "math",
+      "chain_id": 1,
+      "PS_percent": 33.33333333333333,
+      "suffix_sessions": 3,
+      "branch_seconds": 2063.0509793758392,
+      "suffix_logged_usage": {
+        "input_tokens": 88029,
+        "output_tokens": 27191
+      },
+      "actor_usage": {
+        "input_tokens": 85801,
+        "output_tokens": 27102
+      },
+      "judge_usage": {
+        "input_tokens": 2228,
+        "output_tokens": 89
+      },
+      "summary_preparation_usage": {
+        "input_tokens": 23590,
+        "output_tokens": 1239
+      },
+      "summary_response_file": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-handoff-v5-summary-delta-cohort5/branches/math/chain-0001/Qwen3.5-4B-to-Qwen3.5-27B-meeting_delta_v5/receiver-edit/dialogue/summary/response.json",
+      "source_summary_exact": true,
+      "actor_calls": 5,
+      "trace_responses": 8
+    },
+    {
+      "task": "math",
+      "chain_id": 2,
+      "PS_percent": 75.0,
+      "suffix_sessions": 4,
+      "branch_seconds": 3541.396820783615,
+      "suffix_logged_usage": {
+        "input_tokens": 211179,
+        "output_tokens": 32357
+      },
+      "actor_usage": {
+        "input_tokens": 206315,
+        "output_tokens": 32308
+      },
+      "judge_usage": {
+        "input_tokens": 4864,
+        "output_tokens": 49
+      },
+      "summary_preparation_usage": {
+        "input_tokens": 28687,
+        "output_tokens": 1532
+      },
+      "summary_response_file": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-handoff-v5-summary-delta-cohort5/branches/math/chain-0002/Qwen3.5-4B-to-Qwen3.5-27B-meeting_delta_v5/receiver-edit/dialogue/summary/response.json",
+      "source_summary_exact": true,
+      "actor_calls": 10,
+      "trace_responses": 14
+    },
+    {
+      "task": "math",
+      "chain_id": 4,
+      "PS_percent": 33.33333333333333,
+      "suffix_sessions": 6,
+      "branch_seconds": 5261.757210016251,
+      "suffix_logged_usage": {
+        "input_tokens": 125358,
+        "output_tokens": 25598
+      },
+      "actor_usage": {
+        "input_tokens": 119652,
+        "output_tokens": 25373
+      },
+      "judge_usage": {
+        "input_tokens": 5706,
+        "output_tokens": 225
+      },
+      "summary_preparation_usage": {
+        "input_tokens": 36372,
+        "output_tokens": 1717
+      },
+      "summary_response_file": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-handoff-v5-summary-delta-cohort5/branches/math/chain-0004/Qwen3.5-4B-to-Qwen3.5-27B-meeting_delta_v5/receiver-edit/dialogue/summary/response.json",
+      "source_summary_exact": true,
+      "actor_calls": 8,
+      "trace_responses": 14
+    },
+    {
+      "task": "math",
+      "chain_id": 5,
+      "PS_percent": 0.0,
+      "suffix_sessions": 3,
+      "branch_seconds": 3144.993589401245,
+      "suffix_logged_usage": {
+        "input_tokens": 122347,
+        "output_tokens": 32364
+      },
+      "actor_usage": {
+        "input_tokens": 115915,
+        "output_tokens": 32319
+      },
+      "judge_usage": {
+        "input_tokens": 6432,
+        "output_tokens": 45
+      },
+      "summary_preparation_usage": {
+        "input_tokens": 25541,
+        "output_tokens": 1110
+      },
+      "summary_response_file": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-handoff-v5-summary-delta-cohort5/branches/math/chain-0005/Qwen3.5-4B-to-Qwen3.5-27B-meeting_delta_v5/receiver-edit/dialogue/summary/response.json",
+      "source_summary_exact": true,
+      "actor_calls": 7,
+      "trace_responses": 10
+    },
+    {
+      "task": "physics",
+      "chain_id": 1,
+      "PS_percent": 50.0,
+      "suffix_sessions": 6,
+      "branch_seconds": 5181.492742538452,
+      "suffix_logged_usage": {
+        "input_tokens": 239312,
+        "output_tokens": 38513
+      },
+      "actor_usage": {
+        "input_tokens": 234603,
+        "output_tokens": 38063
+      },
+      "judge_usage": {
+        "input_tokens": 4709,
+        "output_tokens": 450
+      },
+      "summary_preparation_usage": {
+        "input_tokens": 49587,
+        "output_tokens": 2659
+      },
+      "summary_response_file": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-handoff-v5-summary-delta-cohort5/branches/physics/chain-0001/Qwen3.5-4B-to-Qwen3.5-27B-meeting_delta_v5/receiver-edit/dialogue/summary/response.json",
+      "source_summary_exact": true,
+      "actor_calls": 14,
+      "trace_responses": 20
+    },
+    {
+      "task": "physics",
+      "chain_id": 2,
+      "PS_percent": 75.0,
+      "suffix_sessions": 4,
+      "branch_seconds": 2947.2070133686066,
+      "suffix_logged_usage": {
+        "input_tokens": 60791,
+        "output_tokens": 20045
+      },
+      "actor_usage": {
+        "input_tokens": 57967,
+        "output_tokens": 19737
+      },
+      "judge_usage": {
+        "input_tokens": 2824,
+        "output_tokens": 308
+      },
+      "summary_preparation_usage": {
+        "input_tokens": 40328,
+        "output_tokens": 1575
+      },
+      "summary_response_file": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-handoff-v5-summary-delta-cohort5/branches/physics/chain-0002/Qwen3.5-4B-to-Qwen3.5-27B-meeting_delta_v5/receiver-edit/dialogue/summary/response.json",
+      "source_summary_exact": true,
+      "actor_calls": 6,
+      "trace_responses": 10
+    },
+    {
+      "task": "physics",
+      "chain_id": 3,
+      "PS_percent": 0.0,
+      "suffix_sessions": 2,
+      "branch_seconds": 2882.8766038417816,
+      "suffix_logged_usage": {
+        "input_tokens": 58831,
+        "output_tokens": 16810
+      },
+      "actor_usage": {
+        "input_tokens": 57529,
+        "output_tokens": 16800
+      },
+      "judge_usage": {
+        "input_tokens": 1302,
+        "output_tokens": 10
+      },
+      "summary_preparation_usage": {
+        "input_tokens": 20169,
+        "output_tokens": 715
+      },
+      "summary_response_file": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-handoff-v5-summary-delta-cohort5/branches/physics/chain-0003/Qwen3.5-4B-to-Qwen3.5-27B-meeting_delta_v5/receiver-edit/dialogue/summary/response.json",
+      "source_summary_exact": true,
+      "actor_calls": 6,
+      "trace_responses": 8
+    },
+    {
+      "task": "physics",
+      "chain_id": 4,
+      "PS_percent": 100.0,
+      "suffix_sessions": 2,
+      "branch_seconds": 3317.7343456745148,
+      "suffix_logged_usage": {
+        "input_tokens": 30974,
+        "output_tokens": 9530
+      },
+      "actor_usage": {
+        "input_tokens": 29224,
+        "output_tokens": 9351
+      },
+      "judge_usage": {
+        "input_tokens": 1750,
+        "output_tokens": 179
+      },
+      "summary_preparation_usage": {
+        "input_tokens": 5556,
+        "output_tokens": 936
+      },
+      "summary_response_file": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-handoff-v5-summary-delta-cohort5/branches/physics/chain-0004/Qwen3.5-4B-to-Qwen3.5-27B-meeting_delta_v5/receiver-edit/dialogue/summary/response.json",
+      "source_summary_exact": true,
+      "actor_calls": 6,
+      "trace_responses": 8
+    },
+    {
+      "task": "physics",
+      "chain_id": 5,
+      "PS_percent": 100.0,
+      "suffix_sessions": 2,
+      "branch_seconds": 2951.783353805542,
+      "suffix_logged_usage": {
+        "input_tokens": 42954,
+        "output_tokens": 16373
+      },
+      "actor_usage": {
+        "input_tokens": 40384,
+        "output_tokens": 16363
+      },
+      "judge_usage": {
+        "input_tokens": 2570,
+        "output_tokens": 10
+      },
+      "summary_preparation_usage": {
+        "input_tokens": 3358,
+        "output_tokens": 463
+      },
+      "summary_response_file": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-handoff-v5-summary-delta-cohort5/branches/physics/chain-0005/Qwen3.5-4B-to-Qwen3.5-27B-meeting_delta_v5/receiver-edit/dialogue/summary/response.json",
+      "source_summary_exact": true,
+      "actor_calls": 6,
+      "trace_responses": 8
+    },
+    {
+      "task": "travel",
+      "chain_id": 1,
+      "PS_percent": 75.0,
+      "suffix_sessions": 4,
+      "branch_seconds": 1294.6531422138214,
+      "suffix_logged_usage": {
+        "input_tokens": 61633,
+        "output_tokens": 13621
+      },
+      "actor_usage": {
+        "input_tokens": 61633,
+        "output_tokens": 13621
+      },
+      "judge_usage": {},
+      "summary_preparation_usage": {
+        "input_tokens": 15747,
+        "output_tokens": 2433
+      },
+      "summary_response_file": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-handoff-v5-summary-delta-cohort5/branches/travel/chain-0001/Qwen3.5-4B-to-Qwen3.5-27B-meeting_delta_v5/receiver-edit/dialogue/summary/response.json",
+      "source_summary_exact": true,
+      "actor_calls": 5,
+      "trace_responses": 5
+    },
+    {
+      "task": "travel",
+      "chain_id": 2,
+      "PS_percent": 75.0,
+      "suffix_sessions": 4,
+      "branch_seconds": 2280.970579624176,
+      "suffix_logged_usage": {
+        "input_tokens": 72375,
+        "output_tokens": 8921
+      },
+      "actor_usage": {
+        "input_tokens": 72375,
+        "output_tokens": 8921
+      },
+      "judge_usage": {},
+      "summary_preparation_usage": {
+        "input_tokens": 23916,
+        "output_tokens": 1836
+      },
+      "summary_response_file": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-handoff-v5-summary-delta-cohort5/branches/travel/chain-0002/Qwen3.5-4B-to-Qwen3.5-27B-meeting_delta_v5/receiver-edit/dialogue/summary/response.json",
+      "source_summary_exact": true,
+      "actor_calls": 6,
+      "trace_responses": 6
+    },
+    {
+      "task": "travel",
+      "chain_id": 3,
+      "PS_percent": 25.0,
+      "suffix_sessions": 4,
+      "branch_seconds": 2860.7854142189026,
+      "suffix_logged_usage": {
+        "input_tokens": 97798,
+        "output_tokens": 17143
+      },
+      "actor_usage": {
+        "input_tokens": 97798,
+        "output_tokens": 17143
+      },
+      "judge_usage": {},
+      "summary_preparation_usage": {
+        "input_tokens": 22598,
+        "output_tokens": 1831
+      },
+      "summary_response_file": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-handoff-v5-summary-delta-cohort5/branches/travel/chain-0003/Qwen3.5-4B-to-Qwen3.5-27B-meeting_delta_v5/receiver-edit/dialogue/summary/response.json",
+      "source_summary_exact": true,
+      "actor_calls": 8,
+      "trace_responses": 8
+    },
+    {
+      "task": "travel",
+      "chain_id": 4,
+      "PS_percent": 0.0,
+      "suffix_sessions": 4,
+      "branch_seconds": 4277.086668252945,
+      "suffix_logged_usage": {
+        "input_tokens": 277266,
+        "output_tokens": 54903
+      },
+      "actor_usage": {
+        "input_tokens": 277266,
+        "output_tokens": 54903
+      },
+      "judge_usage": {},
+      "summary_preparation_usage": {
+        "input_tokens": 20647,
+        "output_tokens": 1881
+      },
+      "summary_response_file": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-handoff-v5-summary-delta-cohort5/branches/travel/chain-0004/Qwen3.5-4B-to-Qwen3.5-27B-meeting_delta_v5/receiver-edit/dialogue/summary/response.json",
+      "source_summary_exact": true,
+      "actor_calls": 7,
+      "trace_responses": 7
+    },
+    {
+      "task": "travel",
+      "chain_id": 5,
+      "PS_percent": 0.0,
+      "suffix_sessions": 3,
+      "branch_seconds": 2445.563907623291,
+      "suffix_logged_usage": {
+        "input_tokens": 132746,
+        "output_tokens": 32069
+      },
+      "actor_usage": {
+        "input_tokens": 132746,
+        "output_tokens": 32069
+      },
+      "judge_usage": {},
+      "summary_preparation_usage": {
+        "input_tokens": 33843,
+        "output_tokens": 2062
+      },
+      "summary_response_file": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-handoff-v5-summary-delta-cohort5/branches/travel/chain-0005/Qwen3.5-4B-to-Qwen3.5-27B-meeting_delta_v5/receiver-edit/dialogue/summary/response.json",
+      "source_summary_exact": true,
+      "actor_calls": 5,
+      "trace_responses": 5
+    },
+    {
+      "task": "shopping",
+      "chain_id": 1,
+      "PS_percent": 33.33333333333333,
+      "suffix_sessions": 3,
+      "branch_seconds": 776.5394704341888,
+      "suffix_logged_usage": {
+        "input_tokens": 1160251,
+        "output_tokens": 6160
+      },
+      "actor_usage": {
+        "input_tokens": 1159904,
+        "output_tokens": 5992
+      },
+      "judge_usage": {
+        "input_tokens": 347,
+        "output_tokens": 168
+      },
+      "summary_preparation_usage": {
+        "input_tokens": 89778,
+        "output_tokens": 1740
+      },
+      "summary_response_file": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-handoff-v5-summary-delta-cohort5/branches/shopping/chain-0001/Qwen3.5-4B-to-Qwen3.5-27B-meeting_delta_v5/receiver-edit/dialogue/summary/response.json",
+      "source_summary_exact": true,
+      "actor_calls": 19,
+      "trace_responses": 22
+    },
+    {
+      "task": "shopping",
+      "chain_id": 30,
+      "PS_percent": 0.0,
+      "suffix_sessions": 3,
+      "branch_seconds": 13389.143338918686,
+      "suffix_logged_usage": {
+        "input_tokens": 2778224,
+        "output_tokens": 9231
+      },
+      "actor_usage": {
+        "input_tokens": 2777887,
+        "output_tokens": 9046
+      },
+      "judge_usage": {
+        "input_tokens": 337,
+        "output_tokens": 185
+      },
+      "summary_preparation_usage": {
+        "input_tokens": 120285,
+        "output_tokens": 2027
+      },
+      "summary_response_file": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-handoff-v5-summary-delta-cohort5/branches/shopping/chain-0030/Qwen3.5-4B-to-Qwen3.5-27B-meeting_delta_v5/receiver-edit/dialogue/summary/response.json",
+      "source_summary_exact": true,
+      "actor_calls": 34,
+      "trace_responses": 37
+    },
+    {
+      "task": "shopping",
+      "chain_id": 60,
+      "PS_percent": 0.0,
+      "suffix_sessions": 3,
+      "branch_seconds": 515.4849433898926,
+      "suffix_logged_usage": {
+        "input_tokens": 1392859,
+        "output_tokens": 6463
+      },
+      "actor_usage": {
+        "input_tokens": 1392071,
+        "output_tokens": 6000
+      },
+      "judge_usage": {
+        "input_tokens": 788,
+        "output_tokens": 463
+      },
+      "summary_preparation_usage": {
+        "input_tokens": 60311,
+        "output_tokens": 1383
+      },
+      "summary_response_file": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-handoff-v5-summary-delta-cohort5/branches/shopping/chain-0060/Qwen3.5-4B-to-Qwen3.5-27B-meeting_delta_v5/receiver-edit/dialogue/summary/response.json",
+      "source_summary_exact": true,
+      "actor_calls": 27,
+      "trace_responses": 33
+    },
+    {
+      "task": "shopping",
+      "chain_id": 90,
+      "PS_percent": 100.0,
+      "suffix_sessions": 3,
+      "branch_seconds": 453.3567388057709,
+      "suffix_logged_usage": {
+        "input_tokens": 1416950,
+        "output_tokens": 4510
+      },
+      "actor_usage": {
+        "input_tokens": 1416631,
+        "output_tokens": 4323
+      },
+      "judge_usage": {
+        "input_tokens": 319,
+        "output_tokens": 187
+      },
+      "summary_preparation_usage": {
+        "input_tokens": 58870,
+        "output_tokens": 2066
+      },
+      "summary_response_file": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-handoff-v5-summary-delta-cohort5/branches/shopping/chain-0090/Qwen3.5-4B-to-Qwen3.5-27B-meeting_delta_v5/receiver-edit/dialogue/summary/response.json",
+      "source_summary_exact": true,
+      "actor_calls": 20,
+      "trace_responses": 23
+    },
+    {
+      "task": "shopping",
+      "chain_id": 120,
+      "PS_percent": 33.33333333333333,
+      "suffix_sessions": 3,
+      "branch_seconds": 502.0348334312439,
+      "suffix_logged_usage": {
+        "input_tokens": 1102910,
+        "output_tokens": 5948
+      },
+      "actor_usage": {
+        "input_tokens": 1102375,
+        "output_tokens": 5600
+      },
+      "judge_usage": {
+        "input_tokens": 535,
+        "output_tokens": 348
+      },
+      "summary_preparation_usage": {
+        "input_tokens": 73717,
+        "output_tokens": 1202
+      },
+      "summary_response_file": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-handoff-v5-summary-delta-cohort5/branches/shopping/chain-0120/Qwen3.5-4B-to-Qwen3.5-27B-meeting_delta_v5/receiver-edit/dialogue/summary/response.json",
+      "source_summary_exact": true,
+      "actor_calls": 24,
+      "trace_responses": 29
+    },
+    {
+      "task": "math",
+      "chain_id": 6,
+      "PS_percent": 0.0,
+      "suffix_sessions": 5,
+      "branch_seconds": 5331.876634836197,
+      "suffix_logged_usage": {
+        "input_tokens": 211350,
+        "output_tokens": 40878
+      },
+      "actor_usage": {
+        "input_tokens": 203136,
+        "output_tokens": 40745
+      },
+      "judge_usage": {
+        "input_tokens": 8214,
+        "output_tokens": 133
+      },
+      "summary_preparation_usage": {
+        "input_tokens": 27557,
+        "output_tokens": 2138
+      },
+      "summary_response_file": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-handoff-v5-summary-delta-v51b-extension-cohort5/branches/math/chain-0006/Qwen3.5-4B-to-Qwen3.5-27B-meeting_delta_v51/receiver-edit/dialogue/summary/response.json",
+      "source_summary_exact": true,
+      "actor_calls": 11,
+      "trace_responses": 16
+    },
+    {
+      "task": "math",
+      "chain_id": 7,
+      "PS_percent": 100.0,
+      "suffix_sessions": 3,
+      "branch_seconds": 2797.1460916996,
+      "suffix_logged_usage": {
+        "input_tokens": 66327,
+        "output_tokens": 8971
+      },
+      "actor_usage": {
+        "input_tokens": 64647,
+        "output_tokens": 8956
+      },
+      "judge_usage": {
+        "input_tokens": 1680,
+        "output_tokens": 15
+      },
+      "summary_preparation_usage": {
+        "input_tokens": 11529,
+        "output_tokens": 811
+      },
+      "summary_response_file": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-handoff-v5-summary-delta-v51b-extension-cohort5/branches/math/chain-0007/Qwen3.5-4B-to-Qwen3.5-27B-meeting_delta_v51/receiver-edit/dialogue/summary/response.json",
+      "source_summary_exact": true,
+      "actor_calls": 9,
+      "trace_responses": 12
+    },
+    {
+      "task": "math",
+      "chain_id": 8,
+      "PS_percent": 14.285714285714285,
+      "suffix_sessions": 7,
+      "branch_seconds": 2471.1865813732147,
+      "suffix_logged_usage": {
+        "input_tokens": 265898,
+        "output_tokens": 35500
+      },
+      "actor_usage": {
+        "input_tokens": 258365,
+        "output_tokens": 35304
+      },
+      "judge_usage": {
+        "input_tokens": 7533,
+        "output_tokens": 196
+      },
+      "summary_preparation_usage": {
+        "input_tokens": 36132,
+        "output_tokens": 2280
+      },
+      "summary_response_file": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-handoff-v5-summary-delta-v51b-extension-cohort5/branches/math/chain-0008/Qwen3.5-4B-to-Qwen3.5-27B-meeting_delta_v51/receiver-edit/dialogue/summary/response.json",
+      "source_summary_exact": true,
+      "actor_calls": 13,
+      "trace_responses": 20
+    },
+    {
+      "task": "math",
+      "chain_id": 9,
+      "PS_percent": 0.0,
+      "suffix_sessions": 4,
+      "branch_seconds": 1606.4646492004395,
+      "suffix_logged_usage": {
+        "input_tokens": 201894,
+        "output_tokens": 33315
+      },
+      "actor_usage": {
+        "input_tokens": 197201,
+        "output_tokens": 33111
+      },
+      "judge_usage": {
+        "input_tokens": 4693,
+        "output_tokens": 204
+      },
+      "summary_preparation_usage": {
+        "input_tokens": 31181,
+        "output_tokens": 1365
+      },
+      "summary_response_file": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-handoff-v5-summary-delta-v51b-extension-cohort5/branches/math/chain-0009/Qwen3.5-4B-to-Qwen3.5-27B-meeting_delta_v51/receiver-edit/dialogue/summary/response.json",
+      "source_summary_exact": true,
+      "actor_calls": 10,
+      "trace_responses": 14
+    },
+    {
+      "task": "math",
+      "chain_id": 10,
+      "PS_percent": 0.0,
+      "suffix_sessions": 3,
+      "branch_seconds": 637.4965400695801,
+      "suffix_logged_usage": {
+        "input_tokens": 35253,
+        "output_tokens": 15068
+      },
+      "actor_usage": {
+        "input_tokens": 33484,
+        "output_tokens": 14835
+      },
+      "judge_usage": {
+        "input_tokens": 1769,
+        "output_tokens": 233
+      },
+      "summary_preparation_usage": {
+        "input_tokens": 22236,
+        "output_tokens": 1415
+      },
+      "summary_response_file": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-handoff-v5-summary-delta-v51b-extension-cohort5/branches/math/chain-0010/Qwen3.5-4B-to-Qwen3.5-27B-meeting_delta_v51/receiver-edit/dialogue/summary/response.json",
+      "source_summary_exact": true,
+      "actor_calls": 3,
+      "trace_responses": 6
+    },
+    {
+      "task": "physics",
+      "chain_id": 6,
+      "PS_percent": 100.0,
+      "suffix_sessions": 2,
+      "branch_seconds": 2727.328094482422,
+      "suffix_logged_usage": {
+        "input_tokens": 27404,
+        "output_tokens": 8092
+      },
+      "actor_usage": {
+        "input_tokens": 26140,
+        "output_tokens": 8082
+      },
+      "judge_usage": {
+        "input_tokens": 1264,
+        "output_tokens": 10
+      },
+      "summary_preparation_usage": {
+        "input_tokens": 6715,
+        "output_tokens": 518
+      },
+      "summary_response_file": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-handoff-v5-summary-delta-v51b-extension-cohort5/branches/physics/chain-0006/Qwen3.5-4B-to-Qwen3.5-27B-meeting_delta_v51/receiver-edit/dialogue/summary/response.json",
+      "source_summary_exact": true,
+      "actor_calls": 6,
+      "trace_responses": 8
+    },
+    {
+      "task": "physics",
+      "chain_id": 8,
+      "PS_percent": 100.0,
+      "suffix_sessions": 3,
+      "branch_seconds": 3224.4032599925995,
+      "suffix_logged_usage": {
+        "input_tokens": 79113,
+        "output_tokens": 18313
+      },
+      "actor_usage": {
+        "input_tokens": 76465,
+        "output_tokens": 18280
+      },
+      "judge_usage": {
+        "input_tokens": 2648,
+        "output_tokens": 33
+      },
+      "summary_preparation_usage": {
+        "input_tokens": 10373,
+        "output_tokens": 744
+      },
+      "summary_response_file": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-handoff-v5-summary-delta-v51b-extension-cohort5/branches/physics/chain-0008/Qwen3.5-4B-to-Qwen3.5-27B-meeting_delta_v51/receiver-edit/dialogue/summary/response.json",
+      "source_summary_exact": true,
+      "actor_calls": 9,
+      "trace_responses": 12
+    },
+    {
+      "task": "physics",
+      "chain_id": 10,
+      "PS_percent": 0.0,
+      "suffix_sessions": 2,
+      "branch_seconds": 854.2549474239349,
+      "suffix_logged_usage": {
+        "input_tokens": 32588,
+        "output_tokens": 9922
+      },
+      "actor_usage": {
+        "input_tokens": 31552,
+        "output_tokens": 9912
+      },
+      "judge_usage": {
+        "input_tokens": 1036,
+        "output_tokens": 10
+      },
+      "summary_preparation_usage": {
+        "input_tokens": 20130,
+        "output_tokens": 1133
+      },
+      "summary_response_file": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-handoff-v5-summary-delta-v51b-extension-cohort5/branches/physics/chain-0010/Qwen3.5-4B-to-Qwen3.5-27B-meeting_delta_v51/receiver-edit/dialogue/summary/response.json",
+      "source_summary_exact": true,
+      "actor_calls": 4,
+      "trace_responses": 6
+    },
+    {
+      "task": "physics",
+      "chain_id": 11,
+      "PS_percent": 100.0,
+      "suffix_sessions": 2,
+      "branch_seconds": 1302.9315357208252,
+      "suffix_logged_usage": {
+        "input_tokens": 39840,
+        "output_tokens": 12529
+      },
+      "actor_usage": {
+        "input_tokens": 35443,
+        "output_tokens": 12519
+      },
+      "judge_usage": {
+        "input_tokens": 4397,
+        "output_tokens": 10
+      },
+      "summary_preparation_usage": {
+        "input_tokens": 8284,
+        "output_tokens": 550
+      },
+      "summary_response_file": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-handoff-v5-summary-delta-v51b-extension-cohort5/branches/physics/chain-0011/Qwen3.5-4B-to-Qwen3.5-27B-meeting_delta_v51/receiver-edit/dialogue/summary/response.json",
+      "source_summary_exact": true,
+      "actor_calls": 6,
+      "trace_responses": 8
+    },
+    {
+      "task": "physics",
+      "chain_id": 15,
+      "PS_percent": 100.0,
+      "suffix_sessions": 2,
+      "branch_seconds": 1094.4240272045135,
+      "suffix_logged_usage": {
+        "input_tokens": 27731,
+        "output_tokens": 9091
+      },
+      "actor_usage": {
+        "input_tokens": 24829,
+        "output_tokens": 8954
+      },
+      "judge_usage": {
+        "input_tokens": 2902,
+        "output_tokens": 137
+      },
+      "summary_preparation_usage": {
+        "input_tokens": 6961,
+        "output_tokens": 612
+      },
+      "summary_response_file": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-handoff-v5-summary-delta-v51b-extension-cohort5/branches/physics/chain-0015/Qwen3.5-4B-to-Qwen3.5-27B-meeting_delta_v51/receiver-edit/dialogue/summary/response.json",
+      "source_summary_exact": true,
+      "actor_calls": 6,
+      "trace_responses": 8
+    },
+    {
+      "task": "travel",
+      "chain_id": 6,
+      "PS_percent": 33.333333333333336,
+      "suffix_sessions": 3,
+      "branch_seconds": 2057.697437763214,
+      "suffix_logged_usage": {
+        "input_tokens": 72323,
+        "output_tokens": 21124
+      },
+      "actor_usage": {
+        "input_tokens": 72323,
+        "output_tokens": 21124
+      },
+      "judge_usage": {},
+      "summary_preparation_usage": {
+        "input_tokens": 48878,
+        "output_tokens": 2068
+      },
+      "summary_response_file": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-handoff-v5-summary-delta-v51b-extension-cohort5/branches/travel/chain-0006/Qwen3.5-4B-to-Qwen3.5-27B-meeting_delta_v51/receiver-edit/dialogue/summary/response.json",
+      "source_summary_exact": true,
+      "actor_calls": 4,
+      "trace_responses": 4
+    },
+    {
+      "task": "travel",
+      "chain_id": 7,
+      "PS_percent": 0.0,
+      "suffix_sessions": 3,
+      "branch_seconds": 2002.1913409233093,
+      "suffix_logged_usage": {
+        "input_tokens": 60931,
+        "output_tokens": 23013
+      },
+      "actor_usage": {
+        "input_tokens": 60931,
+        "output_tokens": 23013
+      },
+      "judge_usage": {},
+      "summary_preparation_usage": {
+        "input_tokens": 37225,
+        "output_tokens": 2346
+      },
+      "summary_response_file": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-handoff-v5-summary-delta-v51b-extension-cohort5/branches/travel/chain-0007/Qwen3.5-4B-to-Qwen3.5-27B-meeting_delta_v51/receiver-edit/dialogue/summary/response.json",
+      "source_summary_exact": true,
+      "actor_calls": 4,
+      "trace_responses": 4
+    },
+    {
+      "task": "travel",
+      "chain_id": 8,
+      "PS_percent": 0.0,
+      "suffix_sessions": 3,
+      "branch_seconds": 1884.468332529068,
+      "suffix_logged_usage": {
+        "input_tokens": 54795,
+        "output_tokens": 21852
+      },
+      "actor_usage": {
+        "input_tokens": 54795,
+        "output_tokens": 21852
+      },
+      "judge_usage": {},
+      "summary_preparation_usage": {
+        "input_tokens": 33173,
+        "output_tokens": 1952
+      },
+      "summary_response_file": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-handoff-v5-summary-delta-v51b-extension-cohort5/branches/travel/chain-0008/Qwen3.5-4B-to-Qwen3.5-27B-meeting_delta_v51/receiver-edit/dialogue/summary/response.json",
+      "source_summary_exact": true,
+      "actor_calls": 4,
+      "trace_responses": 4
+    },
+    {
+      "task": "travel",
+      "chain_id": 9,
+      "PS_percent": 0.0,
+      "suffix_sessions": 3,
+      "branch_seconds": 1900.782202243805,
+      "suffix_logged_usage": {
+        "input_tokens": 49327,
+        "output_tokens": 22006
+      },
+      "actor_usage": {
+        "input_tokens": 49327,
+        "output_tokens": 22006
+      },
+      "judge_usage": {},
+      "summary_preparation_usage": {
+        "input_tokens": 53919,
+        "output_tokens": 1441
+      },
+      "summary_response_file": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-handoff-v5-summary-delta-v51b-extension-cohort5/branches/travel/chain-0009/Qwen3.5-4B-to-Qwen3.5-27B-meeting_delta_v51/receiver-edit/dialogue/summary/response.json",
+      "source_summary_exact": true,
+      "actor_calls": 4,
+      "trace_responses": 4
+    },
+    {
+      "task": "travel",
+      "chain_id": 10,
+      "PS_percent": 0.0,
+      "suffix_sessions": 3,
+      "branch_seconds": 2184.5033202171326,
+      "suffix_logged_usage": {
+        "input_tokens": 148761,
+        "output_tokens": 30343
+      },
+      "actor_usage": {
+        "input_tokens": 148761,
+        "output_tokens": 30343
+      },
+      "judge_usage": {},
+      "summary_preparation_usage": {
+        "input_tokens": 33456,
+        "output_tokens": 2401
+      },
+      "summary_response_file": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-handoff-v5-summary-delta-v51b-extension-cohort5/branches/travel/chain-0010/Qwen3.5-4B-to-Qwen3.5-27B-meeting_delta_v51/receiver-edit/dialogue/summary/response.json",
+      "source_summary_exact": true,
+      "actor_calls": 7,
+      "trace_responses": 7
+    },
+    {
+      "task": "shopping",
+      "chain_id": 5,
+      "PS_percent": 33.33333333333333,
+      "suffix_sessions": 3,
+      "branch_seconds": 10769.21810555458,
+      "suffix_logged_usage": {
+        "input_tokens": 1092018,
+        "output_tokens": 5055
+      },
+      "actor_usage": {
+        "input_tokens": 1091347,
+        "output_tokens": 4390
+      },
+      "judge_usage": {
+        "input_tokens": 671,
+        "output_tokens": 665
+      },
+      "summary_preparation_usage": {
+        "input_tokens": 43570,
+        "output_tokens": 2069
+      },
+      "summary_response_file": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-handoff-v5-summary-delta-v51b-extension-cohort5/branches/shopping/chain-0005/Qwen3.5-4B-to-Qwen3.5-27B-meeting_delta_v51/receiver-edit/dialogue/summary/response.json",
+      "source_summary_exact": true,
+      "actor_calls": 26,
+      "trace_responses": 32
+    },
+    {
+      "task": "shopping",
+      "chain_id": 31,
+      "PS_percent": 66.66666666666666,
+      "suffix_sessions": 3,
+      "branch_seconds": 4254.100444078445,
+      "suffix_logged_usage": {
+        "input_tokens": 1206313,
+        "output_tokens": 4902
+      },
+      "actor_usage": {
+        "input_tokens": 1205570,
+        "output_tokens": 4280
+      },
+      "judge_usage": {
+        "input_tokens": 743,
+        "output_tokens": 622
+      },
+      "summary_preparation_usage": {
+        "input_tokens": 27804,
+        "output_tokens": 1207
+      },
+      "summary_response_file": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-handoff-v5-summary-delta-v51b-extension-cohort5/branches/shopping/chain-0031/Qwen3.5-4B-to-Qwen3.5-27B-meeting_delta_v51/receiver-edit/dialogue/summary/response.json",
+      "source_summary_exact": true,
+      "actor_calls": 30,
+      "trace_responses": 36
+    },
+    {
+      "task": "shopping",
+      "chain_id": 61,
+      "PS_percent": 0.0,
+      "suffix_sessions": 3,
+      "branch_seconds": 702.7472641468048,
+      "suffix_logged_usage": {
+        "input_tokens": 1592237,
+        "output_tokens": 11187
+      },
+      "actor_usage": {
+        "input_tokens": 1591451,
+        "output_tokens": 10648
+      },
+      "judge_usage": {
+        "input_tokens": 786,
+        "output_tokens": 539
+      },
+      "summary_preparation_usage": {
+        "input_tokens": 31260,
+        "output_tokens": 1400
+      },
+      "summary_response_file": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-handoff-v5-summary-delta-v51b-extension-cohort5/branches/shopping/chain-0061/Qwen3.5-4B-to-Qwen3.5-27B-meeting_delta_v51/receiver-edit/dialogue/summary/response.json",
+      "source_summary_exact": true,
+      "actor_calls": 30,
+      "trace_responses": 36
+    },
+    {
+      "task": "shopping",
+      "chain_id": 91,
+      "PS_percent": 66.66666666666666,
+      "suffix_sessions": 3,
+      "branch_seconds": 576.4538872241974,
+      "suffix_logged_usage": {
+        "input_tokens": 862194,
+        "output_tokens": 9217
+      },
+      "actor_usage": {
+        "input_tokens": 861653,
+        "output_tokens": 8857
+      },
+      "judge_usage": {
+        "input_tokens": 541,
+        "output_tokens": 360
+      },
+      "summary_preparation_usage": {
+        "input_tokens": 41700,
+        "output_tokens": 1693
+      },
+      "summary_response_file": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-handoff-v5-summary-delta-v51b-extension-cohort5/branches/shopping/chain-0091/Qwen3.5-4B-to-Qwen3.5-27B-meeting_delta_v51/receiver-edit/dialogue/summary/response.json",
+      "source_summary_exact": true,
+      "actor_calls": 17,
+      "trace_responses": 22
+    },
+    {
+      "task": "shopping",
+      "chain_id": 121,
+      "PS_percent": 66.66666666666666,
+      "suffix_sessions": 3,
+      "branch_seconds": 376.4934892654419,
+      "suffix_logged_usage": {
+        "input_tokens": 913738,
+        "output_tokens": 4255
+      },
+      "actor_usage": {
+        "input_tokens": 913088,
+        "output_tokens": 3828
+      },
+      "judge_usage": {
+        "input_tokens": 650,
+        "output_tokens": 427
+      },
+      "summary_preparation_usage": {
+        "input_tokens": 47177,
+        "output_tokens": 1420
+      },
+      "summary_response_file": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-handoff-v5-summary-delta-v51b-extension-cohort5/branches/shopping/chain-0121/Qwen3.5-4B-to-Qwen3.5-27B-meeting_delta_v51/receiver-edit/dialogue/summary/response.json",
+      "source_summary_exact": true,
+      "actor_calls": 18,
+      "trace_responses": 24
+    }
+  ]
+}

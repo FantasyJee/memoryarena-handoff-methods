@@ -1,0 +1,75 @@
+{
+  "at": 1795597990.7720037,
+  "status": "completed_with_protocol_deviations",
+  "all_complete": true,
+  "all_conditions_resolved": true,
+  "complete": 38,
+  "expected": 38,
+  "completed_suffix_sessions": 127,
+  "terminal_failures": 0,
+  "branch_protocol_checks_passed": 38,
+  "strict_protocol_passed": false,
+  "strict_protocol_issue_count": 2,
+  "execution_issues": [
+    {
+      "type": "incomplete_branches_restarted_without_full_response_preservation",
+      "branches": [
+        "math/1",
+        "physics/1",
+        "travel/1",
+        "shopping/1"
+      ],
+      "reason": "Output configuration retained historical directories; the first Travel scoring attempt failed.",
+      "affects": "Strict no-resampling claim; incomplete branches were restarted after a plumbing error, not chosen by score."
+    },
+    {
+      "type": "discarded_attempt_cost_unknown",
+      "affects": "Whole-run physical computation and total recovery latency cannot be fully reconstructed.",
+      "reported_cost_scope": "Retained successful suffix traces only; startup probes, discarded attempts and queue time excluded."
+    }
+  ],
+  "input_checks": {
+    "handoff_content_identical": {
+      "passed": 38,
+      "checked": 38
+    },
+    "dialogue_request_response_identical": {
+      "passed": 38,
+      "checked": 38
+    },
+    "first_messages_identical": {
+      "passed": 38,
+      "checked": 38
+    },
+    "first_render_identical": {
+      "passed": 38,
+      "checked": 38
+    },
+    "first_sent_payload_identical": {
+      "passed": 38,
+      "checked": 38
+    },
+    "first_token_ids_identical": {
+      "passed": 38,
+      "checked": 38
+    },
+    "protocol_passed": {
+      "passed": 38,
+      "checked": 38
+    }
+  },
+  "frozen_old_outcomes_verified": 76,
+  "new_source_calls": 0,
+  "new_handoff_calls": 0,
+  "retained_suffix_actor_calls": 408,
+  "actual_actor_models": [
+    "Qwen3.5-4B"
+  ],
+  "discarded_attempt_compute_unknown": true,
+  "cost_scope": "Retained suffix Actor plus Judge logical trace usage.",
+  "original_meeting_handoff_cost_not_regenerated": true,
+  "automatic_cleanup_verified": true,
+  "gpu_snapshot": "0, 1, 0\n1, 1, 0\n2, 1, 0\n3, 1, 0\n4, 1, 0\n5, 1, 0\n6, 1, 0\n",
+  "controller_alive": false,
+  "report": "paired-server-comparison.json"
+}

@@ -1,0 +1,28 @@
+{
+  "at": 1795597989.4801004,
+  "issues": [
+    {
+      "type": "incomplete_branches_restarted_without_full_response_preservation",
+      "branches": [
+        "math/1",
+        "physics/1",
+        "travel/1",
+        "shopping/1"
+      ],
+      "reason": "Output configuration retained historical directories; the first Travel scoring attempt failed.",
+      "affects": "Strict no-resampling claim; incomplete branches were restarted after a plumbing error, not chosen by score."
+    },
+    {
+      "type": "discarded_attempt_cost_unknown",
+      "affects": "Whole-run physical computation and total recovery latency cannot be fully reconstructed.",
+      "reported_cost_scope": "Retained successful suffix traces only; startup probes, discarded attempts and queue time excluded."
+    }
+  ],
+  "ancillary_artifact_overwrite": {
+    "file": "/home/server/TY-storage188-data1/TY/new-model-old-habits/runs/181-raw27b-to4b-repeat-cohort10-20261122/judge-gate.json",
+    "reason": "Copied preflight configuration initially pointed to the historical Raw output file.",
+    "affected": "Ancillary Judge preflight metadata only; original outcomes and trajectories verified unchanged.",
+    "original_ancillary_file_restored": false
+  },
+  "interpretation": "38 retained, valid scored branches. Overall execution had documented deviations; do not label the entire run strict protocol passed."
+}

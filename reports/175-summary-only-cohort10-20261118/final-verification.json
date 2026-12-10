@@ -1,0 +1,351 @@
+{
+  "at": 1795017799.6421275,
+  "status": "passed",
+  "complete_branches": 40,
+  "expected_branches": 40,
+  "protocol_issue_count": 0,
+  "saved_suffix_sessions": 132,
+  "independent_review_passed": true,
+  "real_input_checks": [
+    {
+      "task": "math",
+      "chain_id": 0,
+      "actual_input_exact": true,
+      "source_prefix_paired": true,
+      "summary_paired": true,
+      "new_handoff_calls": 0
+    },
+    {
+      "task": "math",
+      "chain_id": 1,
+      "actual_input_exact": true,
+      "source_prefix_paired": true,
+      "summary_paired": true,
+      "new_handoff_calls": 0
+    },
+    {
+      "task": "math",
+      "chain_id": 2,
+      "actual_input_exact": true,
+      "source_prefix_paired": true,
+      "summary_paired": true,
+      "new_handoff_calls": 0
+    },
+    {
+      "task": "math",
+      "chain_id": 4,
+      "actual_input_exact": true,
+      "source_prefix_paired": true,
+      "summary_paired": true,
+      "new_handoff_calls": 0
+    },
+    {
+      "task": "math",
+      "chain_id": 5,
+      "actual_input_exact": true,
+      "source_prefix_paired": true,
+      "summary_paired": true,
+      "new_handoff_calls": 0
+    },
+    {
+      "task": "physics",
+      "chain_id": 1,
+      "actual_input_exact": true,
+      "source_prefix_paired": true,
+      "summary_paired": true,
+      "new_handoff_calls": 0
+    },
+    {
+      "task": "physics",
+      "chain_id": 2,
+      "actual_input_exact": true,
+      "source_prefix_paired": true,
+      "summary_paired": true,
+      "new_handoff_calls": 0
+    },
+    {
+      "task": "physics",
+      "chain_id": 3,
+      "actual_input_exact": true,
+      "source_prefix_paired": true,
+      "summary_paired": true,
+      "new_handoff_calls": 0
+    },
+    {
+      "task": "physics",
+      "chain_id": 4,
+      "actual_input_exact": true,
+      "source_prefix_paired": true,
+      "summary_paired": true,
+      "new_handoff_calls": 0
+    },
+    {
+      "task": "physics",
+      "chain_id": 5,
+      "actual_input_exact": true,
+      "source_prefix_paired": true,
+      "summary_paired": true,
+      "new_handoff_calls": 0
+    },
+    {
+      "task": "travel",
+      "chain_id": 1,
+      "actual_input_exact": true,
+      "source_prefix_paired": true,
+      "summary_paired": true,
+      "new_handoff_calls": 0
+    },
+    {
+      "task": "travel",
+      "chain_id": 2,
+      "actual_input_exact": true,
+      "source_prefix_paired": true,
+      "summary_paired": true,
+      "new_handoff_calls": 0
+    },
+    {
+      "task": "travel",
+      "chain_id": 3,
+      "actual_input_exact": true,
+      "source_prefix_paired": true,
+      "summary_paired": true,
+      "new_handoff_calls": 0
+    },
+    {
+      "task": "travel",
+      "chain_id": 4,
+      "actual_input_exact": true,
+      "source_prefix_paired": true,
+      "summary_paired": true,
+      "new_handoff_calls": 0
+    },
+    {
+      "task": "travel",
+      "chain_id": 5,
+      "actual_input_exact": true,
+      "source_prefix_paired": true,
+      "summary_paired": true,
+      "new_handoff_calls": 0
+    },
+    {
+      "task": "shopping",
+      "chain_id": 1,
+      "actual_input_exact": true,
+      "source_prefix_paired": true,
+      "summary_paired": true,
+      "new_handoff_calls": 0
+    },
+    {
+      "task": "shopping",
+      "chain_id": 30,
+      "actual_input_exact": true,
+      "source_prefix_paired": true,
+      "summary_paired": true,
+      "new_handoff_calls": 0
+    },
+    {
+      "task": "shopping",
+      "chain_id": 60,
+      "actual_input_exact": true,
+      "source_prefix_paired": true,
+      "summary_paired": true,
+      "new_handoff_calls": 0
+    },
+    {
+      "task": "shopping",
+      "chain_id": 90,
+      "actual_input_exact": true,
+      "source_prefix_paired": true,
+      "summary_paired": true,
+      "new_handoff_calls": 0
+    },
+    {
+      "task": "shopping",
+      "chain_id": 120,
+      "actual_input_exact": true,
+      "source_prefix_paired": true,
+      "summary_paired": true,
+      "new_handoff_calls": 0
+    },
+    {
+      "task": "math",
+      "chain_id": 6,
+      "actual_input_exact": true,
+      "source_prefix_paired": true,
+      "summary_paired": true,
+      "new_handoff_calls": 0
+    },
+    {
+      "task": "math",
+      "chain_id": 7,
+      "actual_input_exact": true,
+      "source_prefix_paired": true,
+      "summary_paired": true,
+      "new_handoff_calls": 0
+    },
+    {
+      "task": "math",
+      "chain_id": 8,
+      "actual_input_exact": true,
+      "source_prefix_paired": true,
+      "summary_paired": true,
+      "new_handoff_calls": 0
+    },
+    {
+      "task": "math",
+      "chain_id": 9,
+      "actual_input_exact": true,
+      "source_prefix_paired": true,
+      "summary_paired": true,
+      "new_handoff_calls": 0
+    },
+    {
+      "task": "math",
+      "chain_id": 10,
+      "actual_input_exact": true,
+      "source_prefix_paired": true,
+      "summary_paired": true,
+      "new_handoff_calls": 0
+    },
+    {
+      "task": "physics",
+      "chain_id": 6,
+      "actual_input_exact": true,
+      "source_prefix_paired": true,
+      "summary_paired": true,
+      "new_handoff_calls": 0
+    },
+    {
+      "task": "physics",
+      "chain_id": 8,
+      "actual_input_exact": true,
+      "source_prefix_paired": true,
+      "summary_paired": true,
+      "new_handoff_calls": 0
+    },
+    {
+      "task": "physics",
+      "chain_id": 10,
+      "actual_input_exact": true,
+      "source_prefix_paired": true,
+      "summary_paired": true,
+      "new_handoff_calls": 0
+    },
+    {
+      "task": "physics",
+      "chain_id": 11,
+      "actual_input_exact": true,
+      "source_prefix_paired": true,
+      "summary_paired": true,
+      "new_handoff_calls": 0
+    },
+    {
+      "task": "physics",
+      "chain_id": 15,
+      "actual_input_exact": true,
+      "source_prefix_paired": true,
+      "summary_paired": true,
+      "new_handoff_calls": 0
+    },
+    {
+      "task": "travel",
+      "chain_id": 6,
+      "actual_input_exact": true,
+      "source_prefix_paired": true,
+      "summary_paired": true,
+      "new_handoff_calls": 0
+    },
+    {
+      "task": "travel",
+      "chain_id": 7,
+      "actual_input_exact": true,
+      "source_prefix_paired": true,
+      "summary_paired": true,
+      "new_handoff_calls": 0
+    },
+    {
+      "task": "travel",
+      "chain_id": 8,
+      "actual_input_exact": true,
+      "source_prefix_paired": true,
+      "summary_paired": true,
+      "new_handoff_calls": 0
+    },
+    {
+      "task": "travel",
+      "chain_id": 9,
+      "actual_input_exact": true,
+      "source_prefix_paired": true,
+      "summary_paired": true,
+      "new_handoff_calls": 0
+    },
+    {
+      "task": "travel",
+      "chain_id": 10,
+      "actual_input_exact": true,
+      "source_prefix_paired": true,
+      "summary_paired": true,
+      "new_handoff_calls": 0
+    },
+    {
+      "task": "shopping",
+      "chain_id": 5,
+      "actual_input_exact": true,
+      "source_prefix_paired": true,
+      "summary_paired": true,
+      "new_handoff_calls": 0
+    },
+    {
+      "task": "shopping",
+      "chain_id": 31,
+      "actual_input_exact": true,
+      "source_prefix_paired": true,
+      "summary_paired": true,
+      "new_handoff_calls": 0
+    },
+    {
+      "task": "shopping",
+      "chain_id": 61,
+      "actual_input_exact": true,
+      "source_prefix_paired": true,
+      "summary_paired": true,
+      "new_handoff_calls": 0
+    },
+    {
+      "task": "shopping",
+      "chain_id": 91,
+      "actual_input_exact": true,
+      "source_prefix_paired": true,
+      "summary_paired": true,
+      "new_handoff_calls": 0
+    },
+    {
+      "task": "shopping",
+      "chain_id": 121,
+      "actual_input_exact": true,
+      "source_prefix_paired": true,
+      "summary_paired": true,
+      "new_handoff_calls": 0
+    }
+  ],
+  "unchanged_preserved_files": 1679,
+  "preserved_files_total": 1680,
+  "metadata_log_append_exceptions": [
+    {
+      "file": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-handoff-v51b-summary-only-cohort10/branches/shopping/chain-0001/Qwen3.5-4B-to-Qwen3.5-27B-summary_only_v51/handoff-preflight.log",
+      "original_sha256": "ccb57aadc25c950f1bbd73e6f9f2b977b15f7203cb00950c64ca97dc9a23636e",
+      "current_sha256": "5dab9305827a63879ae2fae8afbcf8298c00d8c51462f108c3eba2a14ac5d784",
+      "original_bytes": 80,
+      "appended_bytes": 80,
+      "appended_text": "REAL_HANDOFF_PASSED shopping Qwen3.5-4B summary_only_v51 completed_summary_only\n",
+      "original_content_prefix_preserved": true,
+      "scientific_result_file": false
+    }
+  ],
+  "scientific_results_unchanged": true,
+  "historical_results_unchanged": true,
+  "original_expected_hashes_unchanged": true,
+  "new_model_calls": 0,
+  "new_judge_calls": 0,
+  "previous_supervisor_finalization_failure_preserved": true
+}

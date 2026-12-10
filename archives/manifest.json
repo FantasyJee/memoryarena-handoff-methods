@@ -1,0 +1,14 @@
+{
+  "archives": [
+    {
+      "path": "archives/snapshot.tar.zst",
+      "bytes": 21920099,
+      "sha256": "34a64ec45f3f4b8bddf3babd1a4da2842de6af5085f400fdd5cb7816886efe85"
+    },
+    {
+      "path": "archives/terminal-failures.tar.gz",
+      "bytes": 3225,
+      "sha256": "5e5082ee1f4000984e8516eb3a4ccf095a9d21a99d34fdf5f28c127db5c334ff"
+    }
+  ]
+}

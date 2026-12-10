@@ -1,0 +1,104 @@
+{
+  "status": "passed",
+  "source_files": 22185,
+  "source_bytes": 1626211275,
+  "errors": [],
+  "credential_pattern_paths": [],
+  "runs": [
+    {
+      "run_id": "175-handoff-v5-summary-delta-v51b-cohort5",
+      "jobs": 40,
+      "methods": {
+        "none": 20,
+        "meeting_delta_v51": 20
+      }
+    },
+    {
+      "run_id": "175-handoff-v5-summary-delta-v51b-extension-cohort5",
+      "jobs": 40,
+      "methods": {
+        "none": 20,
+        "meeting_delta_v51": 20
+      }
+    },
+    {
+      "run_id": "175-handoff-v51b-summary-only-cohort10",
+      "jobs": 80,
+      "methods": {
+        "none": 40,
+        "summary_only_v51": 40
+      }
+    },
+    {
+      "run_id": "175-raw-teachback-v2b-cohort10-extension",
+      "jobs": 144,
+      "methods": {
+        "none": 36,
+        "raw": 36,
+        "understanding_v2_plain_meeting": 36,
+        "understanding_v2_card_meeting": 36
+      }
+    },
+    {
+      "run_id": "175-raw-teachback-v2b-pilot",
+      "jobs": 16,
+      "methods": {
+        "none": 4,
+        "raw": 4,
+        "understanding_v2_plain_meeting": 4,
+        "understanding_v2_card_meeting": 4
+      }
+    },
+    {
+      "run_id": "175-raw27b-to4b-repeat-matched38-20261124",
+      "jobs": 76,
+      "methods": {
+        "none": 38,
+        "raw": 38
+      }
+    },
+    {
+      "run_id": "181-forward-v51b-raw-tradeoff-20261125",
+      "jobs": 524,
+      "methods": {
+        "none": 228,
+        "raw": 148,
+        "meeting_delta_v51": 148
+      }
+    },
+    {
+      "run_id": "181-paper-swap50-v5-cohort10-extension",
+      "jobs": 80,
+      "methods": {
+        "none": 40,
+        "raw": 40
+      }
+    },
+    {
+      "run_id": "181-paper-swap50-v5-cohort5",
+      "jobs": 80,
+      "methods": {
+        "none": 40,
+        "raw": 40
+      }
+    },
+    {
+      "run_id": "181-raw27b-to4b-repeat-cohort10-20261122",
+      "jobs": 80,
+      "methods": {
+        "none": 40,
+        "raw": 40
+      }
+    },
+    {
+      "run_id": "181-v2b-plain-meeting-replay-20261125",
+      "jobs": 76,
+      "methods": {
+        "none": 38,
+        "understanding_v2_plain_meeting": 38
+      }
+    }
+  ],
+  "model_calls": 0,
+  "judge_calls": 0
+}

@@ -1,0 +1,148 @@
+{
+  "status": "passed",
+  "files": 22180,
+  "bytes": 1626207574,
+  "missing_required": [],
+  "credential_pattern_paths": [],
+  "skipped": [
+    {
+      "path": "/data1/TY/new-model-old-habits/runs/181-official-validation-20261108/upstream/env/env_systems/travel_planner_env/database/flights/clean_Flights_2022.csv",
+      "reason": "external_large_asset",
+      "bytes": 304807007
+    }
+  ],
+  "runs": [
+    {
+      "run_id": "181-paper-swap50-v5-cohort5",
+      "original_manifest_jobs": 120,
+      "exported_jobs": 80,
+      "methods": {
+        "none": 40,
+        "raw": 40
+      },
+      "outcomes": 80,
+      "method_failures": 0
+    },
+    {
+      "run_id": "181-paper-swap50-v5-cohort10-extension",
+      "original_manifest_jobs": 120,
+      "exported_jobs": 80,
+      "methods": {
+        "none": 40,
+        "raw": 40
+      },
+      "outcomes": 80,
+      "method_failures": 0
+    },
+    {
+      "run_id": "175-handoff-v5-summary-delta-v51b-cohort5",
+      "original_manifest_jobs": 40,
+      "exported_jobs": 40,
+      "methods": {
+        "none": 20,
+        "meeting_delta_v51": 20
+      },
+      "outcomes": 40,
+      "method_failures": 0
+    },
+    {
+      "run_id": "175-handoff-v5-summary-delta-v51b-extension-cohort5",
+      "original_manifest_jobs": 40,
+      "exported_jobs": 40,
+      "methods": {
+        "none": 20,
+        "meeting_delta_v51": 20
+      },
+      "outcomes": 40,
+      "method_failures": 0
+    },
+    {
+      "run_id": "175-handoff-v51b-summary-only-cohort10",
+      "original_manifest_jobs": 80,
+      "exported_jobs": 80,
+      "methods": {
+        "none": 40,
+        "summary_only_v51": 40
+      },
+      "outcomes": 80,
+      "method_failures": 0
+    },
+    {
+      "run_id": "175-raw-teachback-v2b-pilot",
+      "original_manifest_jobs": 24,
+      "exported_jobs": 16,
+      "methods": {
+        "none": 4,
+        "raw": 4,
+        "understanding_v2_plain_meeting": 4,
+        "understanding_v2_card_meeting": 4
+      },
+      "outcomes": 16,
+      "method_failures": 0
+    },
+    {
+      "run_id": "175-raw-teachback-v2b-cohort10-extension",
+      "original_manifest_jobs": 216,
+      "exported_jobs": 144,
+      "methods": {
+        "none": 36,
+        "raw": 36,
+        "understanding_v2_plain_meeting": 36,
+        "understanding_v2_card_meeting": 36
+      },
+      "outcomes": 141,
+      "method_failures": 0
+    },
+    {
+      "run_id": "181-raw27b-to4b-repeat-cohort10-20261122",
+      "original_manifest_jobs": 80,
+      "exported_jobs": 80,
+      "methods": {
+        "none": 40,
+        "raw": 40
+      },
+      "outcomes": 80,
+      "method_failures": 0
+    },
+    {
+      "run_id": "175-raw27b-to4b-repeat-matched38-20261124",
+      "original_manifest_jobs": 76,
+      "exported_jobs": 76,
+      "methods": {
+        "none": 38,
+        "raw": 38
+      },
+      "outcomes": 76,
+      "method_failures": 0
+    },
+    {
+      "run_id": "181-v2b-plain-meeting-replay-20261125",
+      "original_manifest_jobs": 76,
+      "exported_jobs": 76,
+      "methods": {
+        "none": 38,
+        "understanding_v2_plain_meeting": 38
+      },
+      "outcomes": 76,
+      "method_failures": 0
+    },
+    {
+      "run_id": "181-forward-v51b-raw-tradeoff-20261125",
+      "original_manifest_jobs": 524,
+      "exported_jobs": 524,
+      "methods": {
+        "none": 228,
+        "raw": 148,
+        "meeting_delta_v51": 148
+      },
+      "outcomes": 341,
+      "method_failures": 0
+    }
+  ],
+  "model_calls": 0,
+  "judge_calls": 0,
+  "omissions": [
+    "Weights, virtualenvs, caches, databases, bulk Actor/Judge HTTP traces, repeated per-session histories and output logs",
+    "Non-requested self arms and legacy paper Summary arms; original manifests retained unchanged"
+  ]
+}

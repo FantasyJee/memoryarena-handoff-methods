@@ -1,0 +1,17 @@
+{
+  "at": 1795320924.20732,
+  "status": "passed",
+  "complete_branches": 16,
+  "expected_branches": 16,
+  "resolved_conditions": 16,
+  "all_conditions_resolved": true,
+  "all_complete": true,
+  "historical_raw_conditions": 4,
+  "pilot_reused_conditions": 0,
+  "recorded_failures": [],
+  "unexplained_protocol_issues": [],
+  "strict_protocol_issue_count": 0,
+  "controller_exit_code": 0,
+  "preserved_results_unchanged": true,
+  "missing_scores_imputed": false
+}

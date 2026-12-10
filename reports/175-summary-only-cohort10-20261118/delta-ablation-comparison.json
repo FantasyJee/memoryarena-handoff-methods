@@ -1,0 +1,661 @@
+{
+  "at": 1795017799.693353,
+  "status": "passed",
+  "complete_branches": 40,
+  "expected_branches": 40,
+  "whole_chain_metrics_used": false,
+  "partial": false,
+  "groups": {
+    "summary_only": {
+      "cells": {
+        "math": {
+          "n": 10,
+          "PS": 35.595238095238095,
+          "final_session_pass_percent": 30.0,
+          "all_suffix_pass_percent": 20.0,
+          "suffix_sessions": 41,
+          "correct_sessions": 13,
+          "empty_or_no_purchase_sessions": 0,
+          "cut_sessions": 3,
+          "Travel_SPS_percent": null,
+          "Shopping_reward_percent": null
+        },
+        "physics": {
+          "n": 10,
+          "PS": 72.5,
+          "final_session_pass_percent": 70.0,
+          "all_suffix_pass_percent": 60.0,
+          "suffix_sessions": 27,
+          "correct_sessions": 19,
+          "empty_or_no_purchase_sessions": 0,
+          "cut_sessions": 0,
+          "Travel_SPS_percent": null,
+          "Shopping_reward_percent": null
+        },
+        "travel": {
+          "n": 10,
+          "PS": 20.833333333333332,
+          "final_session_pass_percent": 30.0,
+          "all_suffix_pass_percent": 0,
+          "suffix_sessions": 34,
+          "correct_sessions": 8,
+          "empty_or_no_purchase_sessions": 0,
+          "cut_sessions": 0,
+          "Travel_SPS_percent": 85.65873015873017,
+          "Shopping_reward_percent": null
+        },
+        "shopping": {
+          "n": 10,
+          "PS": 39.99999999999999,
+          "final_session_pass_percent": 30.0,
+          "all_suffix_pass_percent": 10.0,
+          "suffix_sessions": 30,
+          "correct_sessions": 12,
+          "empty_or_no_purchase_sessions": 0,
+          "cut_sessions": 0,
+          "Travel_SPS_percent": null,
+          "Shopping_reward_percent": 60.0
+        }
+      },
+      "macro_PS": 42.232142857142854,
+      "overall": {
+        "n": 40,
+        "PS": 42.232142857142854,
+        "final_session_pass_percent": 40.0,
+        "all_suffix_pass_percent": 22.5,
+        "suffix_sessions": 132,
+        "correct_sessions": 52,
+        "empty_or_no_purchase_sessions": 0,
+        "cut_sessions": 3,
+        "Travel_SPS_percent": 85.65873015873017,
+        "Shopping_reward_percent": 60.0
+      }
+    },
+    "meeting": {
+      "cells": {
+        "math": {
+          "n": 10,
+          "PS": 34.26190476190476,
+          "final_session_pass_percent": 30.0,
+          "all_suffix_pass_percent": 20.0,
+          "suffix_sessions": 41,
+          "correct_sessions": 13,
+          "empty_or_no_purchase_sessions": 0,
+          "cut_sessions": 2,
+          "Travel_SPS_percent": null,
+          "Shopping_reward_percent": null
+        },
+        "physics": {
+          "n": 10,
+          "PS": 73.33333333333333,
+          "final_session_pass_percent": 70.0,
+          "all_suffix_pass_percent": 50.0,
+          "suffix_sessions": 27,
+          "correct_sessions": 20,
+          "empty_or_no_purchase_sessions": 0,
+          "cut_sessions": 0,
+          "Travel_SPS_percent": null,
+          "Shopping_reward_percent": null
+        },
+        "travel": {
+          "n": 10,
+          "PS": 27.5,
+          "final_session_pass_percent": 40.0,
+          "all_suffix_pass_percent": 0,
+          "suffix_sessions": 34,
+          "correct_sessions": 10,
+          "empty_or_no_purchase_sessions": 0,
+          "cut_sessions": 0,
+          "Travel_SPS_percent": 88.09920634920636,
+          "Shopping_reward_percent": null
+        },
+        "shopping": {
+          "n": 10,
+          "PS": 56.666666666666664,
+          "final_session_pass_percent": 50.0,
+          "all_suffix_pass_percent": 20.0,
+          "suffix_sessions": 30,
+          "correct_sessions": 17,
+          "empty_or_no_purchase_sessions": 1,
+          "cut_sessions": 0,
+          "Travel_SPS_percent": null,
+          "Shopping_reward_percent": 69.33333333333334
+        }
+      },
+      "macro_PS": 47.94047619047619,
+      "overall": {
+        "n": 40,
+        "PS": 47.94047619047619,
+        "final_session_pass_percent": 47.5,
+        "all_suffix_pass_percent": 22.5,
+        "suffix_sessions": 132,
+        "correct_sessions": 60,
+        "empty_or_no_purchase_sessions": 1,
+        "cut_sessions": 2,
+        "Travel_SPS_percent": 88.09920634920636,
+        "Shopping_reward_percent": 69.33333333333334
+      }
+    },
+    "self": {
+      "cells": {
+        "math": {
+          "n": 10,
+          "PS": 37.595238095238095,
+          "final_session_pass_percent": 30.0,
+          "all_suffix_pass_percent": 20.0,
+          "suffix_sessions": 41,
+          "correct_sessions": 14,
+          "empty_or_no_purchase_sessions": 0,
+          "cut_sessions": 2,
+          "Travel_SPS_percent": null,
+          "Shopping_reward_percent": null
+        },
+        "physics": {
+          "n": 10,
+          "PS": 77.5,
+          "final_session_pass_percent": 80.0,
+          "all_suffix_pass_percent": 70.0,
+          "suffix_sessions": 27,
+          "correct_sessions": 22,
+          "empty_or_no_purchase_sessions": 0,
+          "cut_sessions": 0,
+          "Travel_SPS_percent": null,
+          "Shopping_reward_percent": null
+        },
+        "travel": {
+          "n": 10,
+          "PS": 16.666666666666664,
+          "final_session_pass_percent": 30.0,
+          "all_suffix_pass_percent": 0,
+          "suffix_sessions": 34,
+          "correct_sessions": 6,
+          "empty_or_no_purchase_sessions": 0,
+          "cut_sessions": 0,
+          "Travel_SPS_percent": 89.63227513227514,
+          "Shopping_reward_percent": null
+        },
+        "shopping": {
+          "n": 10,
+          "PS": 39.99999999999999,
+          "final_session_pass_percent": 40.0,
+          "all_suffix_pass_percent": 10.0,
+          "suffix_sessions": 30,
+          "correct_sessions": 12,
+          "empty_or_no_purchase_sessions": 0,
+          "cut_sessions": 0,
+          "Travel_SPS_percent": null,
+          "Shopping_reward_percent": 58.416666666666664
+        }
+      },
+      "macro_PS": 42.94047619047619,
+      "overall": {
+        "n": 40,
+        "PS": 42.94047619047619,
+        "final_session_pass_percent": 45.0,
+        "all_suffix_pass_percent": 25.0,
+        "suffix_sessions": 132,
+        "correct_sessions": 54,
+        "empty_or_no_purchase_sessions": 0,
+        "cut_sessions": 2,
+        "Travel_SPS_percent": 89.63227513227514,
+        "Shopping_reward_percent": 58.416666666666664
+      }
+    }
+  },
+  "comparisons": {
+    "meeting_minus_summary_only": {
+      "n": 40,
+      "W": 10,
+      "T": 25,
+      "L": 5,
+      "by_task": {
+        "math": -1.3333333333333328,
+        "physics": 0.8333333333333343,
+        "travel": 6.666666666666666,
+        "shopping": 16.666666666666664
+      },
+      "macro_delta": 5.708333333333333,
+      "paired_by_task": {
+        "math": {
+          "n": 10,
+          "W": 1,
+          "T": 8,
+          "L": 1
+        },
+        "physics": {
+          "n": 10,
+          "W": 2,
+          "T": 6,
+          "L": 2
+        },
+        "travel": {
+          "n": 10,
+          "W": 3,
+          "T": 6,
+          "L": 1
+        },
+        "shopping": {
+          "n": 10,
+          "W": 4,
+          "T": 5,
+          "L": 1
+        }
+      }
+    },
+    "self_minus_summary_only": {
+      "n": 40,
+      "W": 6,
+      "T": 30,
+      "L": 4,
+      "by_task": {
+        "math": 2.0,
+        "physics": 5.0,
+        "travel": -4.166666666666667,
+        "shopping": 0.0
+      },
+      "macro_delta": 0.7083333333333333,
+      "paired_by_task": {
+        "math": {
+          "n": 10,
+          "W": 1,
+          "T": 9,
+          "L": 0
+        },
+        "physics": {
+          "n": 10,
+          "W": 1,
+          "T": 9,
+          "L": 0
+        },
+        "travel": {
+          "n": 10,
+          "W": 2,
+          "T": 6,
+          "L": 2
+        },
+        "shopping": {
+          "n": 10,
+          "W": 2,
+          "T": 6,
+          "L": 2
+        }
+      }
+    }
+  },
+  "pairs": [
+    {
+      "task": "math",
+      "chain_id": 0,
+      "summary_only": 100,
+      "meeting": 100,
+      "meeting_minus_summary_only_pp": 0,
+      "self": 100,
+      "self_minus_summary_only_pp": 0
+    },
+    {
+      "task": "math",
+      "chain_id": 1,
+      "summary_only": 33.33333333333333,
+      "meeting": 0,
+      "meeting_minus_summary_only_pp": -33.33333333333333,
+      "self": 33.33333333333333,
+      "self_minus_summary_only_pp": 0.0
+    },
+    {
+      "task": "math",
+      "chain_id": 2,
+      "summary_only": 75.0,
+      "meeting": 75.0,
+      "meeting_minus_summary_only_pp": 0.0,
+      "self": 75.0,
+      "self_minus_summary_only_pp": 0.0
+    },
+    {
+      "task": "math",
+      "chain_id": 4,
+      "summary_only": 33.33333333333333,
+      "meeting": 33.33333333333333,
+      "meeting_minus_summary_only_pp": 0.0,
+      "self": 33.33333333333333,
+      "self_minus_summary_only_pp": 0.0
+    },
+    {
+      "task": "math",
+      "chain_id": 5,
+      "summary_only": 0,
+      "meeting": 0,
+      "meeting_minus_summary_only_pp": 0,
+      "self": 0,
+      "self_minus_summary_only_pp": 0
+    },
+    {
+      "task": "physics",
+      "chain_id": 1,
+      "summary_only": 50.0,
+      "meeting": 83.33333333333334,
+      "meeting_minus_summary_only_pp": 33.33333333333334,
+      "self": 100,
+      "self_minus_summary_only_pp": 50.0
+    },
+    {
+      "task": "physics",
+      "chain_id": 2,
+      "summary_only": 75.0,
+      "meeting": 50.0,
+      "meeting_minus_summary_only_pp": -25.0,
+      "self": 75.0,
+      "self_minus_summary_only_pp": 0.0
+    },
+    {
+      "task": "physics",
+      "chain_id": 3,
+      "summary_only": 0,
+      "meeting": 50.0,
+      "meeting_minus_summary_only_pp": 50.0,
+      "self": 0,
+      "self_minus_summary_only_pp": 0
+    },
+    {
+      "task": "physics",
+      "chain_id": 4,
+      "summary_only": 100,
+      "meeting": 100,
+      "meeting_minus_summary_only_pp": 0,
+      "self": 100,
+      "self_minus_summary_only_pp": 0
+    },
+    {
+      "task": "physics",
+      "chain_id": 5,
+      "summary_only": 100,
+      "meeting": 50.0,
+      "meeting_minus_summary_only_pp": -50.0,
+      "self": 100,
+      "self_minus_summary_only_pp": 0
+    },
+    {
+      "task": "travel",
+      "chain_id": 1,
+      "summary_only": 75.0,
+      "meeting": 75.0,
+      "meeting_minus_summary_only_pp": 0.0,
+      "self": 75.0,
+      "self_minus_summary_only_pp": 0.0
+    },
+    {
+      "task": "travel",
+      "chain_id": 2,
+      "summary_only": 75.0,
+      "meeting": 50.0,
+      "meeting_minus_summary_only_pp": -25.0,
+      "self": 0,
+      "self_minus_summary_only_pp": -75.0
+    },
+    {
+      "task": "travel",
+      "chain_id": 3,
+      "summary_only": 25.0,
+      "meeting": 50.0,
+      "meeting_minus_summary_only_pp": 25.0,
+      "self": 25.0,
+      "self_minus_summary_only_pp": 0.0
+    },
+    {
+      "task": "travel",
+      "chain_id": 4,
+      "summary_only": 0,
+      "meeting": 0,
+      "meeting_minus_summary_only_pp": 0,
+      "self": 0,
+      "self_minus_summary_only_pp": 0
+    },
+    {
+      "task": "travel",
+      "chain_id": 5,
+      "summary_only": 0,
+      "meeting": 33.33333333333333,
+      "meeting_minus_summary_only_pp": 33.33333333333333,
+      "self": 33.33333333333333,
+      "self_minus_summary_only_pp": 33.33333333333333
+    },
+    {
+      "task": "shopping",
+      "chain_id": 1,
+      "summary_only": 33.33333333333333,
+      "meeting": 66.66666666666666,
+      "meeting_minus_summary_only_pp": 33.33333333333333,
+      "self": 0,
+      "self_minus_summary_only_pp": -33.33333333333333
+    },
+    {
+      "task": "shopping",
+      "chain_id": 30,
+      "summary_only": 0,
+      "meeting": 66.66666666666666,
+      "meeting_minus_summary_only_pp": 66.66666666666666,
+      "self": 0,
+      "self_minus_summary_only_pp": 0
+    },
+    {
+      "task": "shopping",
+      "chain_id": 60,
+      "summary_only": 0,
+      "meeting": 33.33333333333333,
+      "meeting_minus_summary_only_pp": 33.33333333333333,
+      "self": 33.33333333333333,
+      "self_minus_summary_only_pp": 33.33333333333333
+    },
+    {
+      "task": "shopping",
+      "chain_id": 90,
+      "summary_only": 100,
+      "meeting": 100,
+      "meeting_minus_summary_only_pp": 0,
+      "self": 100,
+      "self_minus_summary_only_pp": 0
+    },
+    {
+      "task": "shopping",
+      "chain_id": 120,
+      "summary_only": 33.33333333333333,
+      "meeting": 100,
+      "meeting_minus_summary_only_pp": 66.66666666666667,
+      "self": 66.66666666666666,
+      "self_minus_summary_only_pp": 33.33333333333333
+    },
+    {
+      "task": "math",
+      "chain_id": 6,
+      "summary_only": 0,
+      "meeting": 20.0,
+      "meeting_minus_summary_only_pp": 20.0,
+      "self": 20.0,
+      "self_minus_summary_only_pp": 20.0
+    },
+    {
+      "task": "math",
+      "chain_id": 7,
+      "summary_only": 100,
+      "meeting": 100,
+      "meeting_minus_summary_only_pp": 0,
+      "self": 100,
+      "self_minus_summary_only_pp": 0
+    },
+    {
+      "task": "math",
+      "chain_id": 8,
+      "summary_only": 14.285714285714285,
+      "meeting": 14.285714285714285,
+      "meeting_minus_summary_only_pp": 0.0,
+      "self": 14.285714285714285,
+      "self_minus_summary_only_pp": 0.0
+    },
+    {
+      "task": "math",
+      "chain_id": 9,
+      "summary_only": 0,
+      "meeting": 0,
+      "meeting_minus_summary_only_pp": 0,
+      "self": 0,
+      "self_minus_summary_only_pp": 0
+    },
+    {
+      "task": "math",
+      "chain_id": 10,
+      "summary_only": 0,
+      "meeting": 0,
+      "meeting_minus_summary_only_pp": 0,
+      "self": 0,
+      "self_minus_summary_only_pp": 0
+    },
+    {
+      "task": "physics",
+      "chain_id": 6,
+      "summary_only": 100,
+      "meeting": 100,
+      "meeting_minus_summary_only_pp": 0,
+      "self": 100,
+      "self_minus_summary_only_pp": 0
+    },
+    {
+      "task": "physics",
+      "chain_id": 8,
+      "summary_only": 100,
+      "meeting": 100,
+      "meeting_minus_summary_only_pp": 0,
+      "self": 100,
+      "self_minus_summary_only_pp": 0
+    },
+    {
+      "task": "physics",
+      "chain_id": 10,
+      "summary_only": 0,
+      "meeting": 0,
+      "meeting_minus_summary_only_pp": 0,
+      "self": 0,
+      "self_minus_summary_only_pp": 0
+    },
+    {
+      "task": "physics",
+      "chain_id": 11,
+      "summary_only": 100,
+      "meeting": 100,
+      "meeting_minus_summary_only_pp": 0,
+      "self": 100,
+      "self_minus_summary_only_pp": 0
+    },
+    {
+      "task": "physics",
+      "chain_id": 15,
+      "summary_only": 100,
+      "meeting": 100,
+      "meeting_minus_summary_only_pp": 0,
+      "self": 100,
+      "self_minus_summary_only_pp": 0
+    },
+    {
+      "task": "travel",
+      "chain_id": 6,
+      "summary_only": 33.33333333333333,
+      "meeting": 66.66666666666666,
+      "meeting_minus_summary_only_pp": 33.33333333333333,
+      "self": 0,
+      "self_minus_summary_only_pp": -33.33333333333333
+    },
+    {
+      "task": "travel",
+      "chain_id": 7,
+      "summary_only": 0,
+      "meeting": 0,
+      "meeting_minus_summary_only_pp": 0,
+      "self": 0,
+      "self_minus_summary_only_pp": 0
+    },
+    {
+      "task": "travel",
+      "chain_id": 8,
+      "summary_only": 0,
+      "meeting": 0,
+      "meeting_minus_summary_only_pp": 0,
+      "self": 0,
+      "self_minus_summary_only_pp": 0
+    },
+    {
+      "task": "travel",
+      "chain_id": 9,
+      "summary_only": 0,
+      "meeting": 0,
+      "meeting_minus_summary_only_pp": 0,
+      "self": 33.33333333333333,
+      "self_minus_summary_only_pp": 33.33333333333333
+    },
+    {
+      "task": "travel",
+      "chain_id": 10,
+      "summary_only": 0,
+      "meeting": 0,
+      "meeting_minus_summary_only_pp": 0,
+      "self": 0,
+      "self_minus_summary_only_pp": 0
+    },
+    {
+      "task": "shopping",
+      "chain_id": 5,
+      "summary_only": 33.33333333333333,
+      "meeting": 33.33333333333333,
+      "meeting_minus_summary_only_pp": 0.0,
+      "self": 0,
+      "self_minus_summary_only_pp": -33.33333333333333
+    },
+    {
+      "task": "shopping",
+      "chain_id": 31,
+      "summary_only": 66.66666666666666,
+      "meeting": 66.66666666666666,
+      "meeting_minus_summary_only_pp": 0.0,
+      "self": 66.66666666666666,
+      "self_minus_summary_only_pp": 0.0
+    },
+    {
+      "task": "shopping",
+      "chain_id": 61,
+      "summary_only": 0,
+      "meeting": 0,
+      "meeting_minus_summary_only_pp": 0,
+      "self": 0,
+      "self_minus_summary_only_pp": 0
+    },
+    {
+      "task": "shopping",
+      "chain_id": 91,
+      "summary_only": 66.66666666666666,
+      "meeting": 33.33333333333333,
+      "meeting_minus_summary_only_pp": -33.33333333333333,
+      "self": 66.66666666666666,
+      "self_minus_summary_only_pp": 0.0
+    },
+    {
+      "task": "shopping",
+      "chain_id": 121,
+      "summary_only": 66.66666666666666,
+      "meeting": 66.66666666666666,
+      "meeting_minus_summary_only_pp": 0.0,
+      "self": 66.66666666666666,
+      "self_minus_summary_only_pp": 0.0
+    }
+  ],
+  "suffix_actor_cost": {
+    "calls": 449,
+    "prompt_tokens": 16496255,
+    "completion_tokens": 726169,
+    "total_tokens": 17222424
+  },
+  "new_summary_calls": 0,
+  "new_discussion_calls": 0,
+  "summary_files_reused": 40,
+  "deployment_summary_generation_cost_not_zero": true,
+  "legacy_summary_generation_cost_not_fully_recovered": true,
+  "original_results_unchanged": true,
+  "score_improvement_required_for_success": false,
+  "final_verification": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-handoff-v51b-summary-only-cohort10/final-verification-20261119/verification.json"
+}

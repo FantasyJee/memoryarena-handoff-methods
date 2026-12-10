@@ -1,0 +1,39 @@
+{
+  "entries": [
+    {
+      "path": "snapshot/project/runs/175-raw-teachback-v2b-cohort10-extension/branches/math/chain-0010/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_plain_meeting/handoff-failure.json",
+      "source_path": "/data1/TY/new-model-old-habits/runs/175-raw-teachback-v2b-cohort10-extension/branches/math/chain-0010/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_plain_meeting/handoff-failure.json",
+      "resolved_source_path": "/data1/TY/new-model-old-habits/runs/175-raw-teachback-v2b-cohort10-extension/branches/math/chain-0010/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_plain_meeting/handoff-failure.json",
+      "bytes": 1062,
+      "sha256": "f891bbb8e033e7df37ae7f93ef8e3eac1760379d4169f89e1eba6400b091911c"
+    },
+    {
+      "path": "snapshot/project/runs/175-raw-teachback-v2b-cohort10-extension/branches/physics/chain-0010/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_plain_meeting/handoff-failure.json",
+      "source_path": "/data1/TY/new-model-old-habits/runs/175-raw-teachback-v2b-cohort10-extension/branches/physics/chain-0010/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_plain_meeting/handoff-failure.json",
+      "resolved_source_path": "/data1/TY/new-model-old-habits/runs/175-raw-teachback-v2b-cohort10-extension/branches/physics/chain-0010/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_plain_meeting/handoff-failure.json",
+      "bytes": 1062,
+      "sha256": "b4bf23bbe937145deedadbdfdecf563707d2cd9846579e3fa560b512f729c6d2"
+    },
+    {
+      "path": "snapshot/project/runs/175-raw-teachback-v2b-cohort10-extension/branches/shopping/chain-0030/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_card_meeting/handoff-failure.json",
+      "source_path": "/data1/TY/new-model-old-habits/runs/175-raw-teachback-v2b-cohort10-extension/branches/shopping/chain-0030/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_card_meeting/handoff-failure.json",
+      "resolved_source_path": "/data1/TY/new-model-old-habits/runs/175-raw-teachback-v2b-cohort10-extension/branches/shopping/chain-0030/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_card_meeting/handoff-failure.json",
+      "bytes": 1321,
+      "sha256": "b80ebcd803ce81407a6c2c3bf63aa8f1908bebb52d58056ce46247ec9be9fb43"
+    },
+    {
+      "path": "snapshot/project/runs/181-forward-v51b-raw-tradeoff-20261125/cuts/last/branches/shopping/chain-0031/Qwen3.5-4B-to-Qwen3.5-27B-meeting_delta_v51/handoff-failure.json",
+      "source_path": "/data1/TY/new-model-old-habits/runs/181-forward-v51b-raw-tradeoff-20261125/cuts/last/branches/shopping/chain-0031/Qwen3.5-4B-to-Qwen3.5-27B-meeting_delta_v51/handoff-failure.json",
+      "resolved_source_path": "/data1/TY/new-model-old-habits/runs/181-forward-v51b-raw-tradeoff-20261125/cuts/last/branches/shopping/chain-0031/Qwen3.5-4B-to-Qwen3.5-27B-meeting_delta_v51/handoff-failure.json",
+      "bytes": 128,
+      "sha256": "858b546cd06e2dae30bbf6b8f2769c2a4cc4144332eaafd4d4bf31290d741137"
+    },
+    {
+      "path": "snapshot/project/runs/181-forward-v51b-raw-tradeoff-20261125/cuts/late/branches/shopping/chain-0061/Qwen3.5-4B-to-Qwen3.5-27B-meeting_delta_v51/handoff-failure.json",
+      "source_path": "/data1/TY/new-model-old-habits/runs/181-forward-v51b-raw-tradeoff-20261125/cuts/late/branches/shopping/chain-0061/Qwen3.5-4B-to-Qwen3.5-27B-meeting_delta_v51/handoff-failure.json",
+      "resolved_source_path": "/data1/TY/new-model-old-habits/runs/181-forward-v51b-raw-tradeoff-20261125/cuts/late/branches/shopping/chain-0061/Qwen3.5-4B-to-Qwen3.5-27B-meeting_delta_v51/handoff-failure.json",
+      "bytes": 128,
+      "sha256": "858b546cd06e2dae30bbf6b8f2769c2a4cc4144332eaafd4d4bf31290d741137"
+    }
+  ]
+}

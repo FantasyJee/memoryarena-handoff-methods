@@ -1,0 +1,115 @@
+{
+  "at": 1795318173.155649,
+  "calls": [
+    {
+      "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw-teachback-v2b-pilot/branches/math/chain-0000/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_card_self",
+      "stage": "draft_cards-repair",
+      "old_folder": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw-teachback-v2b-pilot/branches/math/chain-0000/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_card_self/receiver-edit/dialogue/draft_cards-repair",
+      "archive_folder": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw-teachback-v2b-pilot/management/recovery-none-20261122/before/branches/math/chain-0000/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_card_self/receiver-edit/dialogue/draft_cards-repair",
+      "response_present": true,
+      "reason": "Unused after correcting acceptance of explicit none; first valid response retained",
+      "usage": {
+        "prompt_tokens": 15878,
+        "total_tokens": 16865,
+        "completion_tokens": 987,
+        "prompt_tokens_details": null
+      },
+      "response_sha256": "09fa93bbe9c6c8d7dff5ff7b135a000c13fac6bccab6e7eab77a4bcb61d83529",
+      "request_sha256": "c1b8f159ed686b3682bb049e4a36e62ba49fb9c91d2919f1e48f0573ed77d2ea",
+      "model": "Qwen3.5-4B"
+    },
+    {
+      "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw-teachback-v2b-pilot/branches/math/chain-0000/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_card_meeting",
+      "stage": "teachback",
+      "old_folder": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw-teachback-v2b-pilot/branches/math/chain-0000/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_card_meeting/receiver-edit/dialogue/teachback",
+      "archive_folder": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw-teachback-v2b-pilot/management/recovery-none-20261122/before/branches/math/chain-0000/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_card_meeting/receiver-edit/dialogue/teachback",
+      "response_present": false,
+      "reason": "Unused after correcting acceptance of explicit none; first valid response retained",
+      "request_sha256": "3d8575789fa9f4de4561600c05c4a9a49d317170b0b0d584554364ced9810cc3",
+      "model": "Qwen3.5-4B"
+    },
+    {
+      "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw-teachback-v2b-pilot/branches/shopping/chain-0001/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_card_self",
+      "stage": "draft_cards-repair",
+      "old_folder": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw-teachback-v2b-pilot/branches/shopping/chain-0001/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_card_self/receiver-edit/dialogue/draft_cards-repair",
+      "archive_folder": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw-teachback-v2b-pilot/management/recovery-none-20261122/before/branches/shopping/chain-0001/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_card_self/receiver-edit/dialogue/draft_cards-repair",
+      "response_present": true,
+      "reason": "Unused after correcting acceptance of explicit none; first valid response retained",
+      "usage": {
+        "prompt_tokens": 25215,
+        "total_tokens": 26128,
+        "completion_tokens": 913,
+        "prompt_tokens_details": null
+      },
+      "response_sha256": "748e7876d9de31acbd7e35ab84318d6e38cc84e8ec8a0bb7817c436ede5843a6",
+      "request_sha256": "ee0d1f1edd9d273d871bfd5cc07eab37f46bb7d66dea90021a4aeda4a436e032",
+      "model": "Qwen3.5-4B"
+    },
+    {
+      "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw-teachback-v2b-pilot/branches/shopping/chain-0001/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_card_meeting",
+      "stage": "final_cards",
+      "old_folder": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw-teachback-v2b-pilot/branches/shopping/chain-0001/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_card_meeting/receiver-edit/dialogue/final_cards",
+      "archive_folder": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw-teachback-v2b-pilot/management/recovery-none-20261122/before/branches/shopping/chain-0001/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_card_meeting/receiver-edit/dialogue/final_cards",
+      "response_present": false,
+      "reason": "Unused after correcting acceptance of explicit none; first valid response retained",
+      "request_sha256": "e4dae06d0702fb09c3fce97b34996637634fc8db32002af4926f58241c95efc9",
+      "model": "Qwen3.5-27B"
+    },
+    {
+      "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw-teachback-v2b-pilot/branches/math/chain-0000/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_card_self",
+      "stage": "final_cards-repair",
+      "old_folder": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw-teachback-v2b-pilot/branches/math/chain-0000/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_card_self/receiver-edit/dialogue/final_cards-repair",
+      "archive_folder": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw-teachback-v2b-pilot/management/recovery-inline-20261122/before/branches/math/chain-0000/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_card_self/receiver-edit/dialogue/final_cards-repair",
+      "response_present": true,
+      "reason": "Unused after resolving valid inline citations; first valid response retained",
+      "usage": {
+        "prompt_tokens": 17789,
+        "total_tokens": 19372,
+        "completion_tokens": 1583,
+        "prompt_tokens_details": null
+      },
+      "response_sha256": "953c461779b99669ba54c7ca7b65d77460a79866ee77fa5f50786eb5e4fbcd50",
+      "request_sha256": "3b4da430909939cee4605482be1b686223a38f43769ba80287eb095a22b98c6b",
+      "model": "Qwen3.5-4B"
+    },
+    {
+      "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw-teachback-v2b-pilot/branches/math/chain-0000/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_card_meeting",
+      "stage": "final_cards",
+      "old_folder": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw-teachback-v2b-pilot/branches/math/chain-0000/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_card_meeting/receiver-edit/dialogue/final_cards",
+      "archive_folder": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw-teachback-v2b-pilot/management/recovery-inline-20261122/before/branches/math/chain-0000/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_card_meeting/receiver-edit/dialogue/final_cards",
+      "response_present": false,
+      "reason": "Unused after resolving valid inline citations; first valid response retained",
+      "request_sha256": "50e42cbed5a140b86992c4ef48e75af2a57fc132908a4a5b6c149d2469c6b76c",
+      "model": "Qwen3.5-27B"
+    },
+    {
+      "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw-teachback-v2b-pilot/branches/shopping/chain-0001/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_card_self",
+      "stage": "final_cards-repair",
+      "old_folder": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw-teachback-v2b-pilot/branches/shopping/chain-0001/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_card_self/receiver-edit/dialogue/final_cards-repair",
+      "archive_folder": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw-teachback-v2b-pilot/management/recovery-inline-20261122/before/branches/shopping/chain-0001/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_card_self/receiver-edit/dialogue/final_cards-repair",
+      "response_present": true,
+      "reason": "Unused after resolving valid inline citations; first valid response retained",
+      "usage": {
+        "prompt_tokens": 27762,
+        "total_tokens": 29517,
+        "completion_tokens": 1755,
+        "prompt_tokens_details": null
+      },
+      "response_sha256": "52c91053fed2efc0960d7110d57a746ff6fa1aab53d042921c983bf4f4acd6e8",
+      "request_sha256": "d68339d06bfa7b14d8e1090c32e45524ef841787b970dba20a1c7bca070e9355",
+      "model": "Qwen3.5-4B"
+    },
+    {
+      "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw-teachback-v2b-pilot/branches/shopping/chain-0001/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_card_meeting",
+      "stage": "final_cards",
+      "old_folder": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw-teachback-v2b-pilot/branches/shopping/chain-0001/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_card_meeting/receiver-edit/dialogue/final_cards",
+      "archive_folder": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw-teachback-v2b-pilot/management/recovery-inline-20261122/before/branches/shopping/chain-0001/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_card_meeting/receiver-edit/dialogue/final_cards",
+      "response_present": false,
+      "reason": "Unused after resolving valid inline citations; first valid response retained",
+      "request_sha256": "e4dae06d0702fb09c3fce97b34996637634fc8db32002af4926f58241c95efc9",
+      "model": "Qwen3.5-27B"
+    }
+  ],
+  "new_model_calls": 0,
+  "physical_calls_remain_billable": true
+}

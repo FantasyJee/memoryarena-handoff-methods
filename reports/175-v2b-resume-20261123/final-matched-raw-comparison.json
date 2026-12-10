@@ -1,0 +1,345 @@
+{
+  "at": "2026-11-23T15:58:24.840730+08:00",
+  "finished": "2026-11-23T15:42:49.303390+08:00",
+  "normal_completed": 144,
+  "recorded_failures": 16,
+  "common_chains": 26,
+  "common_groups": {
+    "math": {
+      "ids": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "n": 7,
+      "PS": {
+        "raw": 41.666666666666664,
+        "understanding_v2_plain_self": 39.42176870748299,
+        "understanding_v2_plain_meeting": 39.42176870748299,
+        "understanding_v2_card_self": 24.999999999999996,
+        "understanding_v2_card_meeting": 39.42176870748299
+      },
+      "new181_raw": 31.802721088435373
+    },
+    "physics": {
+      "ids": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        8,
+        11,
+        15
+      ],
+      "n": 8,
+      "PS": {
+        "raw": 65.625,
+        "understanding_v2_plain_self": 51.041666666666664,
+        "understanding_v2_plain_meeting": 66.66666666666667,
+        "understanding_v2_card_self": 61.458333333333336,
+        "understanding_v2_card_meeting": 66.66666666666667
+      },
+      "new181_raw": 56.25
+    },
+    "travel": {
+      "ids": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        9
+      ],
+      "n": 7,
+      "PS": {
+        "raw": 17.857142857142858,
+        "understanding_v2_plain_self": 17.857142857142858,
+        "understanding_v2_plain_meeting": 17.857142857142858,
+        "understanding_v2_card_self": 17.857142857142858,
+        "understanding_v2_card_meeting": 21.428571428571427
+      },
+      "new181_raw": 17.857142857142858
+    },
+    "shopping": {
+      "ids": [
+        1,
+        60,
+        120,
+        121
+      ],
+      "n": 4,
+      "PS": {
+        "raw": 33.33333333333333,
+        "understanding_v2_plain_self": 24.999999999999996,
+        "understanding_v2_plain_meeting": 33.33333333333333,
+        "understanding_v2_card_self": 41.66666666666666,
+        "understanding_v2_card_meeting": 8.333333333333332
+      },
+      "new181_raw": 50.0
+    }
+  },
+  "common_macro": {
+    "raw": 39.620535714285715,
+    "understanding_v2_plain_self": 33.330144557823125,
+    "understanding_v2_plain_meeting": 39.31972789115646,
+    "understanding_v2_card_self": 36.49553571428571,
+    "understanding_v2_card_meeting": 33.96258503401361,
+    "new181_raw": 38.977465986394556
+  },
+  "own_coverage_matched_raw": {
+    "understanding_v2_plain_self": {
+      "by_task": {
+        "math": {
+          "n": 10,
+          "method_PS": 27.595238095238095,
+          "raw_old_PS": 32.5,
+          "raw_repeat_PS": 25.59523809523809
+        },
+        "physics": {
+          "n": 10,
+          "method_PS": 45.833333333333336,
+          "raw_old_PS": 57.5,
+          "raw_repeat_PS": 50.0
+        },
+        "travel": {
+          "n": 10,
+          "method_PS": 22.5,
+          "raw_old_PS": 12.5,
+          "raw_repeat_PS": 19.166666666666664
+        },
+        "shopping": {
+          "n": 10,
+          "method_PS": 33.33333333333333,
+          "raw_old_PS": 33.33333333333333,
+          "raw_repeat_PS": 40.0
+        }
+      },
+      "macro": {
+        "method_PS": 32.31547619047619,
+        "raw_old_PS": 33.95833333333333,
+        "raw_repeat_PS": 33.69047619047619
+      }
+    },
+    "understanding_v2_plain_meeting": {
+      "by_task": {
+        "math": {
+          "n": 9,
+          "method_PS": 34.36507936507936,
+          "raw_old_PS": 36.11111111111111,
+          "raw_repeat_PS": 28.439153439153436
+        },
+        "physics": {
+          "n": 9,
+          "method_PS": 64.81481481481481,
+          "raw_old_PS": 63.888888888888886,
+          "raw_repeat_PS": 55.55555555555556
+        },
+        "travel": {
+          "n": 10,
+          "method_PS": 19.166666666666664,
+          "raw_old_PS": 12.5,
+          "raw_repeat_PS": 19.166666666666664
+        },
+        "shopping": {
+          "n": 10,
+          "method_PS": 39.99999999999999,
+          "raw_old_PS": 33.33333333333333,
+          "raw_repeat_PS": 40.0
+        }
+      },
+      "macro": {
+        "method_PS": 39.58664021164021,
+        "raw_old_PS": 36.45833333333333,
+        "raw_repeat_PS": 35.79034391534391
+      }
+    },
+    "understanding_v2_card_self": {
+      "by_task": {
+        "math": {
+          "n": 7,
+          "method_PS": 24.999999999999996,
+          "raw_old_PS": 41.666666666666664,
+          "raw_repeat_PS": 31.802721088435373
+        },
+        "physics": {
+          "n": 9,
+          "method_PS": 54.629629629629626,
+          "raw_old_PS": 58.333333333333336,
+          "raw_repeat_PS": 50.0
+        },
+        "travel": {
+          "n": 7,
+          "method_PS": 17.857142857142858,
+          "raw_old_PS": 17.857142857142858,
+          "raw_repeat_PS": 17.857142857142858
+        },
+        "shopping": {
+          "n": 4,
+          "method_PS": 41.66666666666666,
+          "raw_old_PS": 33.33333333333333,
+          "raw_repeat_PS": 50.0
+        }
+      },
+      "macro": {
+        "method_PS": 34.788359788359784,
+        "raw_old_PS": 37.797619047619044,
+        "raw_repeat_PS": 37.414965986394556
+      }
+    },
+    "understanding_v2_card_meeting": {
+      "by_task": {
+        "math": {
+          "n": 10,
+          "method_PS": 27.595238095238095,
+          "raw_old_PS": 32.5,
+          "raw_repeat_PS": 25.59523809523809
+        },
+        "physics": {
+          "n": 10,
+          "method_PS": 63.333333333333336,
+          "raw_old_PS": 57.5,
+          "raw_repeat_PS": 50.0
+        },
+        "travel": {
+          "n": 10,
+          "method_PS": 21.666666666666664,
+          "raw_old_PS": 12.5,
+          "raw_repeat_PS": 19.166666666666664
+        },
+        "shopping": {
+          "n": 9,
+          "method_PS": 33.33333333333333,
+          "raw_old_PS": 33.33333333333333,
+          "raw_repeat_PS": 40.74074074074074
+        }
+      },
+      "macro": {
+        "method_PS": 36.482142857142854,
+        "raw_old_PS": 33.95833333333333,
+        "raw_repeat_PS": 33.87566137566137
+      }
+    }
+  },
+  "original_coverage": {
+    "understanding_v2_plain_self": {
+      "by_task": {
+        "math": {
+          "n": 10,
+          "planned": 10,
+          "PS": 27.595238095238095
+        },
+        "physics": {
+          "n": 10,
+          "planned": 10,
+          "PS": 45.833333333333336
+        },
+        "travel": {
+          "n": 10,
+          "planned": 10,
+          "PS": 22.5
+        },
+        "shopping": {
+          "n": 10,
+          "planned": 10,
+          "PS": 33.33333333333333
+        }
+      },
+      "macro_PS": 32.31547619047619,
+      "coverage": 40,
+      "planned": 40
+    },
+    "understanding_v2_plain_meeting": {
+      "by_task": {
+        "math": {
+          "n": 9,
+          "planned": 10,
+          "PS": 34.36507936507936
+        },
+        "physics": {
+          "n": 9,
+          "planned": 10,
+          "PS": 64.81481481481481
+        },
+        "travel": {
+          "n": 10,
+          "planned": 10,
+          "PS": 19.166666666666664
+        },
+        "shopping": {
+          "n": 10,
+          "planned": 10,
+          "PS": 39.99999999999999
+        }
+      },
+      "macro_PS": 39.58664021164021,
+      "coverage": 38,
+      "planned": 40
+    },
+    "understanding_v2_card_self": {
+      "by_task": {
+        "math": {
+          "n": 7,
+          "planned": 10,
+          "PS": 24.999999999999996
+        },
+        "physics": {
+          "n": 9,
+          "planned": 10,
+          "PS": 54.629629629629626
+        },
+        "travel": {
+          "n": 7,
+          "planned": 10,
+          "PS": 17.857142857142858
+        },
+        "shopping": {
+          "n": 4,
+          "planned": 10,
+          "PS": 41.66666666666666
+        }
+      },
+      "macro_PS": 34.788359788359784,
+      "coverage": 27,
+      "planned": 40
+    },
+    "understanding_v2_card_meeting": {
+      "by_task": {
+        "math": {
+          "n": 10,
+          "planned": 10,
+          "PS": 27.595238095238095
+        },
+        "physics": {
+          "n": 10,
+          "planned": 10,
+          "PS": 63.333333333333336
+        },
+        "travel": {
+          "n": 10,
+          "planned": 10,
+          "PS": 21.666666666666664
+        },
+        "shopping": {
+          "n": 9,
+          "planned": 10,
+          "PS": 33.33333333333333
+        }
+      },
+      "macro_PS": 36.482142857142854,
+      "coverage": 39,
+      "planned": 40
+    }
+  },
+  "independent_suffix_aggregation": "passed",
+  "failure_by_method": {
+    "understanding_v2_card_self": 13,
+    "understanding_v2_plain_meeting": 2,
+    "understanding_v2_card_meeting": 1
+  }
+}

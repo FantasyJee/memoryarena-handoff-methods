@@ -1,0 +1,654 @@
+{
+  "at": 1795419700.7045538,
+  "status": "completed_with_failures",
+  "complete_branches": 128,
+  "expected_branches": 144,
+  "resolved_conditions": 144,
+  "all_conditions_resolved": true,
+  "all_complete": false,
+  "historical_raw_conditions": 36,
+  "pilot_reused_conditions": 16,
+  "recorded_failures": [
+    {
+      "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw-teachback-v2b-cohort10-extension/branches/math/chain-0001/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_card_self",
+      "state": "handoff_generation_failed",
+      "evidence": {
+        "classification": "handoff_generation_failed",
+        "failed_stage": "teachback",
+        "calls": [
+          {
+            "stage": "questions",
+            "request_sha256": "1e006a3a1cce8f73c004e4f549860c02b1d66c4645a2e55e3f9ba2c1e8661b37",
+            "response_sha256": "7ed2bd6002439ecea779bbe6b740f090d1291af9abec6b296c239c3b8910d26e",
+            "http_status": 200
+          },
+          {
+            "stage": "draft_cards",
+            "request_sha256": "4cd404ad8662023488f7e253296484799ad91a7bafcc1f775d819159703f7e25",
+            "response_sha256": "a3059e9e1766046a39ef54b46344f2b7b8bb86632d63016b42a59d1848c7acdd",
+            "http_status": 200
+          },
+          {
+            "stage": "teachback",
+            "request_sha256": "7fc6fc294437e82212a3d9413a949c0b3af5552a1d9cf034f1d2cdcccea3bd25",
+            "response_sha256": "07e62da97c02c9768d49b3cf57d2ac64694fd683a80843c543fb9397e9df7f60",
+            "http_status": 200
+          },
+          {
+            "stage": "teachback-repair",
+            "request_sha256": "d04621da533cd012f6c64412e2e904300f469f430b406e2fea23baa8bf5c4c22",
+            "response_sha256": "1b281a58153e8732ef03d0270f63a639b4148fc91c899cc893b802af66b325d0",
+            "http_status": 200
+          }
+        ],
+        "source_native_sha256": "4bf1b60ba55703a0e7b3085e0dd84303d4ca12c5139279d00d560a00735c6c22",
+        "score": null,
+        "not_imputed_as_zero": true,
+        "rerun_authorized": false,
+        "recorded_at": 1795322814.8203232
+      }
+    },
+    {
+      "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw-teachback-v2b-cohort10-extension/branches/math/chain-0009/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_card_self",
+      "state": "handoff_generation_failed",
+      "evidence": {
+        "classification": "handoff_generation_failed",
+        "failed_stage": "final_cards",
+        "calls": [
+          {
+            "stage": "questions",
+            "request_sha256": "57cf5d58a630dd3c77f935bc37e6b25e2340f8c4f323cb87a29f09c4dcf1beb7",
+            "response_sha256": "82a0f7f0ef293d46086996bde0dbcee4913898cce98cc6487712c6a3a5a2727d",
+            "http_status": 200
+          },
+          {
+            "stage": "draft_cards",
+            "request_sha256": "7e1f63f5329d01a57ef516a6fce960c1785a1aac65c97d254a9524a15a20562c",
+            "response_sha256": "9b768709baeadbfe836aabc58a25ca697d58446a2944aa9030678b307ef6fbda",
+            "http_status": 200
+          },
+          {
+            "stage": "teachback",
+            "request_sha256": "b9450e821dfcd6f0a3f6ad95bf8926d3e1598896038ef261cb2ff356fbad7317",
+            "response_sha256": "9f83b9b7a90cc1951d40b676f3ee962f329429d7cb56070369888b021c1e176d",
+            "http_status": 200
+          },
+          {
+            "stage": "final_cards",
+            "request_sha256": "00fb638c1f3d785efbd69475b53d80440fb1d897d95cb948aa5218b3f9762b0b",
+            "response_sha256": "340d324f849d80fb76a0676655a67823923b7780fed0dc05d0815c0c24b65fb4",
+            "http_status": 200
+          },
+          {
+            "stage": "final_cards-repair",
+            "request_sha256": "4ad1dfd127d62fc417d07c592b99d65639ea60d0af1d8bd4c9cc19f47199ece2",
+            "response_sha256": "dab873bcfcb0cf1d6725280cdd2e0fd67a11986f7a478da6c3030abd9befb428",
+            "http_status": 200
+          }
+        ],
+        "source_native_sha256": "7b19f1c6c122bdf89da3b61822b0db5e6e7a1f99cce426e25365bcad5057c6ee",
+        "score": null,
+        "not_imputed_as_zero": true,
+        "rerun_authorized": false,
+        "recorded_at": 1795324420.779479
+      }
+    },
+    {
+      "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw-teachback-v2b-cohort10-extension/branches/math/chain-0010/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_plain_meeting",
+      "state": "handoff_generation_failed",
+      "evidence": {
+        "classification": "handoff_generation_failed",
+        "failed_stage": "answers",
+        "calls": [
+          {
+            "stage": "questions",
+            "request_sha256": "a2513b95d16b4e63d80902462c819d5e97de5a40f836e2620c74c8fe3c94889a",
+            "response_sha256": "b4c8ab9481db65fd06c77ff2d3a9aedd5b8b55981533101428d0e9cb72b4e0f6",
+            "http_status": 200
+          },
+          {
+            "stage": "answers",
+            "request_sha256": "c53092b29cc54892c899413c00ec22f02057e72c98608f6436decc8f2f28ffbd",
+            "response_sha256": "8e9b359e599ef987d76535648cb94e0e31793dde12fcb82a50d31d3ed2c73b7a",
+            "http_status": 200
+          },
+          {
+            "stage": "answers-repair",
+            "request_sha256": "7c48cefe5748850238174d3bf169ead94496b9ed9ad34b11a3a26b13171d6626",
+            "response_sha256": "d4cd1a34cbd613616bfcb6e290b60c9bf42093613ea5fd0031611427dbbfdfb9",
+            "http_status": 200
+          }
+        ],
+        "source_native_sha256": "f8627f2bc1dbbfee92965fd36b4274d458142a44ed8a2f723314f6212c96e597",
+        "score": null,
+        "not_imputed_as_zero": true,
+        "rerun_authorized": false,
+        "recorded_at": 1795324911.0992627
+      }
+    },
+    {
+      "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw-teachback-v2b-cohort10-extension/branches/math/chain-0010/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_card_self",
+      "state": "handoff_generation_failed",
+      "evidence": {
+        "classification": "handoff_generation_failed",
+        "failed_stage": "final_cards",
+        "calls": [
+          {
+            "stage": "questions",
+            "request_sha256": "a2513b95d16b4e63d80902462c819d5e97de5a40f836e2620c74c8fe3c94889a",
+            "response_sha256": "b4c8ab9481db65fd06c77ff2d3a9aedd5b8b55981533101428d0e9cb72b4e0f6",
+            "http_status": 200
+          },
+          {
+            "stage": "draft_cards",
+            "request_sha256": "02318febaea5a9d074811613cc78cd4acda1b569c5b667d0715ea8ff3d5c4c46",
+            "response_sha256": "188bb9f8f7cbae95f765d62250d57811f9cf3983fa15954d227d2fb4c48c83fa",
+            "http_status": 200
+          },
+          {
+            "stage": "teachback",
+            "request_sha256": "afc7d98f807df08866c9ee2b65bb6a6e00d629cc6dd3f527a5a3848395eaa44c",
+            "response_sha256": "917a204d65735fc506905748f15b060d47a152e9d83766c226c557a94f85c934",
+            "http_status": 200
+          },
+          {
+            "stage": "final_cards",
+            "request_sha256": "064ff297fe9d22500ec07220239aa45b62efd9d496ea4a308136e73e5cb4294b",
+            "response_sha256": "7c6d8f26abafe5f870ce7b4c438a3f9436e3c74a7dba7d10e0f0c435a9cf8991",
+            "http_status": 200
+          },
+          {
+            "stage": "final_cards-repair",
+            "request_sha256": "debd14ef0b91f53166cdd864e8c39f2ee09918ac381bf269597c991edbb6b335",
+            "response_sha256": "355d2ae7c9b0e45aa63bcd2dfc7eaafd6ecf5fb96e1f392e9084c8df6c865012",
+            "http_status": 200
+          }
+        ],
+        "source_native_sha256": "f8627f2bc1dbbfee92965fd36b4274d458142a44ed8a2f723314f6212c96e597",
+        "score": null,
+        "not_imputed_as_zero": true,
+        "rerun_authorized": false,
+        "recorded_at": 1795325040.3071287
+      }
+    },
+    {
+      "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw-teachback-v2b-cohort10-extension/branches/physics/chain-0003/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_card_self",
+      "state": "handoff_generation_failed",
+      "evidence": {
+        "classification": "handoff_generation_failed",
+        "failed_stage": "final_cards",
+        "calls": [
+          {
+            "stage": "questions",
+            "request_sha256": "f4bf49c94b91c59453d1c39b3edb87e159a7732076d3481cfba2241786df674a",
+            "response_sha256": "e4b80a1863ff5d1ce3ec542c77459e5e0eadab0215d0cfdc1c02befbc694ae0a",
+            "http_status": 200
+          },
+          {
+            "stage": "draft_cards",
+            "request_sha256": "ea3a28ab3fe98d698fb46b8d3922b1e8d0c3fa8e97b2c99a0c56855ee23f1a1e",
+            "response_sha256": "cde2c99a23fbefa4d8f2ccf9ef2b0f29d9b62aa114a046c25a082d91cc68eb45",
+            "http_status": 200
+          },
+          {
+            "stage": "teachback",
+            "request_sha256": "4a769aa7d6790a803391f0d4b72f38c08e1c35b824151487f11ad418ba7a24d4",
+            "response_sha256": "086dd1081913c542170223911fd6e6977487db1080c10633ddc698bb3d81f70e",
+            "http_status": 200
+          },
+          {
+            "stage": "final_cards",
+            "request_sha256": "dac1447008ab90e95f92fcfc06ef13d9cad54590e27d0262379235489631eba3",
+            "response_sha256": "56066e21d91c89460c59dd749373e2eb3dbf16558e83fbaa570c56a228160e1e",
+            "http_status": 200
+          },
+          {
+            "stage": "final_cards-repair",
+            "request_sha256": "946eaca644a96b2e7574cb3e5bae49b9400510c4f0c67e3c1789cf52c84533ed",
+            "response_sha256": "16a39bd4af80e838d8c10198a3ee1e20174cdb8bcc30a9137af199ebe37e73f2",
+            "http_status": 200
+          }
+        ],
+        "source_native_sha256": "eafd5f2278294dbd93f31c8fe6f3cc03c987b196681177d163cc2fa1e4e126c4",
+        "score": null,
+        "not_imputed_as_zero": true,
+        "rerun_authorized": false,
+        "recorded_at": 1795325531.1258888
+      }
+    },
+    {
+      "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw-teachback-v2b-cohort10-extension/branches/physics/chain-0010/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_plain_meeting",
+      "state": "handoff_generation_failed",
+      "evidence": {
+        "classification": "handoff_generation_failed",
+        "failed_stage": "answers",
+        "calls": [
+          {
+            "stage": "questions",
+            "request_sha256": "fb23da85f046afc7548953198b18a97fc37d248f2a45491780c43aebeefc2874",
+            "response_sha256": "36028aee79eef3e4145fe269c4383b4dafc6fcb62439d3a4337fd52bba96cb03",
+            "http_status": 200
+          },
+          {
+            "stage": "answers",
+            "request_sha256": "b21f58df112a85c9a8adf96276f708a331f84140aba96d6dca708932482f4d80",
+            "response_sha256": "8f3c016f60d11fc47f835bd02f82744d336fbbfc43a5ccaf4930e46dc5e10dbd",
+            "http_status": 200
+          },
+          {
+            "stage": "answers-repair",
+            "request_sha256": "b1e077a46cca8b1b7aa79e493b787520de7004ece9a5d6b7b10c1d22c081d573",
+            "response_sha256": "52e45bfab9c5e84b8a64620c92f424eaae61e8f09bc1fc854f308a35d7d851dc",
+            "http_status": 200
+          }
+        ],
+        "source_native_sha256": "98bb4d6cd5d2eb0a814f516042d754e5cf0983a387e2587ee3191a12f3fde2e1",
+        "score": null,
+        "not_imputed_as_zero": true,
+        "rerun_authorized": false,
+        "recorded_at": 1795325826.2473497
+      }
+    },
+    {
+      "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw-teachback-v2b-cohort10-extension/branches/travel/chain-0005/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_card_self",
+      "state": "handoff_generation_failed",
+      "evidence": {
+        "classification": "handoff_generation_failed",
+        "failed_stage": "teachback",
+        "calls": [
+          {
+            "stage": "questions",
+            "request_sha256": "da571a795928ac846ff3fd7d8b5026bf532a39294e7ab71edd1eb952859e2c82",
+            "response_sha256": "bac9ccd84afeb9580a169a72ccb34adf707a3a26cfa9c013f2092020c6690afd",
+            "http_status": 200
+          },
+          {
+            "stage": "draft_cards",
+            "request_sha256": "1090e8b4328b52304f10fb41c45b29d6f9c3c48ef58b9eb6c637167843a28ca1",
+            "response_sha256": "cc6ba068464b5abb11d8fd973fc8cb6fc66cf3562b6951f8bd0219036ced1656",
+            "http_status": 200
+          },
+          {
+            "stage": "teachback",
+            "request_sha256": "6c68bf8527772bfd27e176ec52d9c02245b530b0832114d831817f87b3fe451f",
+            "response_sha256": "7b3d7cc121bca5c1d5d7d2127784bbed5ba3e745e5c905e4a32705b47156443a",
+            "http_status": 200
+          },
+          {
+            "stage": "teachback-repair",
+            "request_sha256": "7ab7baf3c59fb09d542c8e738f44e1ed236c95ab83dca0464923325a2e988e19",
+            "response_sha256": "be9cdba008569f593428b0fd8f1460d6d36e3e900c0b0beeb93a804eb8df4cdb",
+            "http_status": 200
+          }
+        ],
+        "source_native_sha256": "55500b573b49071d29201c58f95495376735fe323722d5a3c6cff62eaceaeeb0",
+        "score": null,
+        "not_imputed_as_zero": true,
+        "rerun_authorized": false,
+        "recorded_at": 1795326539.4140825
+      }
+    },
+    {
+      "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw-teachback-v2b-cohort10-extension/branches/travel/chain-0007/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_card_self",
+      "state": "handoff_generation_failed",
+      "evidence": {
+        "classification": "handoff_generation_failed",
+        "failed_stage": "teachback",
+        "calls": [
+          {
+            "stage": "questions",
+            "request_sha256": "7dfc1d513bc6bca3b68097d58a798d621e7e5f69c58b48d45a32b4f42281c865",
+            "response_sha256": "0d998de11fc5afbc45333af0b2590d682e8d0be4b8b965efe4422cbac841df91",
+            "http_status": 200
+          },
+          {
+            "stage": "draft_cards",
+            "request_sha256": "d7d959aad9bb299dbb125b39edd482393284c8bfe3f851d0c05fe96f808e8cbe",
+            "response_sha256": "71c544ebb2791f0bcf52fdde8280073d39e1ca06df84b818bdb18fbe1f58d81d",
+            "http_status": 200
+          },
+          {
+            "stage": "teachback",
+            "request_sha256": "8ff738baed23ee4334b3d928e7fdb11da24c170dff20d1ade0f2166ee6411187",
+            "response_sha256": "ff1d6998ef46c64384fcf4a1c3b97f8f973e06540178ada3662450ca4c7c55ae",
+            "http_status": 200
+          },
+          {
+            "stage": "teachback-repair",
+            "request_sha256": "7f6b191bdc3c87be98ec933f1d0e6cba68c7b95e22e72be071b5fbe1ad693fbe",
+            "response_sha256": "5b4d54d8ab0c3d5f870babbd9b0dafc1b27a54f57db8a3ec30a9010832b1af34",
+            "http_status": 200
+          }
+        ],
+        "source_native_sha256": "1ba43492243a70d15aa69faa2a2159d3c8c57ed836aa66a108457e6584add766",
+        "score": null,
+        "not_imputed_as_zero": true,
+        "rerun_authorized": false,
+        "recorded_at": 1795326842.4837873
+      }
+    },
+    {
+      "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw-teachback-v2b-cohort10-extension/branches/travel/chain-0010/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_card_self",
+      "state": "handoff_generation_failed",
+      "evidence": {
+        "classification": "handoff_generation_failed",
+        "failed_stage": "teachback",
+        "calls": [
+          {
+            "stage": "questions",
+            "request_sha256": "20e2ac0b8ee663135011f60cba76132c74cceee745c6f3546c042488c2b8f27c",
+            "response_sha256": "9e5a734ca7f08ac05bd7b74fc014e42c079567bb5af69ba2336ace60e9adc171",
+            "http_status": 200
+          },
+          {
+            "stage": "draft_cards",
+            "request_sha256": "0c1c456a4c1f783e7b5f368567e1215b118610b54f443d1203d018417952e7fa",
+            "response_sha256": "9c0cd310565d896729e747b75a3d6b67946da820101a0d93255dd61ef5e17389",
+            "http_status": 200
+          },
+          {
+            "stage": "teachback",
+            "request_sha256": "5a2465c982fd857184c485b1faeb6a81cc218c225ce83f1431c921d7b0a5c95e",
+            "response_sha256": "f185b22f06262b35aea0f63b8028fdc1bd5a8862603fd110a5fbc49210fcddfb",
+            "http_status": 200
+          },
+          {
+            "stage": "teachback-repair",
+            "request_sha256": "a68aaf575a87cb3f39fc13b2ab83001bbf10af296f097df5844572c4cb0d3d80",
+            "response_sha256": "6daba49ce0032b2a537f3df7e791a98bcd0a1e20191ecd98bfc87734a0f4d229",
+            "http_status": 200
+          }
+        ],
+        "source_native_sha256": "994d08253d61b2f534e3e3d6811d7be5e18bcfbcfcedfb4f403703ce4c5123be",
+        "score": null,
+        "not_imputed_as_zero": true,
+        "rerun_authorized": false,
+        "recorded_at": 1795327337.314094
+      }
+    },
+    {
+      "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw-teachback-v2b-cohort10-extension/branches/shopping/chain-0030/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_card_self",
+      "state": "handoff_generation_failed",
+      "evidence": {
+        "classification": "handoff_generation_failed",
+        "failed_stage": "teachback",
+        "calls": [
+          {
+            "stage": "questions",
+            "request_sha256": "464fe37a1de4022f84765aa1b2bf35c7d26678b954515171ceb7b6df2878b78f",
+            "response_sha256": "38b6aebb2f20ba5dc2113d937198956413f8d53dae709e197023161398178171",
+            "http_status": 200
+          },
+          {
+            "stage": "draft_cards",
+            "request_sha256": "4f7e02238b3522411116a353cc9a55f88a3ad6a7a70d63b9c4d450fced6d075f",
+            "response_sha256": "f453c46a8d36a7280dc9e650891158c50c2afed5e775dbbaf7f8984ba95e7253",
+            "http_status": 200
+          },
+          {
+            "stage": "teachback",
+            "request_sha256": "44dc3ca5d8fcdcd40f72687342f3655f7f73cb3269fde01805bf518d739d0626",
+            "response_sha256": "e3b148d0b8cea3863555f69648279b83a134720e8c4fdcca0e43cc845f3f589c",
+            "http_status": 200
+          },
+          {
+            "stage": "teachback-repair",
+            "request_sha256": "84aa6f009146285663a07a2709a8c9de5e61e5df646affca119c4a74652f03e6",
+            "response_sha256": "e43c51c96822f59f994e5dfcc1d0a418decd3e00eff607e78f8f30335c9d82f1",
+            "http_status": 200
+          }
+        ],
+        "source_native_sha256": "8950636316d977f7d82b529b9d3dcb51332c6766df11793e5a2d7b954f0fd245",
+        "score": null,
+        "not_imputed_as_zero": true,
+        "rerun_authorized": false,
+        "recorded_at": 1795321444.266896
+      }
+    },
+    {
+      "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw-teachback-v2b-cohort10-extension/branches/shopping/chain-0030/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_card_meeting",
+      "state": "handoff_generation_failed",
+      "evidence": {
+        "classification": "handoff_generation_failed",
+        "failed_stage": "teachback",
+        "calls": [
+          {
+            "stage": "questions",
+            "request_sha256": "464fe37a1de4022f84765aa1b2bf35c7d26678b954515171ceb7b6df2878b78f",
+            "response_sha256": "38b6aebb2f20ba5dc2113d937198956413f8d53dae709e197023161398178171",
+            "http_status": 200
+          },
+          {
+            "stage": "draft_cards",
+            "request_sha256": "2885e370450656d7d680b4d9f16bddbd52bd006ce9f37764189572c29cc2cf13",
+            "response_sha256": "594eda2c7a48ca83ff92ac57f2c8b7b6ab98301a5cab0e7bbc0a0c44f2bd2b84",
+            "http_status": 200
+          },
+          {
+            "stage": "teachback",
+            "request_sha256": "e2b7c2a2f7b73309990e853b09aca31431c144e57cf5919c9416129ae0206dd2",
+            "response_sha256": "b2be86bf169834ea2492d48e19ac7d0032c09fb331b1ebc227eb2b2d8fa7c957",
+            "http_status": 200
+          },
+          {
+            "stage": "teachback-repair",
+            "request_sha256": "1caaace24e606ce7804d914b8c95dafa75fdd8f4ca6b5ce2408259047ae2ab37",
+            "response_sha256": "c46a63097bb33b2b52497d74b0b07f7cf4e6d2fa9d4d14ada6d40b4fc4b14fdf",
+            "http_status": 200
+          }
+        ],
+        "source_native_sha256": "8950636316d977f7d82b529b9d3dcb51332c6766df11793e5a2d7b954f0fd245",
+        "score": null,
+        "not_imputed_as_zero": true,
+        "rerun_authorized": false,
+        "recorded_at": 1795321522.8700447
+      }
+    },
+    {
+      "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw-teachback-v2b-cohort10-extension/branches/shopping/chain-0090/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_card_self",
+      "state": "handoff_generation_failed",
+      "evidence": {
+        "classification": "handoff_generation_failed",
+        "failed_stage": "teachback",
+        "calls": [
+          {
+            "stage": "questions",
+            "request_sha256": "c481860245a9c63ba15d856a8ca7101bc407a82ef6a48bd5b82931e6118e2450",
+            "response_sha256": "47c410d3891d5b95206a11f68f2d345bcbec972ee18f527f3ffdc4eddb8a726f",
+            "http_status": 200
+          },
+          {
+            "stage": "draft_cards",
+            "request_sha256": "33cdfe377144400514549b878bec19e5ac436b43d380b0dfbb3104aad398ec81",
+            "response_sha256": "478eaab81aa1c0830cdc0962686c0272e4f3d54220724e0286f6045db2adb5fb",
+            "http_status": 200
+          },
+          {
+            "stage": "teachback",
+            "request_sha256": "1a92e685ac0354aaad97639fadbc21990ad89cc9869e4dd3aa6695d664dc566d",
+            "response_sha256": "359aa4549a51dd13d5607f4b5f085bceac32ee1521d76b771078b11b9348200c",
+            "http_status": 200
+          },
+          {
+            "stage": "teachback-repair",
+            "request_sha256": "0b7a1651d27aa50592e0a2e259f559630a67c4536ee0fd0c5f7d16f39f0e5c03",
+            "response_sha256": "cbb3c59f5aa866a665bfcba29a39247ef3ed56646dfa36805f181a72f304a023",
+            "http_status": 200
+          }
+        ],
+        "source_native_sha256": "063f7e936a505bebfa388f3524bc5fb562e0ef96faa903d7962679a308a0cf39",
+        "score": null,
+        "not_imputed_as_zero": true,
+        "rerun_authorized": false,
+        "recorded_at": 1795321686.4838958
+      }
+    },
+    {
+      "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw-teachback-v2b-cohort10-extension/branches/shopping/chain-0005/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_card_self",
+      "state": "handoff_generation_failed",
+      "evidence": {
+        "classification": "handoff_generation_failed",
+        "failed_stage": "teachback",
+        "calls": [
+          {
+            "stage": "questions",
+            "request_sha256": "84aa78e85cf9244e1961f81eeffee0c4ca5e0544a0138517e3db92850d7faa99",
+            "response_sha256": "76fc8e13a8c73e1dc52fb93ac0ee3b835a316b3e179e25e6c1e2a32c6c39db29",
+            "http_status": 200
+          },
+          {
+            "stage": "draft_cards",
+            "request_sha256": "f486ecd54ef4887c37e4852aba4cce092ad8f15d06b1bfff2b003b57d6f260a2",
+            "response_sha256": "5d9c629d99f7f21b734b904953f0554ced3b583bdad87bb969dafbb1144c1f30",
+            "http_status": 200
+          },
+          {
+            "stage": "teachback",
+            "request_sha256": "9cf550c758e7cd1a8a2ff6d63fb14057728ab00ed48080a7134add5ea033f60b",
+            "response_sha256": "399bfc87c734b027221f392d19dbd34ad5ef35734685dc080d7b49285216da52",
+            "http_status": 200
+          },
+          {
+            "stage": "teachback-repair",
+            "request_sha256": "2a35dbd4f37d2dfeeb0b6e7a3f625d4903698c37c1870a79e29bbae644fd8fc6",
+            "response_sha256": "988b92ec72ce707f03dd0125c6250d1d08ea6fbf5b077e82d1c0f9d011b56978",
+            "http_status": 200
+          }
+        ],
+        "source_native_sha256": "321d6dcf4c2394d039c1d1a0e902f790853f8f5c8e9bad64ff964ded8ed3f18c",
+        "score": null,
+        "not_imputed_as_zero": true,
+        "rerun_authorized": false,
+        "recorded_at": 1795321983.393307
+      }
+    },
+    {
+      "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw-teachback-v2b-cohort10-extension/branches/shopping/chain-0031/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_card_self",
+      "state": "handoff_generation_failed",
+      "evidence": {
+        "classification": "handoff_generation_failed",
+        "failed_stage": "teachback",
+        "calls": [
+          {
+            "stage": "questions",
+            "request_sha256": "85c2e8c59c2d0d9f1e27c55e56db78121879042346e76199d1f951b57d029b92",
+            "response_sha256": "82b9e6d7a905f483ea1a3fd4024388febde0938fdd924c562b31213eaa078cf8",
+            "http_status": 200
+          },
+          {
+            "stage": "draft_cards",
+            "request_sha256": "a60b3b6dc72b0e06628b594abb1957fc6b1fafaf2cfd8b2b40e7766740663372",
+            "response_sha256": "54ca7266349f39676fc8dbb36040e73e4ab1bc213e25349bee43c82d78e90b56",
+            "http_status": 200
+          },
+          {
+            "stage": "teachback",
+            "request_sha256": "859d5681d8ec6c471e34c79399d8217ec43f7289b8425a6a9f881ea6e356d4a2",
+            "response_sha256": "191d547d9fbd5cbf8d77ae7b697a5313b7917aa967e8a32549c2c0df659e67a9",
+            "http_status": 200
+          },
+          {
+            "stage": "teachback-repair",
+            "request_sha256": "1c56bdf3482fac04a9156bfb824c3f28d8bd6cd714fd0e8953ff7e6a8e3ed337",
+            "response_sha256": "5138aa832a43e25110e46965bc0b76180e235f3140ec9c933ab5a1c591e92063",
+            "http_status": 200
+          }
+        ],
+        "source_native_sha256": "27b198d6fd39c9ec1e953428b32280a07e3fab5bb1ed9236fd700a2b0bef56e9",
+        "score": null,
+        "not_imputed_as_zero": true,
+        "rerun_authorized": false,
+        "recorded_at": 1795322146.1715114
+      }
+    },
+    {
+      "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw-teachback-v2b-cohort10-extension/branches/shopping/chain-0061/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_card_self",
+      "state": "handoff_generation_failed",
+      "evidence": {
+        "classification": "handoff_generation_failed",
+        "failed_stage": "final_cards",
+        "calls": [
+          {
+            "stage": "questions",
+            "request_sha256": "1c97aacfc4052627aab175f7b99d1d6429aba3b1bd977ff1e56fa79d50f01b5c",
+            "response_sha256": "7f714f58ba95c0bc1fa74cc7234a1cf7090a032abaf0f3a47a8165ce87843735",
+            "http_status": 200
+          },
+          {
+            "stage": "draft_cards",
+            "request_sha256": "221da7a451004d1353ba6a7546e9913788a07436c6aa033c0830918869538584",
+            "response_sha256": "5eb3d16c42b10d8bb1d7ab565616caa4c93508186e2405cd0a1953df4a788cc5",
+            "http_status": 200
+          },
+          {
+            "stage": "teachback",
+            "request_sha256": "9a080795ad8f9f47a18b418f437292c9275e56f14387cd080bcbf304aa24d9c2",
+            "response_sha256": "0f1636f0d4bc4d808180863bb7d7339c7be096b48aa867c69134b7591aec49ed",
+            "http_status": 200
+          },
+          {
+            "stage": "teachback-repair",
+            "request_sha256": "4693de61b0775197712b09bcd705dfc506e0293d0543857221dd0c77060c7b9b",
+            "response_sha256": "43912d54bb6e5b8119753c945052926e7e4e1424c63b24c70d65c8bcda8074af",
+            "http_status": 200
+          },
+          {
+            "stage": "final_cards",
+            "request_sha256": "91dbe577d4f5758a1e3abd62d32548f90685ee6487d270096b0ec7dfb88cf788",
+            "response_sha256": "0be7ad67cde64dbaf435e8fcfaaca46481a2067e5ba6c7d78694f09e00f0f431",
+            "http_status": 200
+          }
+        ],
+        "source_native_sha256": "53fb6e82bed3486ff44f613804399b421d6aed064b45f41c81e0f67055d4878d",
+        "score": null,
+        "not_imputed_as_zero": true,
+        "rerun_authorized": false,
+        "recorded_at": 1795322398.1478279
+      }
+    },
+    {
+      "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw-teachback-v2b-cohort10-extension/branches/shopping/chain-0091/Qwen3.5-27B-to-Qwen3.5-4B-understanding_v2_card_self",
+      "state": "handoff_generation_failed",
+      "evidence": {
+        "classification": "handoff_generation_failed",
+        "failed_stage": "teachback",
+        "calls": [
+          {
+            "stage": "questions",
+            "request_sha256": "155974e2647769c6fa55d2b32f29751f012d8cbb3c8253043df75d415e1419d1",
+            "response_sha256": "71ec923a216d2d8e0b156c2592e6b03fb12581124cbccc3c11fa6507e2caa454",
+            "http_status": 200
+          },
+          {
+            "stage": "draft_cards",
+            "request_sha256": "82507aa69c7f79e63a4bf8f98a1a71dca89ddb43a03f3393fa7361fad9c48cd0",
+            "response_sha256": "a487ff7063e53a61b638634c462d2479a950b655c3c1959bf89ede657187c68b",
+            "http_status": 200
+          },
+          {
+            "stage": "teachback",
+            "request_sha256": "ab00971131df639ce996df10906ca1914c80d06ab612231f012e8065bcf2a2c1",
+            "response_sha256": "270cb407900ed16068b8a34df8f01693ab0b18c25027aa768625ac82c2ddac5c",
+            "http_status": 200
+          },
+          {
+            "stage": "teachback-repair",
+            "request_sha256": "1e9b4d1fe5cedfbdfb71114f53f32c8f3ad9c397b99031928fcf8ac3635c0a9c",
+            "response_sha256": "e732d720b60e407bdceecec6336f449e46be71e86fa1443826a9ae30adb82002",
+            "http_status": 200
+          }
+        ],
+        "source_native_sha256": "b155fae012c51227224f5c4dffa93078fcb46f7c4990f4a26ae10e20c37c968c",
+        "score": null,
+        "not_imputed_as_zero": true,
+        "rerun_authorized": false,
+        "recorded_at": 1795322484.7557147
+      }
+    }
+  ],
+  "unexplained_protocol_issues": [],
+  "strict_protocol_issue_count": 0,
+  "controller_exit_code": 0,
+  "preserved_results_unchanged": true,
+  "missing_scores_imputed": false
+}

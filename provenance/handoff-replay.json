@@ -1,0 +1,1632 @@
+{
+  "status": "passed",
+  "runs": [
+    {
+      "run_id": "175-handoff-v5-summary-delta-v51b-cohort5",
+      "checks": [
+        {
+          "task": "math",
+          "chain_id": 0,
+          "mode": "meeting_delta_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "imported_materialized_T_and_Delta_projection_only"
+        },
+        {
+          "task": "math",
+          "chain_id": 1,
+          "mode": "meeting_delta_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "imported_materialized_T_and_Delta_projection_only"
+        },
+        {
+          "task": "math",
+          "chain_id": 2,
+          "mode": "meeting_delta_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "imported_materialized_T_and_Delta_projection_only"
+        },
+        {
+          "task": "math",
+          "chain_id": 4,
+          "mode": "meeting_delta_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "imported_materialized_T_and_Delta_projection_only"
+        },
+        {
+          "task": "math",
+          "chain_id": 5,
+          "mode": "meeting_delta_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "imported_materialized_T_and_Delta_projection_only"
+        },
+        {
+          "task": "physics",
+          "chain_id": 1,
+          "mode": "meeting_delta_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "imported_materialized_T_and_Delta_projection_only"
+        },
+        {
+          "task": "physics",
+          "chain_id": 2,
+          "mode": "meeting_delta_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "imported_materialized_T_and_Delta_projection_only"
+        },
+        {
+          "task": "physics",
+          "chain_id": 3,
+          "mode": "meeting_delta_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "imported_materialized_T_and_Delta_projection_only"
+        },
+        {
+          "task": "physics",
+          "chain_id": 4,
+          "mode": "meeting_delta_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "imported_materialized_T_and_Delta_projection_only"
+        },
+        {
+          "task": "physics",
+          "chain_id": 5,
+          "mode": "meeting_delta_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "imported_materialized_T_and_Delta_projection_only"
+        },
+        {
+          "task": "travel",
+          "chain_id": 1,
+          "mode": "meeting_delta_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "imported_materialized_T_and_Delta_projection_only"
+        },
+        {
+          "task": "travel",
+          "chain_id": 2,
+          "mode": "meeting_delta_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "imported_materialized_T_and_Delta_projection_only"
+        },
+        {
+          "task": "travel",
+          "chain_id": 3,
+          "mode": "meeting_delta_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "imported_materialized_T_and_Delta_projection_only"
+        },
+        {
+          "task": "travel",
+          "chain_id": 4,
+          "mode": "meeting_delta_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "imported_materialized_T_and_Delta_projection_only"
+        },
+        {
+          "task": "travel",
+          "chain_id": 5,
+          "mode": "meeting_delta_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "imported_materialized_T_and_Delta_projection_only"
+        },
+        {
+          "task": "shopping",
+          "chain_id": 1,
+          "mode": "meeting_delta_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "imported_materialized_T_and_Delta_projection_only"
+        },
+        {
+          "task": "shopping",
+          "chain_id": 30,
+          "mode": "meeting_delta_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "imported_materialized_T_and_Delta_projection_only"
+        },
+        {
+          "task": "shopping",
+          "chain_id": 60,
+          "mode": "meeting_delta_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "imported_materialized_T_and_Delta_projection_only"
+        },
+        {
+          "task": "shopping",
+          "chain_id": 90,
+          "mode": "meeting_delta_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "imported_materialized_T_and_Delta_projection_only"
+        },
+        {
+          "task": "shopping",
+          "chain_id": 120,
+          "mode": "meeting_delta_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "imported_materialized_T_and_Delta_projection_only"
+        }
+      ],
+      "model_calls": 0,
+      "judge_calls": 0
+    },
+    {
+      "run_id": "175-handoff-v5-summary-delta-v51b-extension-cohort5",
+      "checks": [
+        {
+          "task": "math",
+          "chain_id": 6,
+          "mode": "meeting_delta_v51",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "math",
+          "chain_id": 7,
+          "mode": "meeting_delta_v51",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "math",
+          "chain_id": 8,
+          "mode": "meeting_delta_v51",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "math",
+          "chain_id": 9,
+          "mode": "meeting_delta_v51",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "math",
+          "chain_id": 10,
+          "mode": "meeting_delta_v51",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "physics",
+          "chain_id": 6,
+          "mode": "meeting_delta_v51",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "physics",
+          "chain_id": 8,
+          "mode": "meeting_delta_v51",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "physics",
+          "chain_id": 10,
+          "mode": "meeting_delta_v51",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "physics",
+          "chain_id": 11,
+          "mode": "meeting_delta_v51",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "physics",
+          "chain_id": 15,
+          "mode": "meeting_delta_v51",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "travel",
+          "chain_id": 6,
+          "mode": "meeting_delta_v51",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "travel",
+          "chain_id": 7,
+          "mode": "meeting_delta_v51",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "travel",
+          "chain_id": 8,
+          "mode": "meeting_delta_v51",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "travel",
+          "chain_id": 9,
+          "mode": "meeting_delta_v51",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "travel",
+          "chain_id": 10,
+          "mode": "meeting_delta_v51",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "shopping",
+          "chain_id": 5,
+          "mode": "meeting_delta_v51",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "shopping",
+          "chain_id": 31,
+          "mode": "meeting_delta_v51",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "shopping",
+          "chain_id": 61,
+          "mode": "meeting_delta_v51",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "shopping",
+          "chain_id": 91,
+          "mode": "meeting_delta_v51",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "shopping",
+          "chain_id": 121,
+          "mode": "meeting_delta_v51",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        }
+      ],
+      "model_calls": 0,
+      "judge_calls": 0
+    },
+    {
+      "run_id": "175-handoff-v51b-summary-only-cohort10",
+      "checks": [
+        {
+          "task": "math",
+          "chain_id": 0,
+          "mode": "summary_only_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "paired_T_only_Delta_removal_and_actor_context"
+        },
+        {
+          "task": "math",
+          "chain_id": 1,
+          "mode": "summary_only_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "paired_T_only_Delta_removal_and_actor_context"
+        },
+        {
+          "task": "math",
+          "chain_id": 2,
+          "mode": "summary_only_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "paired_T_only_Delta_removal_and_actor_context"
+        },
+        {
+          "task": "math",
+          "chain_id": 4,
+          "mode": "summary_only_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "paired_T_only_Delta_removal_and_actor_context"
+        },
+        {
+          "task": "math",
+          "chain_id": 5,
+          "mode": "summary_only_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "paired_T_only_Delta_removal_and_actor_context"
+        },
+        {
+          "task": "physics",
+          "chain_id": 1,
+          "mode": "summary_only_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "paired_T_only_Delta_removal_and_actor_context"
+        },
+        {
+          "task": "physics",
+          "chain_id": 2,
+          "mode": "summary_only_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "paired_T_only_Delta_removal_and_actor_context"
+        },
+        {
+          "task": "physics",
+          "chain_id": 3,
+          "mode": "summary_only_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "paired_T_only_Delta_removal_and_actor_context"
+        },
+        {
+          "task": "physics",
+          "chain_id": 4,
+          "mode": "summary_only_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "paired_T_only_Delta_removal_and_actor_context"
+        },
+        {
+          "task": "physics",
+          "chain_id": 5,
+          "mode": "summary_only_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "paired_T_only_Delta_removal_and_actor_context"
+        },
+        {
+          "task": "travel",
+          "chain_id": 1,
+          "mode": "summary_only_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "paired_T_only_Delta_removal_and_actor_context"
+        },
+        {
+          "task": "travel",
+          "chain_id": 2,
+          "mode": "summary_only_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "paired_T_only_Delta_removal_and_actor_context"
+        },
+        {
+          "task": "travel",
+          "chain_id": 3,
+          "mode": "summary_only_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "paired_T_only_Delta_removal_and_actor_context"
+        },
+        {
+          "task": "travel",
+          "chain_id": 4,
+          "mode": "summary_only_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "paired_T_only_Delta_removal_and_actor_context"
+        },
+        {
+          "task": "travel",
+          "chain_id": 5,
+          "mode": "summary_only_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "paired_T_only_Delta_removal_and_actor_context"
+        },
+        {
+          "task": "shopping",
+          "chain_id": 1,
+          "mode": "summary_only_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "paired_T_only_Delta_removal_and_actor_context"
+        },
+        {
+          "task": "shopping",
+          "chain_id": 30,
+          "mode": "summary_only_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "paired_T_only_Delta_removal_and_actor_context"
+        },
+        {
+          "task": "shopping",
+          "chain_id": 60,
+          "mode": "summary_only_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "paired_T_only_Delta_removal_and_actor_context"
+        },
+        {
+          "task": "shopping",
+          "chain_id": 90,
+          "mode": "summary_only_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "paired_T_only_Delta_removal_and_actor_context"
+        },
+        {
+          "task": "shopping",
+          "chain_id": 120,
+          "mode": "summary_only_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "paired_T_only_Delta_removal_and_actor_context"
+        },
+        {
+          "task": "math",
+          "chain_id": 6,
+          "mode": "summary_only_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "paired_T_only_Delta_removal_and_actor_context"
+        },
+        {
+          "task": "math",
+          "chain_id": 7,
+          "mode": "summary_only_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "paired_T_only_Delta_removal_and_actor_context"
+        },
+        {
+          "task": "math",
+          "chain_id": 8,
+          "mode": "summary_only_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "paired_T_only_Delta_removal_and_actor_context"
+        },
+        {
+          "task": "math",
+          "chain_id": 9,
+          "mode": "summary_only_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "paired_T_only_Delta_removal_and_actor_context"
+        },
+        {
+          "task": "math",
+          "chain_id": 10,
+          "mode": "summary_only_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "paired_T_only_Delta_removal_and_actor_context"
+        },
+        {
+          "task": "physics",
+          "chain_id": 6,
+          "mode": "summary_only_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "paired_T_only_Delta_removal_and_actor_context"
+        },
+        {
+          "task": "physics",
+          "chain_id": 8,
+          "mode": "summary_only_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "paired_T_only_Delta_removal_and_actor_context"
+        },
+        {
+          "task": "physics",
+          "chain_id": 10,
+          "mode": "summary_only_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "paired_T_only_Delta_removal_and_actor_context"
+        },
+        {
+          "task": "physics",
+          "chain_id": 11,
+          "mode": "summary_only_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "paired_T_only_Delta_removal_and_actor_context"
+        },
+        {
+          "task": "physics",
+          "chain_id": 15,
+          "mode": "summary_only_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "paired_T_only_Delta_removal_and_actor_context"
+        },
+        {
+          "task": "travel",
+          "chain_id": 6,
+          "mode": "summary_only_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "paired_T_only_Delta_removal_and_actor_context"
+        },
+        {
+          "task": "travel",
+          "chain_id": 7,
+          "mode": "summary_only_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "paired_T_only_Delta_removal_and_actor_context"
+        },
+        {
+          "task": "travel",
+          "chain_id": 8,
+          "mode": "summary_only_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "paired_T_only_Delta_removal_and_actor_context"
+        },
+        {
+          "task": "travel",
+          "chain_id": 9,
+          "mode": "summary_only_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "paired_T_only_Delta_removal_and_actor_context"
+        },
+        {
+          "task": "travel",
+          "chain_id": 10,
+          "mode": "summary_only_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "paired_T_only_Delta_removal_and_actor_context"
+        },
+        {
+          "task": "shopping",
+          "chain_id": 5,
+          "mode": "summary_only_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "paired_T_only_Delta_removal_and_actor_context"
+        },
+        {
+          "task": "shopping",
+          "chain_id": 31,
+          "mode": "summary_only_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "paired_T_only_Delta_removal_and_actor_context"
+        },
+        {
+          "task": "shopping",
+          "chain_id": 61,
+          "mode": "summary_only_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "paired_T_only_Delta_removal_and_actor_context"
+        },
+        {
+          "task": "shopping",
+          "chain_id": 91,
+          "mode": "summary_only_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "paired_T_only_Delta_removal_and_actor_context"
+        },
+        {
+          "task": "shopping",
+          "chain_id": 121,
+          "mode": "summary_only_v51",
+          "status": "passed",
+          "saved_stages": 0,
+          "replay_scope": "paired_T_only_Delta_removal_and_actor_context"
+        }
+      ],
+      "model_calls": 0,
+      "judge_calls": 0
+    },
+    {
+      "run_id": "175-raw-teachback-v2b-pilot",
+      "checks": [
+        {
+          "task": "math",
+          "chain_id": 0,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "math",
+          "chain_id": 0,
+          "mode": "understanding_v2_card_meeting",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "physics",
+          "chain_id": 1,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "physics",
+          "chain_id": 1,
+          "mode": "understanding_v2_card_meeting",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "travel",
+          "chain_id": 1,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 1,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "travel",
+          "chain_id": 1,
+          "mode": "understanding_v2_card_meeting",
+          "status": "passed",
+          "saved_stages": 1,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "shopping",
+          "chain_id": 1,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "shopping",
+          "chain_id": 1,
+          "mode": "understanding_v2_card_meeting",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        }
+      ],
+      "model_calls": 0,
+      "judge_calls": 0
+    },
+    {
+      "run_id": "175-raw-teachback-v2b-cohort10-extension",
+      "checks": [
+        {
+          "task": "math",
+          "chain_id": 1,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "math",
+          "chain_id": 1,
+          "mode": "understanding_v2_card_meeting",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "math",
+          "chain_id": 2,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "math",
+          "chain_id": 2,
+          "mode": "understanding_v2_card_meeting",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "math",
+          "chain_id": 4,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "math",
+          "chain_id": 4,
+          "mode": "understanding_v2_card_meeting",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "math",
+          "chain_id": 5,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "math",
+          "chain_id": 5,
+          "mode": "understanding_v2_card_meeting",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "math",
+          "chain_id": 6,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "math",
+          "chain_id": 6,
+          "mode": "understanding_v2_card_meeting",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "math",
+          "chain_id": 7,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "math",
+          "chain_id": 7,
+          "mode": "understanding_v2_card_meeting",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "math",
+          "chain_id": 8,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "math",
+          "chain_id": 8,
+          "mode": "understanding_v2_card_meeting",
+          "status": "passed",
+          "saved_stages": 5,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "math",
+          "chain_id": 9,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "math",
+          "chain_id": 9,
+          "mode": "understanding_v2_card_meeting",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "math",
+          "chain_id": 10,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "verified_generation_failure",
+          "saved_stages": 3
+        },
+        {
+          "task": "math",
+          "chain_id": 10,
+          "mode": "understanding_v2_card_meeting",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "physics",
+          "chain_id": 2,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "physics",
+          "chain_id": 2,
+          "mode": "understanding_v2_card_meeting",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "physics",
+          "chain_id": 3,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "physics",
+          "chain_id": 3,
+          "mode": "understanding_v2_card_meeting",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "physics",
+          "chain_id": 4,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 1,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "physics",
+          "chain_id": 4,
+          "mode": "understanding_v2_card_meeting",
+          "status": "passed",
+          "saved_stages": 1,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "physics",
+          "chain_id": 5,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 1,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "physics",
+          "chain_id": 5,
+          "mode": "understanding_v2_card_meeting",
+          "status": "passed",
+          "saved_stages": 1,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "physics",
+          "chain_id": 6,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 1,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "physics",
+          "chain_id": 6,
+          "mode": "understanding_v2_card_meeting",
+          "status": "passed",
+          "saved_stages": 1,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "physics",
+          "chain_id": 8,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "physics",
+          "chain_id": 8,
+          "mode": "understanding_v2_card_meeting",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "physics",
+          "chain_id": 10,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "verified_generation_failure",
+          "saved_stages": 3
+        },
+        {
+          "task": "physics",
+          "chain_id": 10,
+          "mode": "understanding_v2_card_meeting",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "physics",
+          "chain_id": 11,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 1,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "physics",
+          "chain_id": 11,
+          "mode": "understanding_v2_card_meeting",
+          "status": "passed",
+          "saved_stages": 1,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "physics",
+          "chain_id": 15,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 1,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "physics",
+          "chain_id": 15,
+          "mode": "understanding_v2_card_meeting",
+          "status": "passed",
+          "saved_stages": 1,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "travel",
+          "chain_id": 2,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "travel",
+          "chain_id": 2,
+          "mode": "understanding_v2_card_meeting",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "travel",
+          "chain_id": 3,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "travel",
+          "chain_id": 3,
+          "mode": "understanding_v2_card_meeting",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "travel",
+          "chain_id": 4,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "travel",
+          "chain_id": 4,
+          "mode": "understanding_v2_card_meeting",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "travel",
+          "chain_id": 5,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "travel",
+          "chain_id": 5,
+          "mode": "understanding_v2_card_meeting",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "travel",
+          "chain_id": 6,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "travel",
+          "chain_id": 6,
+          "mode": "understanding_v2_card_meeting",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "travel",
+          "chain_id": 7,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "travel",
+          "chain_id": 7,
+          "mode": "understanding_v2_card_meeting",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "travel",
+          "chain_id": 8,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "travel",
+          "chain_id": 8,
+          "mode": "understanding_v2_card_meeting",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "travel",
+          "chain_id": 9,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "travel",
+          "chain_id": 9,
+          "mode": "understanding_v2_card_meeting",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "travel",
+          "chain_id": 10,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "travel",
+          "chain_id": 10,
+          "mode": "understanding_v2_card_meeting",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "shopping",
+          "chain_id": 30,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "shopping",
+          "chain_id": 30,
+          "mode": "understanding_v2_card_meeting",
+          "status": "verified_generation_failure",
+          "saved_stages": 4
+        },
+        {
+          "task": "shopping",
+          "chain_id": 60,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "shopping",
+          "chain_id": 60,
+          "mode": "understanding_v2_card_meeting",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "shopping",
+          "chain_id": 90,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "shopping",
+          "chain_id": 90,
+          "mode": "understanding_v2_card_meeting",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "shopping",
+          "chain_id": 120,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "shopping",
+          "chain_id": 120,
+          "mode": "understanding_v2_card_meeting",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "shopping",
+          "chain_id": 5,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "shopping",
+          "chain_id": 5,
+          "mode": "understanding_v2_card_meeting",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "shopping",
+          "chain_id": 31,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "shopping",
+          "chain_id": 31,
+          "mode": "understanding_v2_card_meeting",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "shopping",
+          "chain_id": 61,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "shopping",
+          "chain_id": 61,
+          "mode": "understanding_v2_card_meeting",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "shopping",
+          "chain_id": 91,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "shopping",
+          "chain_id": 91,
+          "mode": "understanding_v2_card_meeting",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "shopping",
+          "chain_id": 121,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "shopping",
+          "chain_id": 121,
+          "mode": "understanding_v2_card_meeting",
+          "status": "passed",
+          "saved_stages": 4,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        }
+      ],
+      "model_calls": 0,
+      "judge_calls": 0
+    },
+    {
+      "run_id": "181-v2b-plain-meeting-replay-20261125",
+      "checks": [
+        {
+          "task": "math",
+          "chain_id": 0,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "math",
+          "chain_id": 1,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "math",
+          "chain_id": 2,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "math",
+          "chain_id": 4,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "math",
+          "chain_id": 5,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "math",
+          "chain_id": 6,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "math",
+          "chain_id": 7,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "math",
+          "chain_id": 8,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "math",
+          "chain_id": 9,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "physics",
+          "chain_id": 1,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "physics",
+          "chain_id": 2,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "physics",
+          "chain_id": 3,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "physics",
+          "chain_id": 4,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 1,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "physics",
+          "chain_id": 5,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 1,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "physics",
+          "chain_id": 6,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 1,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "physics",
+          "chain_id": 8,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "physics",
+          "chain_id": 11,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 1,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "physics",
+          "chain_id": 15,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 1,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "travel",
+          "chain_id": 1,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 1,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "travel",
+          "chain_id": 2,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "travel",
+          "chain_id": 3,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "travel",
+          "chain_id": 4,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "travel",
+          "chain_id": 5,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "travel",
+          "chain_id": 6,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "travel",
+          "chain_id": 7,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "travel",
+          "chain_id": 8,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "travel",
+          "chain_id": 9,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "travel",
+          "chain_id": 10,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "shopping",
+          "chain_id": 1,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "shopping",
+          "chain_id": 5,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "shopping",
+          "chain_id": 30,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "shopping",
+          "chain_id": 31,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "shopping",
+          "chain_id": 60,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "shopping",
+          "chain_id": 61,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "shopping",
+          "chain_id": 90,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "shopping",
+          "chain_id": 91,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "shopping",
+          "chain_id": 120,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        },
+        {
+          "task": "shopping",
+          "chain_id": 121,
+          "mode": "understanding_v2_plain_meeting",
+          "status": "passed",
+          "saved_stages": 2,
+          "replay_scope": "saved_stage_requests_responses_and_actor_context"
+        }
+      ],
+      "model_calls": 0,
+      "judge_calls": 0
+    }
+  ],
+  "errors": [],
+  "model_calls": 0,
+  "judge_calls": 0,
+  "semantic_truth_certified": false
+}

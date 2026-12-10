@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.env
+*.pem
+id_rsa*
+id_ed25519*
+*.tar.gz
+*.zip
+.DS_Store
+snapshot/
+!archives/terminal-failures.tar.gz

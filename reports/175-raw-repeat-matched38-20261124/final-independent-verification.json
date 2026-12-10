@@ -1,0 +1,2429 @@
+{
+  "independent_suffix_recalculation": true,
+  "rows": [
+    {
+      "task": "math",
+      "chain_id": 0,
+      "PS": 33.33333333333333,
+      "suffix_sessions": 3
+    },
+    {
+      "task": "physics",
+      "chain_id": 1,
+      "PS": 33.33333333333333,
+      "suffix_sessions": 6
+    },
+    {
+      "task": "travel",
+      "chain_id": 1,
+      "PS": 0,
+      "suffix_sessions": 4
+    },
+    {
+      "task": "shopping",
+      "chain_id": 1,
+      "PS": 66.66666666666666,
+      "suffix_sessions": 3
+    },
+    {
+      "task": "math",
+      "chain_id": 1,
+      "PS": 0,
+      "suffix_sessions": 3
+    },
+    {
+      "task": "math",
+      "chain_id": 2,
+      "PS": 50.0,
+      "suffix_sessions": 4
+    },
+    {
+      "task": "math",
+      "chain_id": 4,
+      "PS": 0,
+      "suffix_sessions": 6
+    },
+    {
+      "task": "math",
+      "chain_id": 5,
+      "PS": 0,
+      "suffix_sessions": 3
+    },
+    {
+      "task": "math",
+      "chain_id": 6,
+      "PS": 20.0,
+      "suffix_sessions": 5
+    },
+    {
+      "task": "math",
+      "chain_id": 7,
+      "PS": 100,
+      "suffix_sessions": 3
+    },
+    {
+      "task": "math",
+      "chain_id": 8,
+      "PS": 0,
+      "suffix_sessions": 7
+    },
+    {
+      "task": "math",
+      "chain_id": 9,
+      "PS": 0,
+      "suffix_sessions": 4
+    },
+    {
+      "task": "physics",
+      "chain_id": 2,
+      "PS": 25.0,
+      "suffix_sessions": 4
+    },
+    {
+      "task": "physics",
+      "chain_id": 3,
+      "PS": 0,
+      "suffix_sessions": 2
+    },
+    {
+      "task": "physics",
+      "chain_id": 4,
+      "PS": 50.0,
+      "suffix_sessions": 2
+    },
+    {
+      "task": "physics",
+      "chain_id": 5,
+      "PS": 0,
+      "suffix_sessions": 2
+    },
+    {
+      "task": "physics",
+      "chain_id": 6,
+      "PS": 100,
+      "suffix_sessions": 2
+    },
+    {
+      "task": "physics",
+      "chain_id": 8,
+      "PS": 33.33333333333333,
+      "suffix_sessions": 3
+    },
+    {
+      "task": "physics",
+      "chain_id": 11,
+      "PS": 100,
+      "suffix_sessions": 2
+    },
+    {
+      "task": "physics",
+      "chain_id": 15,
+      "PS": 50.0,
+      "suffix_sessions": 2
+    },
+    {
+      "task": "travel",
+      "chain_id": 2,
+      "PS": 75.0,
+      "suffix_sessions": 4
+    },
+    {
+      "task": "travel",
+      "chain_id": 3,
+      "PS": 0,
+      "suffix_sessions": 4
+    },
+    {
+      "task": "travel",
+      "chain_id": 4,
+      "PS": 0,
+      "suffix_sessions": 4
+    },
+    {
+      "task": "travel",
+      "chain_id": 5,
+      "PS": 0,
+      "suffix_sessions": 3
+    },
+    {
+      "task": "travel",
+      "chain_id": 6,
+      "PS": 0,
+      "suffix_sessions": 3
+    },
+    {
+      "task": "travel",
+      "chain_id": 7,
+      "PS": 0,
+      "suffix_sessions": 3
+    },
+    {
+      "task": "travel",
+      "chain_id": 8,
+      "PS": 0,
+      "suffix_sessions": 3
+    },
+    {
+      "task": "travel",
+      "chain_id": 9,
+      "PS": 0,
+      "suffix_sessions": 3
+    },
+    {
+      "task": "travel",
+      "chain_id": 10,
+      "PS": 0,
+      "suffix_sessions": 3
+    },
+    {
+      "task": "shopping",
+      "chain_id": 30,
+      "PS": 0,
+      "suffix_sessions": 3
+    },
+    {
+      "task": "shopping",
+      "chain_id": 60,
+      "PS": 0,
+      "suffix_sessions": 3
+    },
+    {
+      "task": "shopping",
+      "chain_id": 90,
+      "PS": 100,
+      "suffix_sessions": 3
+    },
+    {
+      "task": "shopping",
+      "chain_id": 120,
+      "PS": 66.66666666666666,
+      "suffix_sessions": 3
+    },
+    {
+      "task": "shopping",
+      "chain_id": 5,
+      "PS": 0,
+      "suffix_sessions": 3
+    },
+    {
+      "task": "shopping",
+      "chain_id": 31,
+      "PS": 0,
+      "suffix_sessions": 3
+    },
+    {
+      "task": "shopping",
+      "chain_id": 61,
+      "PS": 0,
+      "suffix_sessions": 3
+    },
+    {
+      "task": "shopping",
+      "chain_id": 91,
+      "PS": 33.33333333333333,
+      "suffix_sessions": 3
+    },
+    {
+      "task": "shopping",
+      "chain_id": 121,
+      "PS": 0,
+      "suffix_sessions": 3
+    }
+  ],
+  "per_task": {
+    "math": 22.59259259259259,
+    "physics": 43.51851851851852,
+    "travel": 7.5,
+    "shopping": 26.666666666666664
+  },
+  "macro_PS": 25.069444444444443,
+  "complete_chains": 38,
+  "suffix_sessions": 127,
+  "first_input_exact": 38,
+  "actual_saved_response_replays": 18,
+  "actual_identical_unreturned_boundaries": 3,
+  "final_status": {
+    "at": 1795495220.1393397,
+    "status": "passed",
+    "complete_branches": 38,
+    "expected_branches": 38,
+    "all_complete": true,
+    "all_conditions_resolved": true,
+    "recorded_failures": [],
+    "unexplained_protocol_issues": [],
+    "strict_protocol_issue_count": 0,
+    "controller_exit_code": 0,
+    "preserved_results_unchanged": true,
+    "source_inference_calls": 0
+  },
+  "comparison": {
+    "suffix_recovery_ledger": {
+      "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/branches/math/chain-0008/Qwen3.5-27B-to-Qwen3.5-4B-raw": {
+        "task": "math",
+        "chain_id": 8,
+        "saved_calls": [
+          {
+            "session": 7,
+            "actor": true,
+            "folder": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/recovery-judge-timeout-20261124/before/branches/math/chain-0008/Qwen3.5-27B-to-Qwen3.5-4B-raw/api-traces/session-7/call-0000",
+            "original_status": "forwarded"
+          },
+          {
+            "session": 7,
+            "actor": false,
+            "folder": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/recovery-judge-timeout-20261124/before/branches/math/chain-0008/Qwen3.5-27B-to-Qwen3.5-4B-raw/api-traces/session-7/call-0001",
+            "original_status": "forwarded"
+          },
+          {
+            "session": 8,
+            "actor": true,
+            "folder": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/recovery-judge-timeout-20261124/before/branches/math/chain-0008/Qwen3.5-27B-to-Qwen3.5-4B-raw/api-traces/session-8/call-0000",
+            "original_status": "forwarded"
+          },
+          {
+            "session": 8,
+            "actor": false,
+            "folder": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/recovery-judge-timeout-20261124/before/branches/math/chain-0008/Qwen3.5-27B-to-Qwen3.5-4B-raw/api-traces/session-8/call-0001",
+            "original_status": "forwarded"
+          },
+          {
+            "session": 9,
+            "actor": true,
+            "folder": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/recovery-judge-timeout-20261124/before/branches/math/chain-0008/Qwen3.5-27B-to-Qwen3.5-4B-raw/api-traces/session-9/call-0000",
+            "original_status": "forwarded"
+          },
+          {
+            "session": 9,
+            "actor": false,
+            "folder": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/recovery-judge-timeout-20261124/before/branches/math/chain-0008/Qwen3.5-27B-to-Qwen3.5-4B-raw/api-traces/session-9/call-0001",
+            "original_status": "forwarded"
+          },
+          {
+            "session": 10,
+            "actor": true,
+            "folder": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/recovery-judge-timeout-20261124/before/branches/math/chain-0008/Qwen3.5-27B-to-Qwen3.5-4B-raw/api-traces/session-10/call-0000",
+            "original_status": "forwarded"
+          },
+          {
+            "session": 10,
+            "actor": false,
+            "folder": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/recovery-judge-timeout-20261124/before/branches/math/chain-0008/Qwen3.5-27B-to-Qwen3.5-4B-raw/api-traces/session-10/call-0001",
+            "original_status": "forwarded"
+          },
+          {
+            "session": 11,
+            "actor": true,
+            "folder": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/recovery-judge-timeout-20261124/before/branches/math/chain-0008/Qwen3.5-27B-to-Qwen3.5-4B-raw/api-traces/session-11/call-0000",
+            "original_status": "forwarded"
+          }
+        ],
+        "interrupted_requests": [
+          {
+            "session": 11,
+            "actor": false,
+            "folder": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/recovery-judge-timeout-20261124/before/branches/math/chain-0008/Qwen3.5-27B-to-Qwen3.5-4B-raw/api-traces/session-11/call-0001"
+          }
+        ],
+        "archive": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/recovery-judge-timeout-20261124/before/branches/math/chain-0008/Qwen3.5-27B-to-Qwen3.5-4B-raw"
+      },
+      "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/branches/physics/chain-0008/Qwen3.5-27B-to-Qwen3.5-4B-raw": {
+        "task": "physics",
+        "chain_id": 8,
+        "saved_calls": [
+          {
+            "session": 3,
+            "actor": true,
+            "folder": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/recovery-judge-timeout-20261124/before/branches/physics/chain-0008/Qwen3.5-27B-to-Qwen3.5-4B-raw/api-traces/session-3/call-0000",
+            "original_status": "forwarded"
+          },
+          {
+            "session": 3,
+            "actor": true,
+            "folder": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/recovery-judge-timeout-20261124/before/branches/physics/chain-0008/Qwen3.5-27B-to-Qwen3.5-4B-raw/api-traces/session-3/call-0001",
+            "original_status": "forwarded"
+          },
+          {
+            "session": 3,
+            "actor": true,
+            "folder": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/recovery-judge-timeout-20261124/before/branches/physics/chain-0008/Qwen3.5-27B-to-Qwen3.5-4B-raw/api-traces/session-3/call-0002",
+            "original_status": "forwarded"
+          },
+          {
+            "session": 3,
+            "actor": false,
+            "folder": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/recovery-judge-timeout-20261124/before/branches/physics/chain-0008/Qwen3.5-27B-to-Qwen3.5-4B-raw/api-traces/session-3/call-0003",
+            "original_status": "forwarded"
+          },
+          {
+            "session": 4,
+            "actor": true,
+            "folder": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/recovery-judge-timeout-20261124/before/branches/physics/chain-0008/Qwen3.5-27B-to-Qwen3.5-4B-raw/api-traces/session-4/call-0000",
+            "original_status": "forwarded"
+          },
+          {
+            "session": 4,
+            "actor": true,
+            "folder": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/recovery-judge-timeout-20261124/before/branches/physics/chain-0008/Qwen3.5-27B-to-Qwen3.5-4B-raw/api-traces/session-4/call-0001",
+            "original_status": "forwarded"
+          },
+          {
+            "session": 4,
+            "actor": true,
+            "folder": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/recovery-judge-timeout-20261124/before/branches/physics/chain-0008/Qwen3.5-27B-to-Qwen3.5-4B-raw/api-traces/session-4/call-0002",
+            "original_status": "forwarded"
+          }
+        ],
+        "interrupted_requests": [
+          {
+            "session": 4,
+            "actor": false,
+            "folder": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/recovery-judge-timeout-20261124/before/branches/physics/chain-0008/Qwen3.5-27B-to-Qwen3.5-4B-raw/api-traces/session-4/call-0003"
+          }
+        ],
+        "archive": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/recovery-judge-timeout-20261124/before/branches/physics/chain-0008/Qwen3.5-27B-to-Qwen3.5-4B-raw"
+      },
+      "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/branches/travel/chain-0008/Qwen3.5-27B-to-Qwen3.5-4B-raw": {
+        "task": "travel",
+        "chain_id": 8,
+        "saved_calls": [
+          {
+            "session": 3,
+            "actor": true,
+            "folder": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/recovery-judge-timeout-20261124/before/branches/travel/chain-0008/Qwen3.5-27B-to-Qwen3.5-4B-raw/api-traces/session-3/call-0000",
+            "original_status": "forwarded"
+          },
+          {
+            "session": 4,
+            "actor": true,
+            "folder": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/recovery-judge-timeout-20261124/before/branches/travel/chain-0008/Qwen3.5-27B-to-Qwen3.5-4B-raw/api-traces/session-4/call-0000",
+            "original_status": "forwarded"
+          }
+        ],
+        "interrupted_requests": [
+          {
+            "session": 5,
+            "actor": true,
+            "folder": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/recovery-judge-timeout-20261124/before/branches/travel/chain-0008/Qwen3.5-27B-to-Qwen3.5-4B-raw/api-traces/session-5/call-0000"
+          }
+        ],
+        "archive": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/recovery-judge-timeout-20261124/before/branches/travel/chain-0008/Qwen3.5-27B-to-Qwen3.5-4B-raw"
+      },
+      "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/branches/shopping/chain-0061/Qwen3.5-27B-to-Qwen3.5-4B-raw": {
+        "task": "shopping",
+        "chain_id": 61,
+        "saved_calls": [],
+        "interrupted_requests": [],
+        "archive": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/recovery-judge-timeout-20261124/before/branches/shopping/chain-0061/Qwen3.5-27B-to-Qwen3.5-4B-raw"
+      }
+    },
+    "saved_original_cost": [
+      {
+        "task": "math",
+        "chain_id": 8,
+        "saved_usage": {
+          "actor_prompt_tokens": 249677,
+          "actor_completion_tokens": 15531,
+          "judge_prompt_tokens": 13302,
+          "judge_completion_tokens": 309
+        },
+        "unreturned_requests": 1,
+        "unreturned_compute_unknown": true
+      },
+      {
+        "task": "physics",
+        "chain_id": 8,
+        "saved_usage": {
+          "actor_prompt_tokens": 80616,
+          "actor_completion_tokens": 18390,
+          "judge_prompt_tokens": 942,
+          "judge_completion_tokens": 5
+        },
+        "unreturned_requests": 1,
+        "unreturned_compute_unknown": true
+      },
+      {
+        "task": "travel",
+        "chain_id": 8,
+        "saved_usage": {
+          "actor_prompt_tokens": 55622,
+          "actor_completion_tokens": 15781
+        },
+        "unreturned_requests": 1,
+        "unreturned_compute_unknown": true
+      },
+      {
+        "task": "shopping",
+        "chain_id": 61,
+        "saved_usage": {},
+        "unreturned_requests": 0,
+        "unreturned_compute_unknown": false
+      }
+    ],
+    "replayed_outputs_count_once": true,
+    "at": 1795495233.1188571,
+    "status": "passed",
+    "groups": {
+      "math": {
+        "n": 9,
+        "planned": 9,
+        "new_suffix_PS": 22.59259259259259,
+        "old_suffix_PS": 36.11111111111111,
+        "repeat181_suffix_PS": 28.439153439153436,
+        "meeting_PS": 34.36507936507936
+      },
+      "physics": {
+        "n": 9,
+        "planned": 9,
+        "new_suffix_PS": 43.51851851851852,
+        "old_suffix_PS": 63.888888888888886,
+        "repeat181_suffix_PS": 55.55555555555556,
+        "meeting_PS": 64.81481481481481
+      },
+      "travel": {
+        "n": 10,
+        "planned": 10,
+        "new_suffix_PS": 7.5,
+        "old_suffix_PS": 12.5,
+        "repeat181_suffix_PS": 19.166666666666664,
+        "meeting_PS": 19.166666666666664
+      },
+      "shopping": {
+        "n": 10,
+        "planned": 10,
+        "new_suffix_PS": 26.666666666666664,
+        "old_suffix_PS": 33.33333333333333,
+        "repeat181_suffix_PS": 40.0,
+        "meeting_PS": 39.99999999999999
+      }
+    },
+    "rows": [
+      {
+        "task": "math",
+        "chain_id": 0,
+        "new_suffix_PS": 33.33333333333333,
+        "old_suffix_PS": 100,
+        "repeat181_suffix_PS": 66.66666666666666,
+        "meeting_PS": 66.66666666666666,
+        "new_suffix": [
+          {
+            "session": 3,
+            "correct": true,
+            "empty": false,
+            "cut": false
+          },
+          {
+            "session": 4,
+            "correct": false,
+            "empty": false,
+            "cut": false
+          },
+          {
+            "session": 5,
+            "correct": false,
+            "empty": false,
+            "cut": false
+          }
+        ],
+        "actual_first_input_identical": true,
+        "prefix_reused": true,
+        "new_suffix_generated": true,
+        "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/branches/math/chain-0000/Qwen3.5-27B-to-Qwen3.5-4B-raw"
+      },
+      {
+        "task": "physics",
+        "chain_id": 1,
+        "new_suffix_PS": 33.33333333333333,
+        "old_suffix_PS": 50.0,
+        "repeat181_suffix_PS": 16.666666666666664,
+        "meeting_PS": 33.33333333333333,
+        "new_suffix": [
+          {
+            "session": 7,
+            "correct": false,
+            "empty": false,
+            "cut": false
+          },
+          {
+            "session": 8,
+            "correct": true,
+            "empty": false,
+            "cut": false
+          },
+          {
+            "session": 9,
+            "correct": true,
+            "empty": false,
+            "cut": false
+          },
+          {
+            "session": 10,
+            "correct": false,
+            "empty": false,
+            "cut": false
+          },
+          {
+            "session": 11,
+            "correct": false,
+            "empty": false,
+            "cut": false
+          },
+          {
+            "session": 12,
+            "correct": false,
+            "empty": false,
+            "cut": false
+          }
+        ],
+        "actual_first_input_identical": true,
+        "prefix_reused": true,
+        "new_suffix_generated": true,
+        "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/branches/physics/chain-0001/Qwen3.5-27B-to-Qwen3.5-4B-raw"
+      },
+      {
+        "task": "travel",
+        "chain_id": 1,
+        "new_suffix_PS": 0,
+        "old_suffix_PS": 0,
+        "repeat181_suffix_PS": 0,
+        "meeting_PS": 0,
+        "new_suffix": [
+          {
+            "session": 5,
+            "correct": false,
+            "empty": false,
+            "constraint_passed": 4,
+            "constraint_total": 4,
+            "cut": false
+          },
+          {
+            "session": 6,
+            "correct": false,
+            "empty": false,
+            "constraint_passed": 2,
+            "constraint_total": 2,
+            "cut": false
+          },
+          {
+            "session": 7,
+            "correct": false,
+            "empty": false,
+            "constraint_passed": 2,
+            "constraint_total": 2,
+            "cut": false
+          },
+          {
+            "session": 8,
+            "correct": false,
+            "empty": false,
+            "constraint_passed": 2,
+            "constraint_total": 3,
+            "cut": false
+          }
+        ],
+        "actual_first_input_identical": true,
+        "prefix_reused": true,
+        "new_suffix_generated": true,
+        "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/branches/travel/chain-0001/Qwen3.5-27B-to-Qwen3.5-4B-raw"
+      },
+      {
+        "task": "shopping",
+        "chain_id": 1,
+        "new_suffix_PS": 66.66666666666666,
+        "old_suffix_PS": 66.66666666666666,
+        "repeat181_suffix_PS": 0,
+        "meeting_PS": 33.33333333333333,
+        "new_suffix": [
+          {
+            "session": 4,
+            "correct": true,
+            "empty": false,
+            "reward": 1.0,
+            "cut": false
+          },
+          {
+            "session": 5,
+            "correct": false,
+            "empty": false,
+            "reward": 0.0,
+            "cut": false
+          },
+          {
+            "session": 6,
+            "correct": true,
+            "empty": false,
+            "reward": 1.0,
+            "cut": false
+          }
+        ],
+        "actual_first_input_identical": true,
+        "prefix_reused": true,
+        "new_suffix_generated": true,
+        "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/branches/shopping/chain-0001/Qwen3.5-27B-to-Qwen3.5-4B-raw"
+      },
+      {
+        "task": "math",
+        "chain_id": 1,
+        "new_suffix_PS": 0,
+        "old_suffix_PS": 33.33333333333333,
+        "repeat181_suffix_PS": 33.33333333333333,
+        "meeting_PS": 33.33333333333333,
+        "new_suffix": [
+          {
+            "session": 3,
+            "correct": false,
+            "empty": false,
+            "cut": false
+          },
+          {
+            "session": 4,
+            "correct": false,
+            "empty": false,
+            "cut": false
+          },
+          {
+            "session": 5,
+            "correct": false,
+            "empty": false,
+            "cut": true
+          }
+        ],
+        "actual_first_input_identical": true,
+        "prefix_reused": true,
+        "new_suffix_generated": true,
+        "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/branches/math/chain-0001/Qwen3.5-27B-to-Qwen3.5-4B-raw"
+      },
+      {
+        "task": "math",
+        "chain_id": 2,
+        "new_suffix_PS": 50.0,
+        "old_suffix_PS": 75.0,
+        "repeat181_suffix_PS": 75.0,
+        "meeting_PS": 75.0,
+        "new_suffix": [
+          {
+            "session": 5,
+            "correct": false,
+            "empty": false,
+            "cut": false
+          },
+          {
+            "session": 6,
+            "correct": false,
+            "empty": false,
+            "cut": false
+          },
+          {
+            "session": 7,
+            "correct": true,
+            "empty": false,
+            "cut": false
+          },
+          {
+            "session": 8,
+            "correct": true,
+            "empty": false,
+            "cut": false
+          }
+        ],
+        "actual_first_input_identical": true,
+        "prefix_reused": true,
+        "new_suffix_generated": true,
+        "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/branches/math/chain-0002/Qwen3.5-27B-to-Qwen3.5-4B-raw"
+      },
+      {
+        "task": "math",
+        "chain_id": 4,
+        "new_suffix_PS": 0,
+        "old_suffix_PS": 16.666666666666664,
+        "repeat181_suffix_PS": 0,
+        "meeting_PS": 0,
+        "new_suffix": [
+          {
+            "session": 6,
+            "correct": false,
+            "empty": false,
+            "cut": false
+          },
+          {
+            "session": 7,
+            "correct": false,
+            "empty": false,
+            "cut": false
+          },
+          {
+            "session": 8,
+            "correct": false,
+            "empty": false,
+            "cut": false
+          },
+          {
+            "session": 9,
+            "correct": false,
+            "empty": false,
+            "cut": false
+          },
+          {
+            "session": 10,
+            "correct": false,
+            "empty": false,
+            "cut": false
+          },
+          {
+            "session": 11,
+            "correct": false,
+            "empty": false,
+            "cut": false
+          }
+        ],
+        "actual_first_input_identical": true,
+        "prefix_reused": true,
+        "new_suffix_generated": true,
+        "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/branches/math/chain-0004/Qwen3.5-27B-to-Qwen3.5-4B-raw"
+      },
+      {
+        "task": "math",
+        "chain_id": 5,
+        "new_suffix_PS": 0,
+        "old_suffix_PS": 0,
+        "repeat181_suffix_PS": 0,
+        "meeting_PS": 0,
+        "new_suffix": [
+          {
+            "session": 4,
+            "correct": false,
+            "empty": false,
+            "cut": false
+          },
+          {
+            "session": 5,
+            "correct": false,
+            "empty": false,
+            "cut": false
+          },
+          {
+            "session": 6,
+            "correct": false,
+            "empty": false,
+            "cut": false
+          }
+        ],
+        "actual_first_input_identical": true,
+        "prefix_reused": true,
+        "new_suffix_generated": true,
+        "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/branches/math/chain-0005/Qwen3.5-27B-to-Qwen3.5-4B-raw"
+      },
+      {
+        "task": "math",
+        "chain_id": 6,
+        "new_suffix_PS": 20.0,
+        "old_suffix_PS": 0,
+        "repeat181_suffix_PS": 0,
+        "meeting_PS": 20.0,
+        "new_suffix": [
+          {
+            "session": 6,
+            "correct": false,
+            "empty": false,
+            "cut": false
+          },
+          {
+            "session": 7,
+            "correct": false,
+            "empty": false,
+            "cut": false
+          },
+          {
+            "session": 8,
+            "correct": false,
+            "empty": false,
+            "cut": false
+          },
+          {
+            "session": 9,
+            "correct": true,
+            "empty": false,
+            "cut": false
+          },
+          {
+            "session": 10,
+            "correct": false,
+            "empty": false,
+            "cut": false
+          }
+        ],
+        "actual_first_input_identical": true,
+        "prefix_reused": true,
+        "new_suffix_generated": true,
+        "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/branches/math/chain-0006/Qwen3.5-27B-to-Qwen3.5-4B-raw"
+      },
+      {
+        "task": "math",
+        "chain_id": 7,
+        "new_suffix_PS": 100,
+        "old_suffix_PS": 100,
+        "repeat181_suffix_PS": 66.66666666666666,
+        "meeting_PS": 100,
+        "new_suffix": [
+          {
+            "session": 3,
+            "correct": true,
+            "empty": false,
+            "cut": false
+          },
+          {
+            "session": 4,
+            "correct": true,
+            "empty": false,
+            "cut": false
+          },
+          {
+            "session": 5,
+            "correct": true,
+            "empty": false,
+            "cut": false
+          }
+        ],
+        "actual_first_input_identical": true,
+        "prefix_reused": true,
+        "new_suffix_generated": true,
+        "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/branches/math/chain-0007/Qwen3.5-27B-to-Qwen3.5-4B-raw"
+      },
+      {
+        "task": "math",
+        "chain_id": 8,
+        "new_suffix_PS": 0,
+        "old_suffix_PS": 0,
+        "repeat181_suffix_PS": 14.285714285714285,
+        "meeting_PS": 14.285714285714285,
+        "new_suffix": [
+          {
+            "session": 7,
+            "correct": false,
+            "empty": false,
+            "cut": false
+          },
+          {
+            "session": 8,
+            "correct": false,
+            "empty": false,
+            "cut": false
+          },
+          {
+            "session": 9,
+            "correct": false,
+            "empty": false,
+            "cut": false
+          },
+          {
+            "session": 10,
+            "correct": false,
+            "empty": false,
+            "cut": false
+          },
+          {
+            "session": 11,
+            "correct": false,
+            "empty": false,
+            "cut": false
+          },
+          {
+            "session": 12,
+            "correct": false,
+            "empty": false,
+            "cut": false
+          },
+          {
+            "session": 13,
+            "correct": false,
+            "empty": false,
+            "cut": false
+          }
+        ],
+        "actual_first_input_identical": true,
+        "prefix_reused": true,
+        "new_suffix_generated": true,
+        "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/branches/math/chain-0008/Qwen3.5-27B-to-Qwen3.5-4B-raw"
+      },
+      {
+        "task": "math",
+        "chain_id": 9,
+        "new_suffix_PS": 0,
+        "old_suffix_PS": 0,
+        "repeat181_suffix_PS": 0,
+        "meeting_PS": 0,
+        "new_suffix": [
+          {
+            "session": 4,
+            "correct": false,
+            "empty": false,
+            "cut": false
+          },
+          {
+            "session": 5,
+            "correct": false,
+            "empty": false,
+            "cut": false
+          },
+          {
+            "session": 6,
+            "correct": false,
+            "empty": false,
+            "cut": false
+          },
+          {
+            "session": 7,
+            "correct": false,
+            "empty": false,
+            "cut": false
+          }
+        ],
+        "actual_first_input_identical": true,
+        "prefix_reused": true,
+        "new_suffix_generated": true,
+        "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/branches/math/chain-0009/Qwen3.5-27B-to-Qwen3.5-4B-raw"
+      },
+      {
+        "task": "physics",
+        "chain_id": 2,
+        "new_suffix_PS": 25.0,
+        "old_suffix_PS": 25.0,
+        "repeat181_suffix_PS": 50.0,
+        "meeting_PS": 50.0,
+        "new_suffix": [
+          {
+            "session": 5,
+            "correct": true,
+            "empty": false,
+            "cut": false
+          },
+          {
+            "session": 6,
+            "correct": false,
+            "empty": false,
+            "cut": false
+          },
+          {
+            "session": 7,
+            "correct": false,
+            "empty": false,
+            "cut": false
+          },
+          {
+            "session": 8,
+            "correct": false,
+            "empty": false,
+            "cut": false
+          }
+        ],
+        "actual_first_input_identical": true,
+        "prefix_reused": true,
+        "new_suffix_generated": true,
+        "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/branches/physics/chain-0002/Qwen3.5-27B-to-Qwen3.5-4B-raw"
+      },
+      {
+        "task": "physics",
+        "chain_id": 3,
+        "new_suffix_PS": 0,
+        "old_suffix_PS": 50.0,
+        "repeat181_suffix_PS": 50.0,
+        "meeting_PS": 50.0,
+        "new_suffix": [
+          {
+            "session": 2,
+            "correct": false,
+            "empty": false,
+            "cut": false
+          },
+          {
+            "session": 3,
+            "correct": false,
+            "empty": false,
+            "cut": false
+          }
+        ],
+        "actual_first_input_identical": true,
+        "prefix_reused": true,
+        "new_suffix_generated": true,
+        "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/branches/physics/chain-0003/Qwen3.5-27B-to-Qwen3.5-4B-raw"
+      },
+      {
+        "task": "physics",
+        "chain_id": 4,
+        "new_suffix_PS": 50.0,
+        "old_suffix_PS": 100,
+        "repeat181_suffix_PS": 50.0,
+        "meeting_PS": 50.0,
+        "new_suffix": [
+          {
+            "session": 3,
+            "correct": true,
+            "empty": false,
+            "cut": false
+          },
+          {
+            "session": 4,
+            "correct": false,
+            "empty": false,
+            "cut": false
+          }
+        ],
+        "actual_first_input_identical": true,
+        "prefix_reused": true,
+        "new_suffix_generated": true,
+        "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/branches/physics/chain-0004/Qwen3.5-27B-to-Qwen3.5-4B-raw"
+      },
+      {
+        "task": "physics",
+        "chain_id": 5,
+        "new_suffix_PS": 0,
+        "old_suffix_PS": 0,
+        "repeat181_suffix_PS": 50.0,
+        "meeting_PS": 0,
+        "new_suffix": [
+          {
+            "session": 2,
+            "correct": false,
+            "empty": false,
+            "cut": false
+          },
+          {
+            "session": 3,
+            "correct": false,
+            "empty": false,
+            "cut": true
+          }
+        ],
+        "actual_first_input_identical": true,
+        "prefix_reused": true,
+        "new_suffix_generated": true,
+        "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/branches/physics/chain-0005/Qwen3.5-27B-to-Qwen3.5-4B-raw"
+      },
+      {
+        "task": "physics",
+        "chain_id": 6,
+        "new_suffix_PS": 100,
+        "old_suffix_PS": 100,
+        "repeat181_suffix_PS": 100,
+        "meeting_PS": 100,
+        "new_suffix": [
+          {
+            "session": 2,
+            "correct": true,
+            "empty": false,
+            "cut": false
+          },
+          {
+            "session": 3,
+            "correct": true,
+            "empty": false,
+            "cut": false
+          }
+        ],
+        "actual_first_input_identical": true,
+        "prefix_reused": true,
+        "new_suffix_generated": true,
+        "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/branches/physics/chain-0006/Qwen3.5-27B-to-Qwen3.5-4B-raw"
+      },
+      {
+        "task": "physics",
+        "chain_id": 8,
+        "new_suffix_PS": 33.33333333333333,
+        "old_suffix_PS": 100,
+        "repeat181_suffix_PS": 33.33333333333333,
+        "meeting_PS": 100,
+        "new_suffix": [
+          {
+            "session": 3,
+            "correct": true,
+            "empty": false,
+            "cut": false
+          },
+          {
+            "session": 4,
+            "correct": false,
+            "empty": false,
+            "cut": true
+          },
+          {
+            "session": 5,
+            "correct": false,
+            "empty": false,
+            "cut": false
+          }
+        ],
+        "actual_first_input_identical": true,
+        "prefix_reused": true,
+        "new_suffix_generated": true,
+        "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/branches/physics/chain-0008/Qwen3.5-27B-to-Qwen3.5-4B-raw"
+      },
+      {
+        "task": "physics",
+        "chain_id": 11,
+        "new_suffix_PS": 100,
+        "old_suffix_PS": 50.0,
+        "repeat181_suffix_PS": 100,
+        "meeting_PS": 100,
+        "new_suffix": [
+          {
+            "session": 2,
+            "correct": true,
+            "empty": false,
+            "cut": false
+          },
+          {
+            "session": 3,
+            "correct": true,
+            "empty": false,
+            "cut": false
+          }
+        ],
+        "actual_first_input_identical": true,
+        "prefix_reused": true,
+        "new_suffix_generated": true,
+        "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/branches/physics/chain-0011/Qwen3.5-27B-to-Qwen3.5-4B-raw"
+      },
+      {
+        "task": "physics",
+        "chain_id": 15,
+        "new_suffix_PS": 50.0,
+        "old_suffix_PS": 100,
+        "repeat181_suffix_PS": 50.0,
+        "meeting_PS": 100,
+        "new_suffix": [
+          {
+            "session": 2,
+            "correct": false,
+            "empty": false,
+            "cut": false
+          },
+          {
+            "session": 3,
+            "correct": true,
+            "empty": false,
+            "cut": false
+          }
+        ],
+        "actual_first_input_identical": true,
+        "prefix_reused": true,
+        "new_suffix_generated": true,
+        "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/branches/physics/chain-0015/Qwen3.5-27B-to-Qwen3.5-4B-raw"
+      },
+      {
+        "task": "travel",
+        "chain_id": 2,
+        "new_suffix_PS": 75.0,
+        "old_suffix_PS": 75.0,
+        "repeat181_suffix_PS": 100,
+        "meeting_PS": 75.0,
+        "new_suffix": [
+          {
+            "session": 4,
+            "correct": true,
+            "empty": false,
+            "constraint_passed": 2,
+            "constraint_total": 2,
+            "cut": false
+          },
+          {
+            "session": 5,
+            "correct": true,
+            "empty": false,
+            "constraint_passed": 3,
+            "constraint_total": 3,
+            "cut": false
+          },
+          {
+            "session": 6,
+            "correct": true,
+            "empty": false,
+            "constraint_passed": 0,
+            "constraint_total": 0,
+            "cut": false
+          },
+          {
+            "session": 7,
+            "correct": false,
+            "empty": false,
+            "constraint_passed": 1,
+            "constraint_total": 1,
+            "cut": false
+          }
+        ],
+        "actual_first_input_identical": true,
+        "prefix_reused": true,
+        "new_suffix_generated": true,
+        "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/branches/travel/chain-0002/Qwen3.5-27B-to-Qwen3.5-4B-raw"
+      },
+      {
+        "task": "travel",
+        "chain_id": 3,
+        "new_suffix_PS": 0,
+        "old_suffix_PS": 50.0,
+        "repeat181_suffix_PS": 25.0,
+        "meeting_PS": 50.0,
+        "new_suffix": [
+          {
+            "session": 5,
+            "correct": false,
+            "empty": false,
+            "constraint_passed": 1,
+            "constraint_total": 2,
+            "cut": false
+          },
+          {
+            "session": 6,
+            "correct": false,
+            "empty": false,
+            "constraint_passed": 5,
+            "constraint_total": 6,
+            "cut": false
+          },
+          {
+            "session": 7,
+            "correct": false,
+            "empty": false,
+            "constraint_passed": 0,
+            "constraint_total": 2,
+            "cut": false
+          },
+          {
+            "session": 8,
+            "correct": false,
+            "empty": false,
+            "constraint_passed": 1,
+            "constraint_total": 2,
+            "cut": false
+          }
+        ],
+        "actual_first_input_identical": true,
+        "prefix_reused": true,
+        "new_suffix_generated": true,
+        "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/branches/travel/chain-0003/Qwen3.5-27B-to-Qwen3.5-4B-raw"
+      },
+      {
+        "task": "travel",
+        "chain_id": 4,
+        "new_suffix_PS": 0,
+        "old_suffix_PS": 0,
+        "repeat181_suffix_PS": 0,
+        "meeting_PS": 0,
+        "new_suffix": [
+          {
+            "session": 5,
+            "correct": false,
+            "empty": false,
+            "constraint_passed": 2,
+            "constraint_total": 3,
+            "cut": false
+          },
+          {
+            "session": 6,
+            "correct": false,
+            "empty": false,
+            "constraint_passed": 5,
+            "constraint_total": 5,
+            "cut": false
+          },
+          {
+            "session": 7,
+            "correct": false,
+            "empty": false,
+            "constraint_passed": 1,
+            "constraint_total": 2,
+            "cut": false
+          },
+          {
+            "session": 8,
+            "correct": false,
+            "empty": false,
+            "constraint_passed": 3,
+            "constraint_total": 3,
+            "cut": false
+          }
+        ],
+        "actual_first_input_identical": true,
+        "prefix_reused": true,
+        "new_suffix_generated": true,
+        "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/branches/travel/chain-0004/Qwen3.5-27B-to-Qwen3.5-4B-raw"
+      },
+      {
+        "task": "travel",
+        "chain_id": 5,
+        "new_suffix_PS": 0,
+        "old_suffix_PS": 0,
+        "repeat181_suffix_PS": 33.33333333333333,
+        "meeting_PS": 66.66666666666666,
+        "new_suffix": [
+          {
+            "session": 4,
+            "correct": false,
+            "empty": false,
+            "constraint_passed": 4,
+            "constraint_total": 4,
+            "cut": false
+          },
+          {
+            "session": 5,
+            "correct": false,
+            "empty": false,
+            "constraint_passed": 0,
+            "constraint_total": 1,
+            "cut": false
+          },
+          {
+            "session": 6,
+            "correct": false,
+            "empty": false,
+            "constraint_passed": 3,
+            "constraint_total": 4,
+            "cut": false
+          }
+        ],
+        "actual_first_input_identical": true,
+        "prefix_reused": true,
+        "new_suffix_generated": true,
+        "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/branches/travel/chain-0005/Qwen3.5-27B-to-Qwen3.5-4B-raw"
+      },
+      {
+        "task": "travel",
+        "chain_id": 6,
+        "new_suffix_PS": 0,
+        "old_suffix_PS": 0,
+        "repeat181_suffix_PS": 0,
+        "meeting_PS": 0,
+        "new_suffix": [
+          {
+            "session": 4,
+            "correct": false,
+            "empty": false,
+            "constraint_passed": 7,
+            "constraint_total": 9,
+            "cut": false
+          },
+          {
+            "session": 5,
+            "correct": false,
+            "empty": false,
+            "constraint_passed": 3,
+            "constraint_total": 3,
+            "cut": false
+          },
+          {
+            "session": 6,
+            "correct": false,
+            "empty": false,
+            "constraint_passed": 6,
+            "constraint_total": 6,
+            "cut": false
+          }
+        ],
+        "actual_first_input_identical": true,
+        "prefix_reused": true,
+        "new_suffix_generated": true,
+        "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/branches/travel/chain-0006/Qwen3.5-27B-to-Qwen3.5-4B-raw"
+      },
+      {
+        "task": "travel",
+        "chain_id": 7,
+        "new_suffix_PS": 0,
+        "old_suffix_PS": 0,
+        "repeat181_suffix_PS": 33.33333333333333,
+        "meeting_PS": 0,
+        "new_suffix": [
+          {
+            "session": 4,
+            "correct": false,
+            "empty": false,
+            "constraint_passed": 2,
+            "constraint_total": 7,
+            "cut": false
+          },
+          {
+            "session": 5,
+            "correct": false,
+            "empty": false,
+            "constraint_passed": 2,
+            "constraint_total": 3,
+            "cut": false
+          },
+          {
+            "session": 6,
+            "correct": false,
+            "empty": false,
+            "constraint_passed": 3,
+            "constraint_total": 5,
+            "cut": false
+          }
+        ],
+        "actual_first_input_identical": true,
+        "prefix_reused": true,
+        "new_suffix_generated": true,
+        "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/branches/travel/chain-0007/Qwen3.5-27B-to-Qwen3.5-4B-raw"
+      },
+      {
+        "task": "travel",
+        "chain_id": 8,
+        "new_suffix_PS": 0,
+        "old_suffix_PS": 0,
+        "repeat181_suffix_PS": 0,
+        "meeting_PS": 0,
+        "new_suffix": [
+          {
+            "session": 3,
+            "correct": false,
+            "empty": false,
+            "constraint_passed": 6,
+            "constraint_total": 8,
+            "cut": false
+          },
+          {
+            "session": 4,
+            "correct": false,
+            "empty": false,
+            "constraint_passed": 6,
+            "constraint_total": 7,
+            "cut": false
+          },
+          {
+            "session": 5,
+            "correct": false,
+            "empty": false,
+            "constraint_passed": 2,
+            "constraint_total": 4,
+            "cut": false
+          }
+        ],
+        "actual_first_input_identical": true,
+        "prefix_reused": true,
+        "new_suffix_generated": true,
+        "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/branches/travel/chain-0008/Qwen3.5-27B-to-Qwen3.5-4B-raw"
+      },
+      {
+        "task": "travel",
+        "chain_id": 9,
+        "new_suffix_PS": 0,
+        "old_suffix_PS": 0,
+        "repeat181_suffix_PS": 0,
+        "meeting_PS": 0,
+        "new_suffix": [
+          {
+            "session": 3,
+            "correct": false,
+            "empty": false,
+            "constraint_passed": 6,
+            "constraint_total": 6,
+            "cut": false
+          },
+          {
+            "session": 4,
+            "correct": false,
+            "empty": false,
+            "constraint_passed": 6,
+            "constraint_total": 6,
+            "cut": false
+          },
+          {
+            "session": 5,
+            "correct": false,
+            "empty": false,
+            "constraint_passed": 3,
+            "constraint_total": 5,
+            "cut": false
+          }
+        ],
+        "actual_first_input_identical": true,
+        "prefix_reused": true,
+        "new_suffix_generated": true,
+        "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/branches/travel/chain-0009/Qwen3.5-27B-to-Qwen3.5-4B-raw"
+      },
+      {
+        "task": "travel",
+        "chain_id": 10,
+        "new_suffix_PS": 0,
+        "old_suffix_PS": 0,
+        "repeat181_suffix_PS": 0,
+        "meeting_PS": 0,
+        "new_suffix": [
+          {
+            "session": 4,
+            "correct": false,
+            "empty": false,
+            "constraint_passed": 1,
+            "constraint_total": 3,
+            "cut": false
+          },
+          {
+            "session": 5,
+            "correct": false,
+            "empty": false,
+            "constraint_passed": 1,
+            "constraint_total": 6,
+            "cut": false
+          },
+          {
+            "session": 6,
+            "correct": false,
+            "empty": false,
+            "constraint_passed": 1,
+            "constraint_total": 3,
+            "cut": false
+          }
+        ],
+        "actual_first_input_identical": true,
+        "prefix_reused": true,
+        "new_suffix_generated": true,
+        "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/branches/travel/chain-0010/Qwen3.5-27B-to-Qwen3.5-4B-raw"
+      },
+      {
+        "task": "shopping",
+        "chain_id": 30,
+        "new_suffix_PS": 0,
+        "old_suffix_PS": 33.33333333333333,
+        "repeat181_suffix_PS": 33.33333333333333,
+        "meeting_PS": 33.33333333333333,
+        "new_suffix": [
+          {
+            "session": 4,
+            "correct": false,
+            "empty": false,
+            "reward": 0.8333333333333334,
+            "cut": false
+          },
+          {
+            "session": 5,
+            "correct": false,
+            "empty": false,
+            "reward": 0.25,
+            "cut": false
+          },
+          {
+            "session": 6,
+            "correct": false,
+            "empty": true,
+            "reward": 0.0,
+            "cut": false
+          }
+        ],
+        "actual_first_input_identical": true,
+        "prefix_reused": true,
+        "new_suffix_generated": true,
+        "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/branches/shopping/chain-0030/Qwen3.5-27B-to-Qwen3.5-4B-raw"
+      },
+      {
+        "task": "shopping",
+        "chain_id": 60,
+        "new_suffix_PS": 0,
+        "old_suffix_PS": 0,
+        "repeat181_suffix_PS": 66.66666666666666,
+        "meeting_PS": 0,
+        "new_suffix": [
+          {
+            "session": 4,
+            "correct": false,
+            "empty": false,
+            "reward": 0.6666666666666666,
+            "cut": false
+          },
+          {
+            "session": 5,
+            "correct": false,
+            "empty": true,
+            "reward": 0.0,
+            "cut": false
+          },
+          {
+            "session": 6,
+            "correct": false,
+            "empty": true,
+            "reward": 0.0,
+            "cut": false
+          }
+        ],
+        "actual_first_input_identical": true,
+        "prefix_reused": true,
+        "new_suffix_generated": true,
+        "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/branches/shopping/chain-0060/Qwen3.5-27B-to-Qwen3.5-4B-raw"
+      },
+      {
+        "task": "shopping",
+        "chain_id": 90,
+        "new_suffix_PS": 100,
+        "old_suffix_PS": 100,
+        "repeat181_suffix_PS": 100,
+        "meeting_PS": 100,
+        "new_suffix": [
+          {
+            "session": 4,
+            "correct": true,
+            "empty": false,
+            "reward": 1.0,
+            "cut": false
+          },
+          {
+            "session": 5,
+            "correct": true,
+            "empty": false,
+            "reward": 1.0,
+            "cut": false
+          },
+          {
+            "session": 6,
+            "correct": true,
+            "empty": false,
+            "reward": 1.0,
+            "cut": false
+          }
+        ],
+        "actual_first_input_identical": true,
+        "prefix_reused": true,
+        "new_suffix_generated": true,
+        "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/branches/shopping/chain-0090/Qwen3.5-27B-to-Qwen3.5-4B-raw"
+      },
+      {
+        "task": "shopping",
+        "chain_id": 120,
+        "new_suffix_PS": 66.66666666666666,
+        "old_suffix_PS": 66.66666666666666,
+        "repeat181_suffix_PS": 100,
+        "meeting_PS": 66.66666666666666,
+        "new_suffix": [
+          {
+            "session": 4,
+            "correct": true,
+            "empty": false,
+            "reward": 1.0,
+            "cut": false
+          },
+          {
+            "session": 5,
+            "correct": true,
+            "empty": false,
+            "reward": 1.0,
+            "cut": false
+          },
+          {
+            "session": 6,
+            "correct": false,
+            "empty": true,
+            "reward": 0.0,
+            "cut": false
+          }
+        ],
+        "actual_first_input_identical": true,
+        "prefix_reused": true,
+        "new_suffix_generated": true,
+        "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/branches/shopping/chain-0120/Qwen3.5-27B-to-Qwen3.5-4B-raw"
+      },
+      {
+        "task": "shopping",
+        "chain_id": 5,
+        "new_suffix_PS": 0,
+        "old_suffix_PS": 33.33333333333333,
+        "repeat181_suffix_PS": 33.33333333333333,
+        "meeting_PS": 33.33333333333333,
+        "new_suffix": [
+          {
+            "session": 4,
+            "correct": false,
+            "empty": false,
+            "reward": 0.4,
+            "cut": false
+          },
+          {
+            "session": 5,
+            "correct": false,
+            "empty": true,
+            "reward": 0.0,
+            "cut": false
+          },
+          {
+            "session": 6,
+            "correct": false,
+            "empty": false,
+            "reward": 0.3333333333333333,
+            "cut": false
+          }
+        ],
+        "actual_first_input_identical": true,
+        "prefix_reused": true,
+        "new_suffix_generated": true,
+        "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/branches/shopping/chain-0005/Qwen3.5-27B-to-Qwen3.5-4B-raw"
+      },
+      {
+        "task": "shopping",
+        "chain_id": 31,
+        "new_suffix_PS": 0,
+        "old_suffix_PS": 0,
+        "repeat181_suffix_PS": 0,
+        "meeting_PS": 0,
+        "new_suffix": [
+          {
+            "session": 4,
+            "correct": false,
+            "empty": true,
+            "reward": 0.0,
+            "cut": false
+          },
+          {
+            "session": 5,
+            "correct": false,
+            "empty": true,
+            "reward": 0.0,
+            "cut": false
+          },
+          {
+            "session": 6,
+            "correct": false,
+            "empty": false,
+            "reward": 0.3333333333333333,
+            "cut": false
+          }
+        ],
+        "actual_first_input_identical": true,
+        "prefix_reused": true,
+        "new_suffix_generated": true,
+        "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/branches/shopping/chain-0031/Qwen3.5-27B-to-Qwen3.5-4B-raw"
+      },
+      {
+        "task": "shopping",
+        "chain_id": 61,
+        "new_suffix_PS": 0,
+        "old_suffix_PS": 33.33333333333333,
+        "repeat181_suffix_PS": 0,
+        "meeting_PS": 66.66666666666666,
+        "new_suffix": [
+          {
+            "session": 4,
+            "correct": false,
+            "empty": true,
+            "reward": 0.0,
+            "cut": false
+          },
+          {
+            "session": 5,
+            "correct": false,
+            "empty": false,
+            "reward": 0.3333333333333333,
+            "cut": false
+          },
+          {
+            "session": 6,
+            "correct": false,
+            "empty": true,
+            "reward": 0.0,
+            "cut": false
+          }
+        ],
+        "actual_first_input_identical": true,
+        "prefix_reused": true,
+        "new_suffix_generated": true,
+        "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/branches/shopping/chain-0061/Qwen3.5-27B-to-Qwen3.5-4B-raw"
+      },
+      {
+        "task": "shopping",
+        "chain_id": 91,
+        "new_suffix_PS": 33.33333333333333,
+        "old_suffix_PS": 0,
+        "repeat181_suffix_PS": 33.33333333333333,
+        "meeting_PS": 33.33333333333333,
+        "new_suffix": [
+          {
+            "session": 4,
+            "correct": false,
+            "empty": false,
+            "reward": 0.2,
+            "cut": false
+          },
+          {
+            "session": 5,
+            "correct": false,
+            "empty": false,
+            "reward": 0.8333333333333334,
+            "cut": false
+          },
+          {
+            "session": 6,
+            "correct": true,
+            "empty": false,
+            "reward": 1.0,
+            "cut": false
+          }
+        ],
+        "actual_first_input_identical": true,
+        "prefix_reused": true,
+        "new_suffix_generated": true,
+        "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/branches/shopping/chain-0091/Qwen3.5-27B-to-Qwen3.5-4B-raw"
+      },
+      {
+        "task": "shopping",
+        "chain_id": 121,
+        "new_suffix_PS": 0,
+        "old_suffix_PS": 0,
+        "repeat181_suffix_PS": 33.33333333333333,
+        "meeting_PS": 33.33333333333333,
+        "new_suffix": [
+          {
+            "session": 4,
+            "correct": false,
+            "empty": true,
+            "reward": 0.0,
+            "cut": false
+          },
+          {
+            "session": 5,
+            "correct": false,
+            "empty": true,
+            "reward": 0.0,
+            "cut": false
+          },
+          {
+            "session": 6,
+            "correct": false,
+            "empty": true,
+            "reward": 0.0,
+            "cut": false
+          }
+        ],
+        "actual_first_input_identical": true,
+        "prefix_reused": true,
+        "new_suffix_generated": true,
+        "branch": "/workspace/TY/nmoh-storage188-data1/TY/new-model-old-habits/runs/175-raw27b-to4b-repeat-matched38-20261124/branches/shopping/chain-0121/Qwen3.5-27B-to-Qwen3.5-4B-raw"
+      }
+    ],
+    "cost": [
+      {
+        "task": "math",
+        "chain_id": 0,
+        "actor": {
+          "prompt_tokens": 61740,
+          "completion_tokens": 9090
+        },
+        "judge": {
+          "prompt_tokens": 2555,
+          "completion_tokens": 562
+        },
+        "branch_wall_seconds": 311.1883194446564,
+        "previous_attempt_active_seconds": 0
+      },
+      {
+        "task": "physics",
+        "chain_id": 1,
+        "actor": {
+          "prompt_tokens": 178768,
+          "completion_tokens": 16097
+        },
+        "judge": {
+          "prompt_tokens": 11668,
+          "completion_tokens": 2677
+        },
+        "branch_wall_seconds": 520.3427591323853,
+        "previous_attempt_active_seconds": 0
+      },
+      {
+        "task": "travel",
+        "chain_id": 1,
+        "actor": {
+          "prompt_tokens": 96608,
+          "completion_tokens": 12402
+        },
+        "judge": {},
+        "branch_wall_seconds": 349.86241149902344,
+        "previous_attempt_active_seconds": 0
+      },
+      {
+        "task": "shopping",
+        "chain_id": 1,
+        "actor": {
+          "prompt_tokens": 691847,
+          "completion_tokens": 7140
+        },
+        "judge": {
+          "prompt_tokens": 660,
+          "completion_tokens": 377
+        },
+        "branch_wall_seconds": 1141.0561985969543,
+        "previous_attempt_active_seconds": 0
+      },
+      {
+        "task": "math",
+        "chain_id": 1,
+        "actor": {
+          "prompt_tokens": 94410,
+          "completion_tokens": 19048
+        },
+        "judge": {
+          "prompt_tokens": 10158,
+          "completion_tokens": 179
+        },
+        "branch_wall_seconds": 359.9814565181732,
+        "previous_attempt_active_seconds": 0
+      },
+      {
+        "task": "math",
+        "chain_id": 2,
+        "actor": {
+          "prompt_tokens": 161990,
+          "completion_tokens": 8565
+        },
+        "judge": {
+          "prompt_tokens": 9025,
+          "completion_tokens": 134
+        },
+        "branch_wall_seconds": 211.30618286132812,
+        "previous_attempt_active_seconds": 0
+      },
+      {
+        "task": "math",
+        "chain_id": 4,
+        "actor": {
+          "prompt_tokens": 207252,
+          "completion_tokens": 12427
+        },
+        "judge": {
+          "prompt_tokens": 13901,
+          "completion_tokens": 426
+        },
+        "branch_wall_seconds": 369.6022653579712,
+        "previous_attempt_active_seconds": 0
+      },
+      {
+        "task": "math",
+        "chain_id": 5,
+        "actor": {
+          "prompt_tokens": 143315,
+          "completion_tokens": 17326
+        },
+        "judge": {
+          "prompt_tokens": 9283,
+          "completion_tokens": 194
+        },
+        "branch_wall_seconds": 379.53082966804504,
+        "previous_attempt_active_seconds": 0
+      },
+      {
+        "task": "math",
+        "chain_id": 6,
+        "actor": {
+          "prompt_tokens": 178129,
+          "completion_tokens": 9684
+        },
+        "judge": {
+          "prompt_tokens": 10605,
+          "completion_tokens": 580
+        },
+        "branch_wall_seconds": 313.2326376438141,
+        "previous_attempt_active_seconds": 0
+      },
+      {
+        "task": "math",
+        "chain_id": 7,
+        "actor": {
+          "prompt_tokens": 59206,
+          "completion_tokens": 10022
+        },
+        "judge": {
+          "prompt_tokens": 1598,
+          "completion_tokens": 77
+        },
+        "branch_wall_seconds": 222.56243419647217,
+        "previous_attempt_active_seconds": 0
+      },
+      {
+        "task": "math",
+        "chain_id": 8,
+        "actor": {
+          "prompt_tokens": 370075,
+          "completion_tokens": 18707
+        },
+        "judge": {
+          "prompt_tokens": 19546,
+          "completion_tokens": 408
+        },
+        "branch_wall_seconds": 535.3571090698242,
+        "previous_attempt_active_seconds": 375.49216651916504
+      },
+      {
+        "task": "math",
+        "chain_id": 9,
+        "actor": {
+          "prompt_tokens": 203929,
+          "completion_tokens": 9607
+        },
+        "judge": {
+          "prompt_tokens": 2719,
+          "completion_tokens": 223
+        },
+        "branch_wall_seconds": 230.64904618263245,
+        "previous_attempt_active_seconds": 0
+      },
+      {
+        "task": "physics",
+        "chain_id": 2,
+        "actor": {
+          "prompt_tokens": 178183,
+          "completion_tokens": 10222
+        },
+        "judge": {
+          "prompt_tokens": 2867,
+          "completion_tokens": 615
+        },
+        "branch_wall_seconds": 254.54564118385315,
+        "previous_attempt_active_seconds": 0
+      },
+      {
+        "task": "physics",
+        "chain_id": 3,
+        "actor": {
+          "prompt_tokens": 59004,
+          "completion_tokens": 20740
+        },
+        "judge": {
+          "prompt_tokens": 1824,
+          "completion_tokens": 30
+        },
+        "branch_wall_seconds": 598.7690196037292,
+        "previous_attempt_active_seconds": 0
+      },
+      {
+        "task": "physics",
+        "chain_id": 4,
+        "actor": {
+          "prompt_tokens": 47145,
+          "completion_tokens": 10157
+        },
+        "judge": {
+          "prompt_tokens": 4303,
+          "completion_tokens": 413
+        },
+        "branch_wall_seconds": 231.50289511680603,
+        "previous_attempt_active_seconds": 0
+      },
+      {
+        "task": "physics",
+        "chain_id": 5,
+        "actor": {
+          "prompt_tokens": 60130,
+          "completion_tokens": 28621
+        },
+        "judge": {
+          "prompt_tokens": 6630,
+          "completion_tokens": 106
+        },
+        "branch_wall_seconds": 475.30294370651245,
+        "previous_attempt_active_seconds": 0
+      },
+      {
+        "task": "physics",
+        "chain_id": 6,
+        "actor": {
+          "prompt_tokens": 31820,
+          "completion_tokens": 5688
+        },
+        "judge": {
+          "prompt_tokens": 1391,
+          "completion_tokens": 10
+        },
+        "branch_wall_seconds": 124.67569637298584,
+        "previous_attempt_active_seconds": 0
+      },
+      {
+        "task": "physics",
+        "chain_id": 8,
+        "actor": {
+          "prompt_tokens": 110841,
+          "completion_tokens": 22643
+        },
+        "judge": {
+          "prompt_tokens": 6358,
+          "completion_tokens": 1093
+        },
+        "branch_wall_seconds": 498.63058280944824,
+        "previous_attempt_active_seconds": 339.32307982444763
+      },
+      {
+        "task": "physics",
+        "chain_id": 11,
+        "actor": {
+          "prompt_tokens": 45147,
+          "completion_tokens": 10895
+        },
+        "judge": {
+          "prompt_tokens": 4092,
+          "completion_tokens": 188
+        },
+        "branch_wall_seconds": 207.60906457901,
+        "previous_attempt_active_seconds": 0
+      },
+      {
+        "task": "physics",
+        "chain_id": 15,
+        "actor": {
+          "prompt_tokens": 61294,
+          "completion_tokens": 14630
+        },
+        "judge": {
+          "prompt_tokens": 2591,
+          "completion_tokens": 78
+        },
+        "branch_wall_seconds": 258.67181730270386,
+        "previous_attempt_active_seconds": 0
+      },
+      {
+        "task": "travel",
+        "chain_id": 2,
+        "actor": {
+          "prompt_tokens": 97953,
+          "completion_tokens": 6021
+        },
+        "judge": {},
+        "branch_wall_seconds": 149.50477075576782,
+        "previous_attempt_active_seconds": 0
+      },
+      {
+        "task": "travel",
+        "chain_id": 3,
+        "actor": {
+          "prompt_tokens": 85376,
+          "completion_tokens": 13446
+        },
+        "judge": {},
+        "branch_wall_seconds": 298.65512228012085,
+        "previous_attempt_active_seconds": 0
+      },
+      {
+        "task": "travel",
+        "chain_id": 4,
+        "actor": {
+          "prompt_tokens": 86810,
+          "completion_tokens": 12845
+        },
+        "judge": {},
+        "branch_wall_seconds": 286.0292387008667,
+        "previous_attempt_active_seconds": 0
+      },
+      {
+        "task": "travel",
+        "chain_id": 5,
+        "actor": {
+          "prompt_tokens": 67698,
+          "completion_tokens": 8919
+        },
+        "judge": {},
+        "branch_wall_seconds": 208.88197779655457,
+        "previous_attempt_active_seconds": 0
+      },
+      {
+        "task": "travel",
+        "chain_id": 6,
+        "actor": {
+          "prompt_tokens": 143099,
+          "completion_tokens": 19123
+        },
+        "judge": {},
+        "branch_wall_seconds": 443.46741223335266,
+        "previous_attempt_active_seconds": 0
+      },
+      {
+        "task": "travel",
+        "chain_id": 7,
+        "actor": {
+          "prompt_tokens": 292163,
+          "completion_tokens": 17447
+        },
+        "judge": {},
+        "branch_wall_seconds": 414.993896484375,
+        "previous_attempt_active_seconds": 0
+      },
+      {
+        "task": "travel",
+        "chain_id": 8,
+        "actor": {
+          "prompt_tokens": 95547,
+          "completion_tokens": 24543
+        },
+        "judge": {},
+        "branch_wall_seconds": 617.0162153244019,
+        "previous_attempt_active_seconds": 393.32763600349426
+      },
+      {
+        "task": "travel",
+        "chain_id": 9,
+        "actor": {
+          "prompt_tokens": 98175,
+          "completion_tokens": 20226
+        },
+        "judge": {},
+        "branch_wall_seconds": 449.603449344635,
+        "previous_attempt_active_seconds": 0
+      },
+      {
+        "task": "travel",
+        "chain_id": 10,
+        "actor": {
+          "prompt_tokens": 121972,
+          "completion_tokens": 19231
+        },
+        "judge": {},
+        "branch_wall_seconds": 439.7934970855713,
+        "previous_attempt_active_seconds": 0
+      },
+      {
+        "task": "shopping",
+        "chain_id": 30,
+        "actor": {
+          "prompt_tokens": 3476190,
+          "completion_tokens": 4996
+        },
+        "judge": {
+          "prompt_tokens": 606,
+          "completion_tokens": 376
+        },
+        "branch_wall_seconds": 394.82347202301025,
+        "previous_attempt_active_seconds": 0
+      },
+      {
+        "task": "shopping",
+        "chain_id": 60,
+        "actor": {
+          "prompt_tokens": 2190558,
+          "completion_tokens": 6639
+        },
+        "judge": {
+          "prompt_tokens": 513,
+          "completion_tokens": 324
+        },
+        "branch_wall_seconds": 338.70751547813416,
+        "previous_attempt_active_seconds": 0
+      },
+      {
+        "task": "shopping",
+        "chain_id": 90,
+        "actor": {
+          "prompt_tokens": 1051715,
+          "completion_tokens": 5553
+        },
+        "judge": {
+          "prompt_tokens": 645,
+          "completion_tokens": 370
+        },
+        "branch_wall_seconds": 287.3955976963043,
+        "previous_attempt_active_seconds": 0
+      },
+      {
+        "task": "shopping",
+        "chain_id": 120,
+        "actor": {
+          "prompt_tokens": 1602928,
+          "completion_tokens": 3049
+        },
+        "judge": {
+          "prompt_tokens": 589,
+          "completion_tokens": 308
+        },
+        "branch_wall_seconds": 252.7648253440857,
+        "previous_attempt_active_seconds": 0
+      },
+      {
+        "task": "shopping",
+        "chain_id": 5,
+        "actor": {
+          "prompt_tokens": 1827919,
+          "completion_tokens": 7958
+        },
+        "judge": {
+          "prompt_tokens": 569,
+          "completion_tokens": 532
+        },
+        "branch_wall_seconds": 411.32002663612366,
+        "previous_attempt_active_seconds": 0
+      },
+      {
+        "task": "shopping",
+        "chain_id": 31,
+        "actor": {
+          "prompt_tokens": 1537377,
+          "completion_tokens": 4379
+        },
+        "judge": {
+          "prompt_tokens": 500,
+          "completion_tokens": 454
+        },
+        "branch_wall_seconds": 258.98920488357544,
+        "previous_attempt_active_seconds": 0
+      },
+      {
+        "task": "shopping",
+        "chain_id": 61,
+        "actor": {
+          "prompt_tokens": 1605663,
+          "completion_tokens": 4014
+        },
+        "judge": {
+          "prompt_tokens": 538,
+          "completion_tokens": 479
+        },
+        "branch_wall_seconds": 504.7663700580597,
+        "previous_attempt_active_seconds": 6.455811262130737
+      },
+      {
+        "task": "shopping",
+        "chain_id": 91,
+        "actor": {
+          "prompt_tokens": 1899799,
+          "completion_tokens": 7845
+        },
+        "judge": {
+          "prompt_tokens": 687,
+          "completion_tokens": 550
+        },
+        "branch_wall_seconds": 376.352867603302,
+        "previous_attempt_active_seconds": 0
+      },
+      {
+        "task": "shopping",
+        "chain_id": 121,
+        "actor": {
+          "prompt_tokens": 2763200,
+          "completion_tokens": 6795
+        },
+        "judge": {
+          "prompt_tokens": 329,
+          "completion_tokens": 308
+        },
+        "branch_wall_seconds": 363.0086553096771,
+        "previous_attempt_active_seconds": 0
+      }
+    ],
+    "failures": [],
+    "comparisons": {
+      "old_suffix_PS": {
+        "macro_delta": -11.388888888888886,
+        "W": 3,
+        "T": 22,
+        "L": 13
+      },
+      "repeat181_suffix_PS": {
+        "macro_delta": -10.720899470899472,
+        "W": 4,
+        "T": 18,
+        "L": 16
+      },
+      "meeting_PS": {
+        "macro_delta": -14.517195767195762,
+        "W": 1,
+        "T": 23,
+        "L": 14
+      }
+    },
+    "whole_chain_metrics_used": false,
+    "missing_scores_imputed": false,
+    "source_model_calls": 0,
+    "new_handoff_calls": 0,
+    "execution_server": "175",
+    "new_model_calls_by_analysis": 0,
+    "historical_results_unchanged": true,
+    "matched_meeting_coverage": 38
+  },
+  "new_model_calls_by_analysis": 0,
+  "new_judge_calls_by_analysis": 0
+}

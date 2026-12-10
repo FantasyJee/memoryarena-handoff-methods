@@ -1,0 +1,56 @@
+{
+  "passed": true,
+  "scope": "40 disjoint task chains per method",
+  "normal_conditions_181": 239,
+  "resource_failures_181": 1,
+  "meeting_complete": 40,
+  "self_complete": 40,
+  "pair_integrity": {
+    "paired_chains": 40,
+    "same_source_prefixes": 40,
+    "same_samples": 40,
+    "same_summary_request_response": 20,
+    "same_questions_request_response": 20,
+    "same_stage_caps": 20
+  },
+  "actor_trace_coverage": {
+    "ns4": {
+      "chains_with_actor_traces": 40,
+      "normal_complete_chains": 40
+    },
+    "ns27": {
+      "chains_with_actor_traces": 40,
+      "normal_complete_chains": 40
+    },
+    "raw_up": {
+      "chains_with_actor_traces": 40,
+      "normal_complete_chains": 40
+    },
+    "summary_up": {
+      "chains_with_actor_traces": 40,
+      "normal_complete_chains": 40
+    },
+    "raw_down": {
+      "chains_with_actor_traces": 40,
+      "normal_complete_chains": 40
+    },
+    "summary_down": {
+      "chains_with_actor_traces": 39,
+      "normal_complete_chains": 39
+    },
+    "self": {
+      "chains_with_actor_traces": 40,
+      "normal_complete_chains": 40
+    },
+    "meeting": {
+      "chains_with_actor_traces": 40,
+      "normal_complete_chains": 40
+    },
+    "ns4_175": {
+      "chains_with_actor_traces": 20,
+      "normal_complete_chains": 40
+    }
+  },
+  "full_legacy_preparation_cost_available": false,
+  "experiment_results_changed": false
+}
